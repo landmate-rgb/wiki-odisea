@@ -1,3 +1,7 @@
+---
+title: SENDAS ÉPICAS
+---
+
 # SENDAS ÉPICAS
 Las sendas épicas son una opción para la creación de personajes. Uno de los temas recurrentes de los antiguos mitos griegos es que muchos héroes "nacen de los dioses".
 Las sendas épicas están diseñadas para dar a los jugadores arquetipos míticos para sus héroes, para que se sientan como figuras divinamente tocadas, como Hércules, Aquiles, Odiseo o Teseo.
