@@ -2,8 +2,6 @@
 title: El Maldito
 ---
 
-# El Maldito
-
 Vienes de una gran familia o tribu que ha sido maldecida durante siglos, debido a las acciones de uno de tus lejanos antepasados, que encolerizó a los Titanes. Sea cual sea la naturaleza de tu maldición, el estigma te ha perseguido durante toda tu vida. Dondequiera que vayas, eres rechazado por los ignorantes y los supersticiosos. Como resultado, te has sentido como un extraño durante toda tu vida. Sabes que mientras sigas maldito, serás incapaz de vivir una vida plena. Además, no estás seguro de que tu familia o tu tribu sobreviva otra generación a menos que encuentres una manera de levantar la maldición.
 
 **Para los jugadores que disfrutan:** Cadmus, Atreus (Tragedias griegas).
