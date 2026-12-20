@@ -45,7 +45,7 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'Sendas epicas', collapsed: true } }],
 				},
 				{
-					label: 'Rasgos',
+					label: 'Dotes',
 					collapsed: true,
 					items: [{ autogenerate: { directory: 'Rasgos' } }],
 				},
