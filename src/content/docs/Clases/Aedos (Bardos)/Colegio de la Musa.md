@@ -55,4 +55,4 @@ Una vez que utilizas este rasgo, no puedes volver a hacerlo hasta que completes 
 <span style='color:#242424'>Cuando una criatura utiliza uno de tus dados de Inspiración de Bardo y lo añade a una tirada, recupera un número de puntos de golpe igual a tu nivel de bardo.</span>
 <span style='color:#242424'></span>
 <span style='color:#242424'>Esta curación se produce inmediatamente después de que la criatura utilice el dado de Inspiración de Bardo</span>.
-![image1](../../resources/037e513ebebe4625bbf7a8ecfaa575c7.jpg)
+![image1](../../resources/037e513ebebe4625bbf7a8ecfaa575c7.webp)

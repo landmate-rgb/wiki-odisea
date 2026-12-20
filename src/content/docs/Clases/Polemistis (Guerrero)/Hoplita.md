@@ -4,7 +4,7 @@ updated: 2026-12-12T17:56:19
 created: 2024-09-22T12:26:20
 ---
 
-![image1](../../resources/7bab82ce273444398b14caf4c6f07a1c.jpg)
+![image1](../../resources/7bab82ce273444398b14caf4c6f07a1c.webp)
 *«Mantén tu puesto. Protege al guerrero de tu izquierda. Haz esto y los dioses recordarán tu nombre.»* **— Inscripción sobre la Puerta de los Héroes, Mytros**
 
 Los defensores de las polis aqueanas son entrenados desde jóvenes para combatir como hoplitas, guerreros disciplinados que forman el núcleo de los ejércitos de Thylea. Cada hoplita combate protegido por un pesado escudo redondo, diseñado para cubrir tanto a quien lo porta como al compañero que lucha a su lado. Armados con largas lanzas, jabalinas y la tradicional *xiphos*, estos guerreros encarnan las virtudes de la disciplina, el valor y el deber hacia la comunidad.

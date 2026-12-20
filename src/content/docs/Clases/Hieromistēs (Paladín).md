@@ -4,7 +4,7 @@ updated: 2024-09-29T18:07:54
 created: 2024-09-21T12:38:10
 ---
 
-![image1](../resources/4f903862caf3442684b6794a987d06af.jpg)
+![image1](../resources/4f903862caf3442684b6794a987d06af.webp)
 Independientemente de su origen o misión, los paladines están unidos por su juramento, que les lleva a enfrentarse a las fuerzas del mal.
 
 Ya lo hayan pronunciado ante el altar de un dios y con un sacerdote como testigo, en un claro sagrado frente a espíritus de la naturaleza y seres feéricos o en un momento de desesperación y pena con los difuntos como únicos testigos, el juramento de un paladín es un vínculo muy poderoso. Es la fuente del poder que transforma a un combatiente devoto en un campeón bendito.

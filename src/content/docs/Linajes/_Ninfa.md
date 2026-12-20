@@ -4,7 +4,7 @@ updated: 2026-12-20T01:49:25
 created: 2023-10-03T21:17:31
 ---
 
-![image1](../resources/2949fd24a3fc48b2a5208634e7332d43.jpg)
+![image1](../resources/2949fd24a3fc48b2a5208634e7332d43.webp)
 Las ninfas son espíritus feericos, manifestaciones vivas de la belleza de las fuerzas elementales de la creación. Hay varios tipos de ninfas — Driades en los bosques, Nayades en los ríos, Oréades en las montañas y Nereidas en el mar. Han caminado la tierra por milenios, desde el momento en que la Diosa Madre las despertó a partir de los árboles, las aguas, las rocas y la brisa.
 
 Las ninfas se sienten en casa cuando están en la naturaleza, pero se sabe que algunas se han disfrazado para vivir entre mortales, presas de una curiosidad imperiosa acerca del mundo civilizado. A pesar de ello, a menudo tienen dificultades para comprender los pormenores del día a día de la gente civilizada. Sus encantos son tales que puede que inadvertidamente seduzcan y domestiquen mortales como si de "mascotas" se trataran. Mascotas que cuidarán de ellas y tratarán de satisfacer todas sus necesidades, lo que las deja perplejas ante la fealdad y la dureza que parecen prevalecer en las ciudades.

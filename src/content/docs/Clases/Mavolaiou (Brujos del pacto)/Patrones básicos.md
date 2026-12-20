@@ -49,4 +49,4 @@ Los Mavólaiou que siguen esta senda suelen verse atraídos por profecías olvid
 Entre las fuentes de este poder pueden encontrarse secretos arrebatados a **Mytros**, conocimientos vedados de **Vallus**, llamas sagradas de **Volkan**, canciones inspiradas por **Kyrah** o incluso dones peligrosos obtenidos de **Lutheria**, cuyos regalos rara vez están exentos de consecuencias.
 
 *<span style='color:#595959'>**Reemplaza al Patrón Celestial**</span>*
-![image1](../../resources/00a44bb4835c43f594b10ea8d97df2d3.jpg)
+![image1](../../resources/00a44bb4835c43f594b10ea8d97df2d3.webp)

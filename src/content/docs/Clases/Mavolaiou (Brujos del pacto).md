@@ -4,7 +4,7 @@ updated: 2026-11-22T15:25:46
 created: 2024-09-21T16:41:43
 ---
 
-![image1](../resources/5f45f44c190e4699bfc697b280f01006.jpg)
+![image1](../resources/5f45f44c190e4699bfc697b280f01006.webp)
 Los **Mavólaiou** son custodios de secretos que los mortales nunca estuvieron destinados a conocer. Allí donde los filósofos buscan respuestas mediante la razón y los sacerdotes mediante la devoción, ellos persiguen verdades ocultas en los rincones más remotos del cosmos, en los sueños de los Titanes encadenados, en los susurros de los daimones antiguos o en los juramentos olvidados de los dioses primordiales.
 
 A través de pactos, votos sagrados y alianzas selladas con poderes más antiguos que las propias poleis, los Mavólaiou aprenden palabras de poder y rituales prohibidos capaces de alterar el destino. Algunos obtienen su conocimiento de los Titanes desterrados, otros de espíritus ctónicos, oráculos ancestrales o extrañas entidades que habitan más allá de las fronteras conocidas del mundo. Sea cual sea el origen de su poder, cada secreto revelado transforma al iniciado y lo aleja un poco más de la senda de los mortales comunes.

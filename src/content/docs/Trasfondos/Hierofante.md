@@ -4,7 +4,7 @@ updated: 2025-02-18T22:40:04
 created: 2025-02-18T21:56:12
 ---
 
-![image1](../resources/3e0f3b7fcfe941159d0c6e4a8c2e3ebe.jpg)
+![image1](../resources/3e0f3b7fcfe941159d0c6e4a8c2e3ebe.webp)
 You are a vizier, a servant of your god. You perform tasks that are essential to facilitating the initiates’ jour ney, so the gods reward you with entry into the afterlife with the God-Pharaoh’s blessing. You hope to achieve the most honored status in the afterlife by being the best possible servant to your god.
 
 As a vizier, you can have any class, but you are es pecially likely to be a cleric, a druid (particularly if you serve Rhonas), or a paladin.

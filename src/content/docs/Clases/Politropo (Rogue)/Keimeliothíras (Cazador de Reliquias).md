@@ -8,7 +8,7 @@ Keimeliothíras (Cazador de Reliquias)
 miércoles, 16 de diciembre de 2026
 1:33
 
-![image1](../../resources/d7d4cc47771947a785e916be9c48cc97.png)
+![image1](../../resources/d7d4cc47771947a785e916be9c48cc97.webp)
 Los secretos del pasado descansan dispersos por toda Thylea. En las tumbas de los Reyes Dragón, en los santuarios abandonados de los Titanes y en las ruinas que preceden incluso al Tiempo de los Héroes aguardan tesoros olvidados, conocimientos perdidos y artefactos de inmenso poder.
 
 Los cazadores de reliquias dedican su vida a descubrir estos vestigios de épocas desaparecidas. Son expertos en interpretar inscripciones antiguas, detectar trampas ocultas y aventurarse donde otros no se atreven. Algunos trabajan al servicio de los templos de los Cinco Dioses, preservando objetos sagrados y recuperando reliquias robadas. Otros persiguen la gloria, la riqueza o los secretos de una civilización extinguida.

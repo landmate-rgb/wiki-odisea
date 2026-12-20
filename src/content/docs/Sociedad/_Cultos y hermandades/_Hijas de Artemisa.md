@@ -4,7 +4,7 @@ updated: 2025-02-13T18:17:28
 created: 2025-02-12T23:05:47
 ---
 
-![image1](../../resources/0608989fd07a4b1fb5f6cf9af6dc7598.jpg)
+![image1](../../resources/0608989fd07a4b1fb5f6cf9af6dc7598.webp)
 Las Hijas de Artemisa, también llamadas las Cazadoras de Artemisa, eran una sociedad tribal de guerreras que adoraban a Artemisa, la diosa griega de la caza. Las Hijas de Artemisa se veían a sí mismas como protectoras de la flora y la fauna de la tierra y utilizaban animales como osos y lobos para protegerla. También eran hábiles arqueros.
 
 Las Hijas de Artemisa preferían los campamentos de caza situados en lo profundo del bosque o cerca de lugares sagrados para Artemisa. De vez en cuando, estos campamentos se convirtieron en asentamientos más grandes, siendo el más notable de ellos su hogar original de la Aldea de la Cazadora en la isla de Quíos, y la aldea de Lamia en Malis.

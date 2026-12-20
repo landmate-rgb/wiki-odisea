@@ -25,4 +25,4 @@ Los Acechadores de la Oscuridad se sienten como en casa en los lugares más oscu
 Acechas a tus presas en la naturaleza y en otros lugares, usando tus habilidades como cazador para proteger a la naturaleza y a las personas de todo el mundo de las fuerzas que los destruirían.
 
 *Desde \<<https://5point5.fandom.com/wiki/Hunter>\>*
-![image1](../../resources/53179de732444edabc6ebe93e100e4c1.jpg)
+![image1](../../resources/53179de732444edabc6ebe93e100e4c1.webp)

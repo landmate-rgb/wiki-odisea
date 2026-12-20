@@ -18,7 +18,7 @@ La esclavitud no es hereditaria, si un esclavo tiene esposa e hijos, estos se co
 
 La condición de los esclavos varía mucho según su estatus: un esclavo minero tiene condiciones de trabajo particularmente penosas, mientras que el esclavo de ciudad goza de una relativa independencia. Puede vivir y trabajar solo, mediante el pago de una renta a su amo.
 
-![image1](../resources/677bfac1add34580acbf38c96c6563ef.png)
+![image1](../resources/677bfac1add34580acbf38c96c6563ef.webp)
 
 ## Juramento de servicio
 Es muy habitual que se solicite por parte de los compradores que el esclavo formalice un juramento de servicio, pero no puede pedirse que se extiendan las obligaciones más allá de lo obligado por las condiciones de venta. En algunos casos, los acreedores pueden aceptar un juramento de servicio en lugar de formalizar la esclavitud de una persona, circunstancia que suele darse entre personas de alta alcurnia.

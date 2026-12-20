@@ -4,7 +4,7 @@ updated: 2026-08-28T00:21:10
 created: 2024-09-29T12:19:11
 ---
 
-![image1](../../resources/61a800d03e72496594855935c686f1b4.jpg)
+![image1](../../resources/61a800d03e72496594855935c686f1b4.webp)
 Todas las polis mantienen guarniciones, pero Estoria es una de las más conocidas por su academia de guerreros enraizados.
 
 Aquellos que demuestran su condición de enraizados son seleccionados para ser entrenados y formar parte de su unidad de elite, los Cien (Ekatos). Su nombre procede de la leyenda de que nunca puede haber más de cien enraizados vivos, aunque nunca ha habido tantos en Eretria.

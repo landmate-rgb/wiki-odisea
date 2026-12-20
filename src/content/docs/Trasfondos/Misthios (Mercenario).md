@@ -4,7 +4,7 @@ updated: 2025-01-25T20:49:25
 created: 2025-01-25T19:49:35
 ---
 
-![image1](../resources/e96ed569c173457aa853033280e0f25a.jpg)
+![image1](../resources/e96ed569c173457aa853033280e0f25a.webp)
 No tienes ninguna lealtad particular a una polis, un rey o un dios. Podrías servir en una gran fuerza militar a sueldo, o podrías trabajar solo. De cualquier manera, has pasado gran parte de tu vida en combate. Las batallas se han difuminado en un miasma de sangre y sal. Has perdido muchos amigos, has hecho otros nuevos y también los has perdido. Ha sido una vida dura, pero también llena de gloria y riquezas. Te has hecho un nombre como un guerrero capaz y tu tipo de trabajo siempre está casi siempre en demanda.
 
 ¿Por qué has tomado y continuado este estilo de vida que puede traerte tanto dolor? ¿Disfrutas de la emoción del combate? ¿Tienes un pasado secreto que te impide un trabajo más civilizado? ¿Necesitas dinero para pagar una vieja deuda o cuidar de una familia hambrienta? ¿Te quedas atascado sin una idea real de cómo salir? ¿Es la promesa de oro y adoración demasiado para que te resistas?

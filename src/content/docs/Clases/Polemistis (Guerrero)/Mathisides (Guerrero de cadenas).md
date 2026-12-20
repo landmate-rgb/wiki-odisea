@@ -8,7 +8,7 @@ Mathisides (Guerrero de cadenas)
 sábado, 1 de febrero de 2025
 0:49
 
-![image1](../../resources/f5870629877646a8bd489c040b81af58.jpg)
+![image1](../../resources/f5870629877646a8bd489c040b81af58.webp)
 *«La fuerza rompe huesos. La cadena decide dónde y cuándo se libra la batalla.»*
 — Exekias
 
@@ -75,4 +75,4 @@ Solo puedes aplicar uno de estos efectos por ataque.
 ---
 *Wrath of Olympus (Public Version)*
 
-![image2](../../resources/172b939d2f5143dbb07324addb6b8f1a.jpg)
+![image2](../../resources/172b939d2f5143dbb07324addb6b8f1a.webp)

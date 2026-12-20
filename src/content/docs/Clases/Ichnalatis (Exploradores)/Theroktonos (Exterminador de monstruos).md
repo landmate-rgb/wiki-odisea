@@ -71,4 +71,4 @@ Si el objetivo de tu *Presa del Cazador* te obliga a realizar una tirada de salv
 Si el ataque impacta, **tu salvación tiene éxito automáticamente**, además de aplicar los efectos normales del impacto.
 
 *Desde \< <http://dnd5ecompendium.wikidot.com/conclave:monster-slayer>\>*
-![image1](../../resources/991082a531fc4b4ebc82bfdd47bcba28.jpg)
+![image1](../../resources/991082a531fc4b4ebc82bfdd47bcba28.webp)

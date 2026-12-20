@@ -24,4 +24,4 @@ El Juramento de Venganza es un compromiso solemne para castigar a aquellos que h
 
 *Desde \<<https://5point5.fandom.com/wiki/Oath_of_Vengence>\>*
 
-![image1](../../resources/76569bacfa97472192d83dda77a08884.jpg)
+![image1](../../resources/76569bacfa97472192d83dda77a08884.webp)

@@ -4,7 +4,7 @@ updated: 2025-02-15T23:19:55
 created: 2024-09-18T22:54:39
 ---
 
-![image1](../resources/8be8a4313e4c4768ac19665bbdac2070.jpg)
+![image1](../resources/8be8a4313e4c4768ac19665bbdac2070.webp)
 Las satyxis son temibles mujeres de la isla de Styx, un lugar legendario escondido en algún lugar entre el nebuloso archipiélago Scharde. La suya es una raza antigua, conocida por su crueldad y destreza en el combate. Una vez fueron humanas, pertenecientes a una de las oleadas de colonizadores, pero por desgraciada, sus naves llegaron a una isla estaba contaminada por el veneno usó Lutheria para atacar a sus hermanos (lo que marcaría el comienzo de la Guerra de los Titanes). Esta ponzoña habría llegado hasta la isla Styx por culpa de la gigantesca tormenta desatada por su hermano Sydon.
 
 El veneno empapó la isla, corrompiendo la tierra. Cuando llegaron los colonizadores, se encontraron una isla que en apariencia parecía únicamente agreste, pero el peligro se escondía en su interior. Lentamente toda la población sucumbió a la ponzoña, aunque de manera diferente. Los varones se marchitaron hasta reducirse a cáscaras malformes. Las mujeres, sin embargo, cambiaron de diferente manera. Se convirtieron en algo inhumano, desarrollando sus característicos cuernos y una mentalidad cruel y retorcida.

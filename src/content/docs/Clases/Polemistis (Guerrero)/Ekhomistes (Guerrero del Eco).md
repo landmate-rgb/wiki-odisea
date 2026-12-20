@@ -4,7 +4,7 @@ updated: 2026-12-11T12:29:10
 created: 2024-10-05T13:54:31
 ---
 
-![image1](../../resources/739f9cfd019d477f81a54100d2e7a4f6.jpeg)
+![image1](../../resources/739f9cfd019d477f81a54100d2e7a4f6.webp)
 *«Mis enemigos creen haberme rodeado. Siempre son ellos quienes descubren demasiado tarde que están rodeados por mí.»*
 — Ekhomes, descendiente de Narciso
 

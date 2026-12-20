@@ -4,7 +4,7 @@ updated: 2025-03-05T21:00:39
 created: 2025-02-22T12:13:10
 ---
 
-![image1](../resources/446d57dcf2064f34bb06a318763c9f3c.jpg)
+![image1](../resources/446d57dcf2064f34bb06a318763c9f3c.webp)
 Automatones o Autómata es el nombre que se le da a una serie de construcciones mágicas de piedra, mármol o bronce que fueron creadas por herreros y sabios para luchar durante la Primera Guerra. Muy pocos autómatas sobrevivieron al conflicto, y la mayoría de los que lo hicieron fueron convertidos en guardianes y centinelas de varias polis.
 <span style='color:#2A3C42'></span>
 De vez en cuando, estas maravillas arcanas todavía se pueden ver vagando por Thylea sin un maestro o dirección en busca de un propósito. Los autómatas menos afortunados se han vuelto desquiciados, recordando las últimas órdenes que se les dieron durante la guerra, lo que hace que actúen como máquinas de matar erráticas.

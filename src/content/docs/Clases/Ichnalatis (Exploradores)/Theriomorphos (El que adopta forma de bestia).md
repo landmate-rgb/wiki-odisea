@@ -85,4 +85,4 @@ Pocos mortales dominan la metamorfosis como tú.
 Puedes lanzar *alter self* sobre ti mismo sin gastar espacios de conjuro ni componentes materiales. Una vez lo hagas, no podrás volver a hacerlo hasta finalizar un descanso corto o largo.
 
 Además, puedes alterar aspectos menores de tu apariencia a voluntad: el color de tus ojos, la textura de tu piel, la forma de tus uñas, el crecimiento de cuernos, garras o colmillos vestigiales y otros rasgos similares. Estos cambios son cosméticos y no proporcionan beneficios mecánicos.
-![image1](../../resources/2ce9e97db3164f9ebd146ede9e679298.jpg)
+![image1](../../resources/2ce9e97db3164f9ebd146ede9e679298.webp)

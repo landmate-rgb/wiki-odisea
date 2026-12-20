@@ -4,7 +4,7 @@ updated: 2025-02-16T00:11:37
 created: 2024-09-21T13:23:25
 ---
 
-![image1](../resources/9bc1c95390064183b200dbc9ea857d78.png)
+![image1](../resources/9bc1c95390064183b200dbc9ea857d78.webp)
 Tus primeras apariciones en los fosos de gladiadores te llevaron a apreciar cada una de las cicatrices que llevas de tus instructores y compañeros de entrenamiento. Cada cicatriz era una lección que te enseñaba cómo superar a tus oponentes y ganarte el favor de las multitudes que entretenían tus peleas. Tu tiempo en los gimnasios te dejó con una mano fuerte y un corazón fuerte. Siempre compartirás un vínculo extraordinario con los otros luchadores del foso de tu establo.
 
 **Puntuaciones de habilidad:** Fuerza, Constitución, Carisma

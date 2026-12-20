@@ -7,7 +7,7 @@ created: 2026-12-17T02:15:20
 Moirópolos (Intérprete de los hilos del destino)
 jueves, 17 de diciembre de 2026
 2:15
-![image1](../../resources/d8aba40be715463d8c7a79551a2a800f.png)
+![image1](../../resources/d8aba40be715463d8c7a79551a2a800f.webp)
 En Thylea, algunos mortales reciben el don de contemplar los hilos invisibles con los que las Moiras tejen el destino. Estos individuos aprenden a reconocer las oportunidades que otros no perciben, a interpretar los presagios y, finalmente, a intervenir en el curso de los acontecimientos.
 
 Los Moirópolos (conocidos por el pueblo llano como las Manos del Destino) son agentes de esa voluntad misteriosa. Algunos sirven conscientemente a las Moiras, mientras que otros consideran sus dones una bendición o una maldición. Sus capacidades les permiten descubrir secretos ocultos, aprovechar oportunidades aparentemente imposibles y proteger a quienes todavía tienen un papel que desempeñar en el gran tapiz del destino.

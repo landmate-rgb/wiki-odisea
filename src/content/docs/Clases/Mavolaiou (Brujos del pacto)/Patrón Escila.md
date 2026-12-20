@@ -88,4 +88,4 @@ Tras usar este rasgo, el tentáculo desaparece.
 <span style='color:black'></span>
 
 *Desde \< <http://dnd5ecompendium.wikidot.com/patron:lurker>\>*
-![image1](../../resources/a02e6b7a47b04d92a94dece7b85b78ef.jpg)
+![image1](../../resources/a02e6b7a47b04d92a94dece7b85b78ef.webp)

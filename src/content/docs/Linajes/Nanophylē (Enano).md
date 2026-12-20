@@ -90,4 +90,4 @@ Muchos enanos de campo consideran que estas palabras resumen su filosofía. Las 
 **Regalo de Yala**. Puedes usar tu acción para hacer que crezcan 4d4 uvas mágicas de la tierra a tus pies. Una criatura puede usar su acción para comer una o más de estas uvas. Comer una uva restaura 1 punto de golpe, y la uva proporciona suficiente alimento para mantener a una criatura por un día. Debes terminar un largo descanso antes de volver a usar esta habilidad.
 
 Las uvas pierden su potencia si no se han consumido dentro de las 24 horas posteriores al uso de esta habilidad. El número de uvas creadas aumenta a 8d4 en el nivel 11 y a 16d4 en el nivel 17.
-![image1](../resources/555f2fb80581464d802782ff18d473ed.jpg)
+![image1](../resources/555f2fb80581464d802782ff18d473ed.webp)

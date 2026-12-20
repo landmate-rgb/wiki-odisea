@@ -43,4 +43,4 @@ Cualquier armadura Media o Pesada construida principalmente de bronce otorga **d
 
 ## Penalización por Escudo Pesado
 Si llevas un escudo cuyo requisito de Fuerza sea superior a tu puntuación de Fuerza, tu velocidad se reduce en 10 pies y tienes **desventaja en todas las tiradas de ataque** cuerpo a cuerpo y a distancia. Esto representa el enorme esfuerzo físico que supone levantar y equilibrar el escudo mientras intentas blandir un arma.
-![image1](../resources/382657341e624b3ea5604138f8790504.jpg)
+![image1](../resources/382657341e624b3ea5604138f8790504.webp)

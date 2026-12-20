@@ -56,4 +56,4 @@ Las alabanzas y títulos heroicos que otorgas a tus compañeros adquieren un pod
 Cuando una criatura que posee uno de tus dados de Inspiración Bárdica vaya a ser reducida a 0 puntos de golpe, puede utilizar su reacción para tirar el dado de Inspiración Bárdica. En lugar de ser reducida a 0 puntos de golpe, queda con una cantidad de puntos de golpe igual al resultado obtenido.
 
 El dado de Inspiración Bárdica se pierde después de la tirada.
-![image1](../../resources/33feda991c3d433189da857f0b89d6b2.jpg)
+![image1](../../resources/33feda991c3d433189da857f0b89d6b2.webp)

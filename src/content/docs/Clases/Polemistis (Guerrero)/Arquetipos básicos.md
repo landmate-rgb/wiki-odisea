@@ -28,4 +28,4 @@ Muchos Estrategos sirvieron como oficiales en los ejércitos de las polis o apre
 Ya sea liderando una falange, desafiando a un campeón rival o enfrentándose a monstruos legendarios, los Estrategos destacan por su astucia y su dominio de las artes militares. Allí donde otros ven caos y confusión, ellos perciben oportunidades para alcanzar la victoria.
 
 *Desde \<<https://5point5.fandom.com/wiki/Battle_Master>\>*
-![image1](../../resources/2f5ba346234d4e0cac335b98c1b316e8.jpg)
+![image1](../../resources/2f5ba346234d4e0cac335b98c1b316e8.webp)

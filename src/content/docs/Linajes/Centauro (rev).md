@@ -4,7 +4,7 @@ updated: 2026-12-20T01:49:11
 created: 2023-10-03T21:11:31
 ---
 
-![image1](../resources/4248e0ae393d4c3bb666d4fc70c7c26a.jpeg)
+![image1](../resources/4248e0ae393d4c3bb666d4fc70c7c26a.webp)
 Recorriendo las estepas de Thylea con majestuosidad equina, los centauros son temidos y respetados a partes iguales por otras criaturas inteligentes. Los centauros afirman en sus leyendas ser la descendencia de un poderoso dios de la guerra, que bajó al plano de los mortales en la forma de un semental. Encuentran gran orgullo en esta herencia divina, y demandan que se los trate con el respeto pertinente.
 
 Físicamente, los centauros poseen un torso humanoide unido al cuerpo de un caballo. Loscolores de su pelaje equino son sumamente variados, presentando blancos, negros, grises y una gran amplitud de marrones, dispuestos en patrones sólidos;manchados;overos o con"calcetines". El cabello y las barbasde su cabeza suelen complementar al de su cuerpo, y su piel humanoide también presenta variaciones de los tonos más oscuros hacia la palidez más pronunciada.

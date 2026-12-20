@@ -5,7 +5,7 @@ created: 2024-09-22T21:18:22
 ---
 
 Aedos (Bardos)
-![image1](../resources/3fa5521c0b4046348a8a69056bb29811.jpg)
+![image1](../resources/3fa5521c0b4046348a8a69056bb29811.webp)
 domingo, 22 de septiembre de 2024
 21:18
 

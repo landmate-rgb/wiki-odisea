@@ -4,7 +4,7 @@ updated: 2026-12-17T10:48:04
 created: 2024-10-01T21:41:29
 ---
 
-![image1](../../resources/495db0f8a84241e5b3ff5afb002a6f0b.png)
+![image1](../../resources/495db0f8a84241e5b3ff5afb002a6f0b.webp)
 Los lestes son salteadores, saqueadores y mercenarios que han aprendido a sobrevivir mediante la fuerza bruta, la intimidación y la violencia despiadada. A diferencia de otros pícaros, que confían en el sigilo, la astucia o la precisión de sus armas, los lestes prefieren imponerse a sus enemigos mediante golpes contundentes, amenazas y ataques oportunistas. No buscan un combate honorable, sino una victoria rápida, y aprovechan cualquier debilidad de sus adversarios para conseguirla.
 
 En Thylea, los lestes abundan entre los bandidos que acechan los caminos, los piratas que saquean las costas y los mercenarios que venden sus servicios al mejor postor. Algunos forman parte de bandas de proscritos que se refugian en las montañas y los bosques, mientras que otros sirven como matones a comerciantes sin escrúpulos, nobles ambiciosos o tiranos. Aunque muchos son simples criminales, también hay entre ellos guerreros endurecidos por la adversidad que recurren a métodos brutales porque han aprendido que la supervivencia exige aprovechar cualquier ventaja.

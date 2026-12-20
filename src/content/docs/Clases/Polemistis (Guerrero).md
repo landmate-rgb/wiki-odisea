@@ -4,7 +4,7 @@ updated: 2026-12-10T23:31:15
 created: 2024-09-22T12:26:09
 ---
 
-![image1](../resources/d8db48856f2f408bbf67d0b5f8d0f211.jpg)
+![image1](../resources/d8db48856f2f408bbf67d0b5f8d0f211.webp)
 Los **Polemistai** forman el grueso de los aventureros de Thylea. En una tierra marcada por las guerras, las rivalidades entre polis y las amenazas de monstruos y titanes, la mayoría de los ciudadanos libres están llamados a empuñar las armas cuando la necesidad lo exige.
 
 Puedes proceder de casi cualquier estrato de la sociedad: un guerrero al servicio de un rey o tirano, un veterano de las Guerras Titánicas, un mercenario que vende su lanza al mejor postor o un miembro de la guardia de la ciudad de Mytros. Sea cual sea tu origen, los dioses te han concedido la disciplina, el valor y la habilidad necesarios para sobrevivir en el campo de batalla.

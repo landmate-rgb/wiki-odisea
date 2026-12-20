@@ -106,4 +106,4 @@ Los guerreros encuentran valor al contemplarte. Los monstruos reconocen que se e
 Tu nombre ya no es simplemente el de un mortal.
 
 Es el de una historia que será recordada durante generaciones.
-![image1](../../resources/f3ea0ca1bfc84e26a43ac8c1671afbc8.jpg)
+![image1](../../resources/f3ea0ca1bfc84e26a43ac8c1671afbc8.webp)

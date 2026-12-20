@@ -49,4 +49,4 @@ Los minotauros tienen los siguientes rasgos.
 **Sentido del Laberinto.** Posees un instinto innato para orientarte en construcciones complejas. Tienes ventaja en las pruebas de Inteligencia y Sabiduría realizadas para no perderte en edificios, ruinas, cavernas o laberintos.
 
 **Idiomas.** Puedes hablar, leer y escribir Común y Gigante.
-![image1](../resources/8b6395fe1c5f463ba86e3e7a6ab17efe.jpg)
+![image1](../resources/8b6395fe1c5f463ba86e3e7a6ab17efe.webp)

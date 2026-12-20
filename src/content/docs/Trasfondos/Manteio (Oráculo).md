@@ -7,7 +7,7 @@ created: 2024-09-29T01:01:59
 Manteio (Oráculo)
 domingo, 29 de septiembre de 2024
 1:01
-![image1](../resources/100c5cca9b414781b9c2957ee4cc2a6b.jpg)
+![image1](../resources/100c5cca9b414781b9c2957ee4cc2a6b.webp)
 You served as an oracle and received visions from a deity. These visions could be induced by fumes or consumed intoxicants in a
 temple or holy site. The powers given take their toll, and many oracles retire after a few years. Oracles do not remember the prophecies they
 spoke while entranced though retired oracles have flashbacks of the visions.

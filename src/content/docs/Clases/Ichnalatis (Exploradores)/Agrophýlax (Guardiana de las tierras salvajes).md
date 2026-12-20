@@ -4,7 +4,7 @@ updated: 2026-11-05T15:50:24
 created: 2024-09-22T18:38:29
 ---
 
-![image1](../../resources/ff3adb417bca4c949f95021c6c2ea7e0.jpg)
+![image1](../../resources/ff3adb417bca4c949f95021c6c2ea7e0.webp)
 *«Observa el sendero, escucha el viento y vigila a tus compañeras. La bestia siempre puede regresar; una vida perdida jamás.»*
 — Proverbio de las Agrophýlakes
 

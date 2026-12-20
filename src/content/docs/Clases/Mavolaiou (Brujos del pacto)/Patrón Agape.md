@@ -4,7 +4,7 @@ updated: 2026-12-08T00:26:10
 created: 2024-10-05T11:37:18
 ---
 
-![image1](../../resources/10755951aed7466db4879820d70746fc.jpg)
+![image1](../../resources/10755951aed7466db4879820d70746fc.webp)
 *«El amor desafía al tiempo, a la distancia e incluso a la muerte. Allí donde los dioses ven el final de un viaje, algunos vínculos encuentran la fuerza para perdurar.»*
 
 Tu patrón no es un dios, un titán ni una criatura de otro mundo. Es el espíritu de alguien que te amó de forma tan profunda que ni siquiera la muerte pudo romper el vínculo que compartíais.

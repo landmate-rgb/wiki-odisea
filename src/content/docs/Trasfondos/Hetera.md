@@ -4,7 +4,7 @@ updated: 2025-02-16T00:04:49
 created: 2025-02-02T20:50:03
 ---
 
-![image1](../resources/52bc7d06a23d442ab7025e3391cf2aeb.jpg)
+![image1](../resources/52bc7d06a23d442ab7025e3391cf2aeb.webp)
 Las heteras son un grupo distinguido de mujeres en Thylea. A diferencia de la mayoría de las mujeres, las heteras reciben educación, poseen independencia económica y pueden alcanzar un gran poder social. Son conocidas por su belleza, inteligencia y habilidades en diversas artes, como la música, la danza y la conversación.
 
 Las heteras suelen acompañar a hombres en los simposios (reuniones festivas de políticos, filósofos, artistas y eruditos) y son respetadas por sus opiniones y creencias. Aunque algunas heteras también ofrecen servicios sexuales, su rol no se limita a esto; también proporcionaban compañía intelectual y emocional1.

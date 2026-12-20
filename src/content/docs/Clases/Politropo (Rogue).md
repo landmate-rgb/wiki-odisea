@@ -28,4 +28,4 @@ En las historias cantadas por los poetas, los mayores triunfos suelen pertenecer
 **
 
 *Desde \< <https://www.dndbeyond.com>\>*
-![image1](../resources/64160c682bb547058877f0ee9a9878b3.jpg)
+![image1](../resources/64160c682bb547058877f0ee9a9878b3.webp)

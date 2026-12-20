@@ -4,7 +4,7 @@ updated: 2026-09-26T23:56:07
 created: 2025-02-01T14:00:56
 ---
 
-![image1](../../resources/f62a54e341f94da1ba9be6d0bbcea89d.jpg)
+![image1](../../resources/f62a54e341f94da1ba9be6d0bbcea89d.webp)
 Los paladines que hacen el Juramento de la Polis son devotos guardianes de sus ciudades. Creen que el camino hacia una ciudad próspera y duradera radica en el delicado equilibrio de la fuerza y la diplomacia, la guerra y la democracia. Firmes defensores de su polis, están preparados para hacer frente a cualquier amenaza, ya provenga de más allá de las murallas de la ciudad o del corazón de su gente.
 
 Aquellos que siguen el Juramento de la Polis son conocidos como Guardianes de la Puerta. Entienden que la verdadera fuerza de la ciudad no reside en sus murallas ni en sus armas, sino en la unidad y el bienestar de sus ciudadanos. Estos paladines se esfuerzan por predicar con el ejemplo, encarnando las virtudes del sacrificio y el deber cívico. Un camino hacia una polis armoniosa y próspera requiere paciencia, comprensión y la voluntad de tomar decisiones difíciles por el bien común.

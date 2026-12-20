@@ -4,7 +4,7 @@ updated: 2026-10-09T20:35:46
 created: 2023-10-03T21:11:59
 ---
 
-![image1](../resources/a0754e7e76854dc9b79d931cdd9f1182.jpg)
+![image1](../resources/a0754e7e76854dc9b79d931cdd9f1182.webp)
 Los elfos son los últimos herederos de una edad olvidada.
 
 Mucho antes de que las polis humanas dominaran las costas de Thylea y antes de que los reinos enanos extendieran sus caminos desde Kor Erebos, los elfos alzaron ciudades cuya grandeza rivalizaba con la de los propios dioses. Sus puertos recibían naves llegadas de todos los rincones del mundo, sus filósofos debatían los secretos del cosmos y sus arquitectos levantaban monumentos destinados a desafiar al tiempo.

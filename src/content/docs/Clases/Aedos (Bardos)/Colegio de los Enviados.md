@@ -7,7 +7,7 @@ created: 2024-09-29T01:09:11
 Colegio de los Enviados
 domingo, 29 de septiembre de 2024
 1:09
-![image1](../../resources/8ae5fa72afb2461d8b0256be7ece8641.jpg)
+![image1](../../resources/8ae5fa72afb2461d8b0256be7ece8641.webp)
 Los **Enviados** forman una tradición poco común entre los bardos de Thylea. No constituyen una escuela formal, sino una red de diplomáticos, heraldos y mediadores al servicio de reyes, templos y ciudades. Allí donde los juramentos amenazan con romperse y los conflictos se acercan, un Enviado es enviado para restaurar el diálogo antes de que corra la sangre.
 Desde los días posteriores al Juramento de la Paz, los gobernantes de Thylea han reconocido la necesidad de personas capaces de cruzar fronteras y negociar entre pueblos rivales. Los Enviados disfrutan de una libertad de movimiento poco habitual, viajando entre polis, territorios centauros, asentamientos de sirenas y otras comunidades donde los forasteros rara vez son bien recibidos.
 

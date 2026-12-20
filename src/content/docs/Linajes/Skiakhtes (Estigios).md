@@ -26,4 +26,4 @@ Los nombres de los estigios se suelen corresponder con tres categorías. Los nac
 # Rasgos raciales de los estigios
 Puedes encontrar las estadísticas de un personaje estigio consultando los de un tiefling en el Manual del Jugador
 
-![image1](../resources/ac580f0743ea4f29bb35830a040d3464.jpg)
+![image1](../resources/ac580f0743ea4f29bb35830a040d3464.webp)

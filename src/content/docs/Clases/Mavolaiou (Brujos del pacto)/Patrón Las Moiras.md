@@ -4,7 +4,7 @@ updated: 2026-12-07T22:00:53
 created: 2024-10-02T20:59:59
 ---
 
-![image1](../../resources/f59023d1e15849efbc9d0f697decb5bd.jpg)
+![image1](../../resources/f59023d1e15849efbc9d0f697decb5bd.webp)
 «Las Moiras no son crueles ni compasivas. El telar no ama los hilos que teje.»
 
 Tu patrón de otro mundo no es una única entidad, sino el antiguo aquelarre de las Tres Moiras: **Cloto, Láquesis y Átropos**. Desde los albores de Thylea, mucho antes de la llegada de los Sidón, la ascensión de los Cinco Dioses o la Guerra de los Titanes, estas enigmáticas hermanas han tejido el tapiz del destino de mortales e inmortales.

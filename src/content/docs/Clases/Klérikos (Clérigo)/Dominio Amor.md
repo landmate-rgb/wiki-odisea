@@ -41,4 +41,4 @@ Starting at 8th level, all spells of the enchantment school that you cast last t
 Starting at 17th level, you gain an unearthly beauty. You do not age anymore, and your body becomes as it was when you were healthiest, fittest, and most attractive. Targets have disadvantage on enchantment and illusion spells you cast.
 
 Additionally, when your spell ends, the target thinks that every action they took was of their own free will and never turn hostile because of it. Additionally, you can cast sanctuary on yourself as a free action.
-![image1](../../resources/8ca0b28322b748f2acdc6b980dc741c5.jpg)
+![image1](../../resources/8ca0b28322b748f2acdc6b980dc741c5.webp)

@@ -4,7 +4,7 @@ updated: 2026-12-19T00:25:13
 created: 2024-10-06T12:02:05
 ---
 
-![image1](../../resources/48a772a6ec1b48a2bddbcaa8313d0c90.jpg)
+![image1](../../resources/48a772a6ec1b48a2bddbcaa8313d0c90.webp)
 El dominio de la profecía se enfoca en predecir el peligro y prevenir resultados dañinos. Los clérigos de este dominio también son conocidos como "oráculos". Los oráculos prestan especial atención a los sueños, los pensamientos intuitivos y las visiones alucinatorias. Se cree ampliamente que son capaces de predecir el futuro, aunque sus visiones a menudo se malinterpretan.
 
 Viven según la frase: "conócete a ti mismo". Los oráculos a menudo llevan consigo variedades especiales de incienso y agua bendita. El agua bendita puede hervirse para producir vapores, que el oráculo inhala para entrar en un estado de trance. Durante tal trance, el oráculo se retuerce y gime mientras experimentan destellos de perspicacia divina. A menudo emplean escribas para escribir sus palabras, de modo que puedan ser recordadas más tarde.

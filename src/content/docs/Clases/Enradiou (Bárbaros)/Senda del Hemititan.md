@@ -4,7 +4,7 @@ updated: 2026-08-27T22:53:18
 created: 2024-09-29T12:27:19
 ---
 
-![image1](../../resources/e755646ff77541e5829a4b9fbb22450b.jpg)
+![image1](../../resources/e755646ff77541e5829a4b9fbb22450b.webp)
 Algunas personas nacen con una fuerza aparentemente imposible, exhibiendo músculos impresionantes incluso antes de aprender a hablar o caminar. Tales hombres y mujeres aprenden rápidamente que todo lo bueno de este mundo se puede obtener mediante el ejercicio de un poder abrumador. Algunos los consideran una bendición de los antiguos titanes, mientras que otros los temen o los desprecian.
 
 Como una de esas personas, sabes que la fuerza es lo que determina el valor de uno en el mundo: la fuerza para aplastar a tus enemigos e impresionar a tus aliados. Saboreas la oportunidad de mostrar tu gran fuerza, ya sea en la batalla o en la competencia amistosa. Tu increíble fuerza te permite lograr hazañas increíbles que dejarán a tus enemigos llorando de angustia.

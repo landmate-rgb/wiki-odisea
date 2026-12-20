@@ -73,4 +73,4 @@ Una vez utilices este rasgo, no podrás volver a hacerlo hasta finalizar un desc
 
 Basado en el **Soulguide** publicada en *Wrath of Olympus*
 
-![image1](../../resources/fd7e4c7cdd494106af071a97603a3a1c.jpg)
+![image1](../../resources/fd7e4c7cdd494106af071a97603a3a1c.webp)

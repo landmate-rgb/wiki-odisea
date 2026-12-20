@@ -4,7 +4,7 @@ updated: 2026-12-20T01:29:17
 created: 2026-12-17T11:08:07
 ---
 
-![image1](../../resources/27986f29553b4219a401de324bcc2260.png)
+![image1](../../resources/27986f29553b4219a401de324bcc2260.webp)
 La hospitalidad es una de las leyes más antiguas y sagradas de Thylea. Ofrecer alimento, refugio y protección a un viajero constituye un deber que vincula tanto al anfitrión como al huésped. Quebrantar esta confianza supone una ofensa contra los dioses y los juramentos que sostienen el orden del mundo.
 
 Los klerikoi de este dominio protegen los hogares, bendicen las mesas y ofrecen refugio a quienes lo necesitan. Actúan como mediadores y guardianes de la paz, pero también como ejecutores del castigo divino contra quienes traicionan la hospitalidad recibida o derraman sangre bajo un techo sagrado.

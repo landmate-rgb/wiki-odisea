@@ -4,7 +4,7 @@ updated: 2026-09-22T15:54:44
 created: 2026-09-22T15:34:37
 ---
 
-![image1](../resources/86a7b19b48e34f09ad61d5957cba3e12.jpg)
+![image1](../resources/86a7b19b48e34f09ad61d5957cba3e12.webp)
 # LAS AMAZONAS DE THEMIS
 
 Las amazonas de Themis constituyen una de las sociedades más antiguas y aisladas de Thylea. Habitan la gran isla de Themis, situada en el Golfo Cerúleo, lejos de las rutas marítimas habituales del continente. Aunque los marinos conocen su existencia y algunos comerciantes se aventuran ocasionalmente hasta sus costas, las amazonas no mantienen relaciones diplomáticas permanentes con ninguna polis y consideran su independencia uno de los pilares fundamentales de su identidad.

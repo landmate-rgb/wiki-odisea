@@ -4,7 +4,7 @@ updated: 2026-12-15T14:38:35
 created: 2024-09-22T21:32:41
 ---
 
-![image1](../../resources/811b6c2238294dfa9e000679dd5d5e92.jpg)
+![image1](../../resources/811b6c2238294dfa9e000679dd5d5e92.webp)
 Los bardos del Colegio de la Elocuencia consideran la palabra hablada el mayor instrumento de poder conocido por los mortales. Para ellos, una idea expresada con claridad puede derribar muros más sólidos que un ariete, mientras que un discurso memorable puede inspirar a héroes o cambiar el destino de ciudades enteras.
 En las polis de Thylea, la retórica es considerada una de las más nobles artes. Los miembros de este colegio estudian filosofía, poesía, historia y lógica, perfeccionando su capacidad para conmover corazones y convencer mentes. Son maestros tanto de los argumentos racionales como de las apelaciones a la emoción, capaces de adaptar cada palabra a la audiencia que tienen delante.
 

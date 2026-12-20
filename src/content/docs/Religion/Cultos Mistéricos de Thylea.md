@@ -156,4 +156,4 @@ Consecuencias posibles:
 **Conversión Heroica**
 Un dios rival reclama al personaje tras una gran hazaña.
 Este proceso suele formar parte de la narrativa de campaña y constituye un acontecimiento excepcional.
-![image1](../resources/9e7eb217c2e44905bb6e208fa8b9ea1b.jpg)
+![image1](../resources/9e7eb217c2e44905bb6e208fa8b9ea1b.webp)

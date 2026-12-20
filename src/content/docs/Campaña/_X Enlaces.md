@@ -14,7 +14,7 @@ created: 2024-09-29T10:59:41
 
 [Odyssey](https://uk.pinterest.com/vagancia/odyssey/)
 
-![image1](../resources/a071dc5cc9174c54bb329cae1cc865cf.png)
+![image1](../resources/a071dc5cc9174c54bb329cae1cc865cf.webp)
 
 [The Setting – Amazons vs Valkyries (bloodstone-press.com)](https://bloodstone-press.com/Amazons-vs-Valkyries/the-setting/)
 

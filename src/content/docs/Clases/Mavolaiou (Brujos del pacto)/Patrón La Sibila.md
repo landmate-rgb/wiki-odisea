@@ -4,7 +4,7 @@ updated: 2026-11-22T18:05:23
 created: 2026-11-22T16:19:44
 ---
 
-![image1](../../resources/9f101469493040cc80c43780a19b076b.jpg)
+![image1](../../resources/9f101469493040cc80c43780a19b076b.webp)
 **La Sibila**
 *«El destino pertenece a las Moiras. El conocimiento de ese destino pertenece a quienes se atreven a escucharlo.»* — Inscripción hallada en las ruinas de un santuario olvidado
 

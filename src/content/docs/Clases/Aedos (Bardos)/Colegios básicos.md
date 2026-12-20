@@ -4,7 +4,7 @@ updated: 2026-12-12T20:00:28
 created: 2024-09-24T21:16:04
 ---
 
-![image1](../../resources/7068a7b5021447b6a831729be6677c04.jpg)
+![image1](../../resources/7068a7b5021447b6a831729be6677c04.webp)
 # Colegio de la Danza
 Los aedos del **Colegio de la Danza** creen que las palabras de las Musas no se expresan únicamente mediante la voz o la música. Para ellos, la armonía divina también se manifiesta en el movimiento de los astros, en las olas del mar y en los pasos de los mortales. Cada gesto, giro y salto forma parte de una coreografía cósmica que conecta todas las cosas con el orden sagrado del mundo.
 Los discípulos de este colegio consideran la danza una forma de arte superior, capaz de transmitir emociones, relatos y verdades que ninguna lengua puede expresar por completo. Sus actuaciones mezclan gracia, atletismo y belleza, evocando las danzas rituales dedicadas a los dioses y a las Musas desde la Edad Mítica.

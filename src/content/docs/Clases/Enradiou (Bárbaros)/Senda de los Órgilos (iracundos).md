@@ -71,4 +71,4 @@ Una vez que utilices este rasgo con éxito, no podrás volver a hacerlo hasta qu
 
 *Desde \<<https://www.5esrd.com/database/classoption/path-of-the-wrathful/>\>*
 **5E RPG: Infernal Adventures**
-![image1](../../resources/4b643c12418244f281f43b8c2920c70e.jpeg)
+![image1](../../resources/4b643c12418244f281f43b8c2920c70e.webp)

@@ -4,7 +4,7 @@ updated: 2026-12-11T12:33:36
 created: 2024-09-24T22:28:50
 ---
 
-![image1](../../resources/feb1fe3de51c47b5b8d63d22ba15f597.jpg)
+![image1](../../resources/feb1fe3de51c47b5b8d63d22ba15f597.webp)
 *«Quien sólo ha visto un mar en calma no es marinero; quien ha visto la ira de Sydon y aún navega es un Argonauta.»* — Capitán Phokos de Mytros
 
 El mar es una de las regiones más peligrosas de Thylea. Sus aguas albergan monstruos ancestrales, depredadores gigantescos y horrores olvidados que acechan bajo las olas. Quienes se ganan la vida navegando por el Mar Olvidado deben aprender rápidamente a combatir o perecer.

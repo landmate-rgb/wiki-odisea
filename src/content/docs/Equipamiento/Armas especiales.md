@@ -19,4 +19,4 @@ The warspear is a heavy broad-bladed spear that usually has another blade on the
 
 Warspear 20 GP 1d8 8 8 lbs. Thrown (range 20/60), Versatile (1d10), Special
 
-![image1](../resources/fe065607d137476194da903eec121cd8.jpeg)
+![image1](../resources/fe065607d137476194da903eec121cd8.webp)

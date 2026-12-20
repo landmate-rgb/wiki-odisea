@@ -4,7 +4,7 @@ updated: 2026-09-21T18:46:21
 created: 2025-03-03T23:52:28
 ---
 
-![image1](../../resources/da3feb15e71c40c8bc535d9d01f839b7.png)
+![image1](../../resources/da3feb15e71c40c8bc535d9d01f839b7.webp)
 *«La verdadera victoria no consiste en sobrevivir, sino en alcanzar una gloria que perdure cuando nuestros nombres ya no puedan pronunciarse.»*
 **Máxima de los Juramentados de Niké**
 El Juramento de Niké representa la devoción a la Victoria como la más alta aspiración de los héroes. Sus paladines combaten en primera línea, quebrando a los enemigos de la civilización y sosteniendo a sus compañeros en los momentos más oscuros. A aquellos que entregan su vida con honor les conceden los ritos sagrados que preparan el alma para su último viaje. Para los juramentados de Niké, ninguna muerte noble es en vano, pues la verdadera victoria no consiste solo en sobrevivir, sino en alcanzar una gloria que será recordada por las generaciones venideras.

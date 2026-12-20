@@ -4,7 +4,7 @@ updated: 2026-11-01T00:32:31
 created: 2024-09-21T16:16:14
 ---
 
-![image1](../resources/afb635bc91254ce28c175bf9496eeaa4.jpg)
+![image1](../resources/afb635bc91254ce28c175bf9496eeaa4.webp)
 "Los caminos de Thylea no están marcados por adoquines de mármol ni por estelas de piedra, sino por huellas de garras en el barro de los pantanos, por ramas desgajadas por los centauros en la espesura y por el rastro invisible de los monstruos que descienden del Monte Ares. Mientras los ciudadanos de Mytros y Estigia duermen bajo la protección de sus altas murallas, el Ichnalatis camina en la penumbra de los bosques sin sendero, vigilando la frontera entre la civilización de los mortales y la furia salvaje de los Titanes."
 
 En Thylea, los exploradores no son simples ermitaños solitarios; son peritos del territorio, sabios de la naturaleza salvaje y devotos de deidades de la caza y la frontera, como Artemisa o Pan, o supervivientes natos del desolado interior de Thylea.

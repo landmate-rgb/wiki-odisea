@@ -4,7 +4,7 @@ updated: 2026-08-19T00:09:59
 created: 2023-10-03T21:05:41
 ---
 
-![image1](../resources/5f423cb386e94bc0b3482f51cf965698.jpg)
+![image1](../resources/5f423cb386e94bc0b3482f51cf965698.webp)
 *«Canto a la Tierra, madre de todas las cosas, cuna de firme fundamento, la más antigua de las deidades, que nutre a cuanto existe sobre el suelo sagrado... A ti te pertenece otorgar la fuerza de la vida a los hombres mortales, y a ti te pertenece arrebatarla. Dichoso aquel a quien decides honrar en tu espíritu, pues de ti emana el vigor indomable.»*
 — **<u>Himno Homérico a Gea</u>**
 
