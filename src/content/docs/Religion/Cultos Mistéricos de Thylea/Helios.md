@@ -278,5 +278,3 @@ TABÚES
 • Profanar santuarios ancestrales
 Creo que Helios funciona mejor no como un "dios menor", sino como el primero de una nueva categoría: **las Potencias Primordiales**, reliquias vivientes de una era anterior a Titanes, Dioses y Dragonlords. Esto le da un sabor único dentro del panteón y justifica que su culto sea pequeño, antiguo y misterioso, pero aun así perfectamente válido dentro de tu sistema de cultos mistéricos.
 
-*Desde \<<https://copilot.com/chat/conversation/da1eb690-53f7-4b09-b2ec-3a9657cf779b?fromcode=cmm9tzigufu&hasLW=true>\>*
-

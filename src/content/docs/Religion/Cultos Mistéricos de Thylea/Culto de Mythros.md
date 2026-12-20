@@ -251,5 +251,3 @@ TABÚES
 • Traicionar a los protegidos
 • Permitir injusticias graves
 Mi impresión es que esta versión de Mytros se siente mucho más **Atenea + Helios + Hestia cívica** que la versión original de *Odyssey of the Dragonlords*, encajando mejor con la helenización que estás haciendo y proporcionando opciones atractivas tanto para guerreros como para personajes sociales o lanzadores de conjuros sin romper el equilibrio de 5e.
-
-*Desde \<<https://copilot.com/chat/conversation/da1eb690-53f7-4b09-b2ec-3a9657cf779b?fromcode=cmm9tzigufu&hasLW=true>\>*

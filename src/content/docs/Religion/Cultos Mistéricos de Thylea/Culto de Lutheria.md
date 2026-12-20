@@ -288,5 +288,3 @@ Con Lutheria queda completo el bloque de los **Siete Grandes Poderes de Thylea**
 | Lutheria  | Muerte y Misterio |
 A partir de aquí entramos en una categoría mucho más propia de tu helenización: los **Dioses Menores, Héroes Divinizados y Potencias Locales**. Creo que el primer candidato natural debería ser **Kyrah**, porque en muchos sentidos funciona ya como una heroína semidivina y patrona de los bardos, poetas y narradores, ocupando un espacio religioso que actualmente ningún otro culto cubre.
 
-*Desde \<<https://copilot.com/chat/conversation/da1eb690-53f7-4b09-b2ec-3a9657cf779b?fromcode=cmm9tzigufu&hasLW=true>\>*
-

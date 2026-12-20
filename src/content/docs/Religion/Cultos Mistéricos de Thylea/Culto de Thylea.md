@@ -279,5 +279,3 @@ Con Thylea quedan definidos los **Cinco Dioses** y resulta interesante observar 
 - **Thylea**: protección, fertilidad y equilibrio.
 A partir de aquí entramos en una categoría distinta. Los siguientes cultos, **Sydon** y **Lutheria**, no deberían percibirse como religiones cívicas respetables, sino como auténticos **Misterios Oscuros**, más cercanos a los cultos órficos, dionisíacos extremos o mistéricos ctónicos, donde el poder ofrecido es tentador pero exige mayores riesgos, sacrificios y tabúes. Esa diferencia debería reflejarse tanto en el tono como en la obtención de Piedad.
 
-*Desde \<<https://copilot.com/chat/conversation/da1eb690-53f7-4b09-b2ec-3a9657cf779b?fromcode=cmm9tzigufu&hasLW=true>\>*
-

@@ -273,5 +273,3 @@ Con Volkan queda completado el núcleo civilizador de los Cuatro Grandes Dioses.
 - **Volkan:** creación, trabajo y transformación.
 El siguiente culto debería ser **Thylea**, que es probablemente el más complejo, pues actúa simultáneamente como diosa, tierra viva, madre primordial y contrapeso tanto de los Cinco Dioses como de los Titanes. Su culto debería sentirse mucho más mistérico y chamánico que los anteriores.
 
-*Desde \<<https://copilot.com/chat/conversation/da1eb690-53f7-4b09-b2ec-3a9657cf779b?fromcode=cmm9tzigufu&hasLW=true>\>*
-

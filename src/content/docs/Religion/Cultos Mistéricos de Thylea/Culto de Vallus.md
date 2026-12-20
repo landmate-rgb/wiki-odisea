@@ -270,5 +270,3 @@ Con Mytros, Pythor y Vallus ya definidos, empieza a dibujarse una estructura muy
 - **Vallus** representa la sabiduría y la excelencia intelectual.
 El siguiente culto lógico sería **Volkan**, completando la tétrada de los Cinco Dioses mediante el dominio del fuego, la forja, la artesanía y la creación.
 
-*Desde \<<https://copilot.com/chat/conversation/da1eb690-53f7-4b09-b2ec-3a9657cf779b?fromcode=cmm9tzigufu&hasLW=true>\>*
-

@@ -266,5 +266,3 @@ TABÚES
 • Gloria inmerecida
 • Humillar a los derrotados
 Este culto queda deliberadamente más orientado a personajes marciales que el de Mytros, pero sus tres Milagros siguen siendo útiles para guerreros, exploradores, pícaros, bardos y lanzadores de conjuros, manteniendo la filosofía que hemos establecido para todo el sistema. El siguiente culto natural sería **Vallus**, que aportaría el eje de sabiduría, conocimiento, estrategia, profecía y gobierno, completando así la tríada fundamental Mytros-Pythor-Vallus.
-
-*Desde \<<https://copilot.com/chat/conversation/da1eb690-53f7-4b09-b2ec-3a9657cf779b?fromcode=cmm9tzigufu&hasLW=true>\>*

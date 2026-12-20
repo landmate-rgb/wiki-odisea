@@ -272,6 +272,3 @@ TABÚES
 • Abandonar a los seguidores
 • Negar la fuerza de la tormenta
 Observa que he evitado presentar a Sydon como un dios "malvado". Desde una perspectiva helénica resulta mucho más interesante concebirlo como un **Titán legítimo que representa una visión alternativa del cosmos**: la supremacía de la naturaleza indómita frente al proyecto civilizador de los Cinco Dioses. Eso hace mucho más plausible que héroes, marineros, aristócratas costeros o incluso aventureros virtuosos puedan sentirse atraídos por sus Misterios sin convertirse automáticamente en villanos.
-
-*Desde \<<https://copilot.com/chat/conversation/da1eb690-53f7-4b09-b2ec-3a9657cf779b?fromcode=cmm9tzigufu&hasLW=true>\>*
-
