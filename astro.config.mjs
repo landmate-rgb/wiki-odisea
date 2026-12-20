@@ -40,6 +40,11 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'Trasfondos' } }],
 				},
 				{
+					label: 'Sendas épicas',
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'Sendas epicas', collapsed: true } }],
+				},
+				{
 					label: 'Rasgos',
 					collapsed: true,
 					items: [{ autogenerate: { directory: 'Rasgos' } }],
