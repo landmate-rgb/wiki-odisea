@@ -70,5 +70,3 @@ Una vez utilizas este rasgo, no puedes volver a hacerlo hasta finalizar un desca
 Las Sibilas adoptan muchas formas. Algunas son profetisas inmortales que habitan santuarios olvidados. Otras son espíritus vinculados a antiguos templos o ecos de videntes legendarias que contemplaron el destino de Thylea en los albores de la Primera Guerra. Incluso se rumorea que ciertas Sibilas son manifestaciones de la propia voluntad del Destino, encargadas de observar sin intervenir.
 
 Quienes establecen un pacto con una Sibila descubren pronto una verdad inquietante: conocer el futuro no significa tener el poder de cambiarlo. A veces, sólo permite contemplar con claridad la tragedia que se aproxima.
-
-*Desde \<<https://copilot.com/chat/conversation/5e248702-a57b-4831-8700-e261d7c51a36?msockid=05abaa9c17e66c712d68bc2f16dc6db1>\>*
