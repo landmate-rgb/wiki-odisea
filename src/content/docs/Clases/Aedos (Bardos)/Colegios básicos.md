@@ -1,5 +1,5 @@
 ---
-title: _Colegios básicos
+title: Colegios básicos
 updated: 2026-12-12T20:00:28
 created: 2024-09-24T21:16:04
 ---

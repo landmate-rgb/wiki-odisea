@@ -1,5 +1,5 @@
 ---
-title: _Sendas básicas
+title: Sendas básicas
 updated: 2025-02-01T18:09:27
 created: 2024-09-23T21:16:05
 ---

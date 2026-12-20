@@ -1,5 +1,5 @@
 ---
-title: _Patrones básicos
+title: Patrones básicos
 updated: 2026-12-03T11:01:58
 created: 2024-10-02T21:00:43
 ---

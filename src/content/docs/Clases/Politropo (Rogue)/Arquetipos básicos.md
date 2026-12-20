@@ -1,5 +1,5 @@
 ---
-title: _Arquetipos básicos
+title: Arquetipos básicos
 updated: 2026-12-16T01:22:29
 created: 2026-12-16T01:06:47
 ---

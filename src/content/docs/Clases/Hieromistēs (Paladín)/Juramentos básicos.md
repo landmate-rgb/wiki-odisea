@@ -1,5 +1,5 @@
 ---
-title: _Juramentos básicos
+title: Juramentos básicos
 updated: 2025-02-01T18:09:15
 created: 2024-09-24T20:46:58
 ---
