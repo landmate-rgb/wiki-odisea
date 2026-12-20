@@ -4,8 +4,6 @@ updated: 2026-10-09T18:25:08
 created: 2026-10-09T18:24:48
 ---
 
-Perfecto. Creo que la clave es que el texto se lea como una religión plenamente funcional dentro de D&D, con sacerdotes, templos y milagros reales, pero sin resolver jamás el misterio de dónde procede realmente ese poder. Eso le da un sabor muy helénico y muy apropiado para *Odyssey of the Dragonlords*.
-
 **YALA, LA QUE ABANDONÓ LA MONTAÑA**
 **Títulos:** La Constructora, Madre de los Campos, Primera Arquitecta, Dama de los Viñedos
 **Símbolo Sagrado:** Una copa de vino y un cincel cruzados sobre una rama de olivo.
@@ -78,5 +76,3 @@ Cuando un artesano termina su aprendizaje, coloca una piedra ceremonial en una o
 Los clérigos, druidas y sabios que siguen las enseñanzas de Yala suelen emprender viajes para fundar comunidades, restaurar monumentos olvidados, proteger rutas comerciales o recuperar conocimientos perdidos.
 Muchos consideran que explorar el mundo y transmitir lo aprendido es la forma más pura de honrar a la heroína.
 Para ellos, una ciudad bien gobernada, una cosecha abundante o un puente que sobreviva siglos constituyen milagros tan valiosos como derrotar a un monstruo legendario.
-
-*Desde \<<https://copilot.com/chat/conversation/ec6fa890-598d-4735-a2b8-9335e0206d9b?fromcode=cmm9tzigufu&sessionId=f7fc79ce-8fd3-761a-16a8-0a6a2a2dc348&hasLW=true>\>*
