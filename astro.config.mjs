@@ -11,6 +11,7 @@ export default defineConfig({
 		starlight({
 			title: 'Odisea de los Señores Dragones',
 			description: 'Wiki de campaña, clases, linajes, religión y regiones de Thylea.',
+			customCss: ['./src/styles/custom.css'],
 			defaultLocale: 'root',
 			locales: {
 				root: {
