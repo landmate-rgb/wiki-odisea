@@ -1,0 +1,29 @@
+---
+title: Odisea de los Señores Dragones
+description: Wiki de la campaña ambientada en el mundo mítico de Thylea.
+template: splash
+hero:
+  tagline: Compendio de campaña, clases, linajes, trasfondos, religión y regiones de Thylea.
+  actions:
+    - text: Explorar Thylea
+      link: ./campaña/el-mundo-de-thylea/
+      icon: right-arrow
+    - text: Ver clases
+      link: ./clases/aedos-bardos/
+      variant: minimal
+---
+
+import { LinkCard, CardGrid } from '@astrojs/starlight/components';
+
+## Secciones principales
+
+<CardGrid>
+	<LinkCard title="Campaña" href="./campaña/el-mundo-de-thylea/" description="El mundo de Thylea, línea temporal, poderes y guía de nombres." />
+	<LinkCard title="Linajes" href="./linajes/nanophylē-enano/" description="Linajes jugables y adaptaciones propias de Thylea." />
+	<LinkCard title="Clases" href="./clases/aedos-bardos/" description="Subclases, arquetipos, colegios, dominios y patrones." />
+	<LinkCard title="Trasfondos" href="./trasfondos/trasfondos-básicos/" description="Orígenes y trasfondos heroicos para tus personajes." />
+	<LinkCard title="Regiones" href="./regiones/hyperium/" description="Ciudades, islas y territorios conocidos." />
+	<LinkCard title="Religión" href="./religion/cultos-mistéricos-de-thylea/" description="Cultos mistéricos, los Cinco Dioses, titanes y deidades menores." />
+	<LinkCard title="Sociedad" href="./sociedad/amazonas-de-themis/" description="Facciones, hermandades, juramentos y costumbres." />
+	<LinkCard title="Equipamiento, Rasgos y Magia" href="./equipamiento/armas/" description="Armas, armaduras, dotes y conjuros." />
+</CardGrid>
