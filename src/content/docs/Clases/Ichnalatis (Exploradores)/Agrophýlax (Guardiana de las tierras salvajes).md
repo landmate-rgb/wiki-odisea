@@ -48,5 +48,3 @@ A partir de nivel 15, cuando una criatura que puedas ver te obligue a realizar u
 Si el ataque impacta, además de sus efectos normales, tú y todas las demás criaturas afectadas por ese mismo efecto superáis automáticamente la tirada de salvación de Destreza.
 
 Puedes realizar este ataque especial incluso si ya has usado tu reacción durante el asalto actual.
-
-*Desde \<<https://copilot.com/chat/conversation/13ecc128-4725-4465-b81a-9ae465c6ce51?msockid=05abaa9c17e66c712d68bc2f16dc6db1>\>*

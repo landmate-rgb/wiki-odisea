@@ -38,5 +38,3 @@ ESPÍRITUS MENORES
 Genios, ninfas menores,
 espíritus domésticos y locales
 
-*Desde \<<https://copilot.com/chat/conversation/da1eb690-53f7-4b09-b2ec-3a9657cf779b?fromcode=cmm9tzigufu&hasLW=true>\>*
-
