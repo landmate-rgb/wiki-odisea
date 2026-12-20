@@ -36,6 +36,7 @@
 
 /* Tipografía clásica para títulos y cabecera */
 .site-title,
+h1[data-page-title],
 .sl-markdown-content h1,
 .sl-markdown-content h2,
 .sl-markdown-content h3,
