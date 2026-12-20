@@ -66,3 +66,42 @@
 	background-color: color-mix(in srgb, var(--sl-color-accent) 14%, var(--sl-color-gray-6));
 	color: var(--sl-color-accent-high);
 }
+
+/* Imagen de fondo en el hero de portada con transición suave inferior */
+.main-pane {
+	overflow-x: clip;
+}
+
+.hero {
+	position: relative;
+	isolation: isolate;
+}
+
+.hero::before {
+	content: '';
+	position: absolute;
+	top: calc(-1 * var(--sl-content-pad-y, 1.5rem));
+	bottom: -2rem;
+	left: 50%;
+	width: 100vw;
+	transform: translateX(-50%);
+	z-index: -1;
+	pointer-events: none;
+	background-image:
+		linear-gradient(
+			to bottom,
+			color-mix(in srgb, var(--sl-color-black) 35%, transparent) 0%,
+			color-mix(in srgb, var(--sl-color-black) 55%, transparent) 58%,
+			var(--sl-color-black) 100%
+		),
+		linear-gradient(
+			to right,
+			color-mix(in srgb, var(--sl-color-black) 82%, transparent) 0%,
+			color-mix(in srgb, var(--sl-color-black) 50%, transparent) 52%,
+			color-mix(in srgb, var(--sl-color-black) 18%, transparent) 100%
+		),
+		url('../assets/hero-bg.webp');
+	background-size: cover;
+	background-position: center 30%;
+	background-repeat: no-repeat;
+}
