@@ -106,3 +106,11 @@ h1[data-page-title],
 	background-position: center 30%;
 	background-repeat: no-repeat;
 }
+
+/* Forzar fuente Cinzel y versalitas en el título principal de cada página */
+h1#_top,
+h1[data-page-title],
+.content-panel h1 {
+  font-family: 'Cinzel', serif !important;
+  font-variant: small-caps;
+}
