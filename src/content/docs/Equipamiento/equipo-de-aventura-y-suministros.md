@@ -1,5 +1,7 @@
----
-title: 4. Equipo de aventura y suministros
+﻿---
+title: "Equipo de aventura y suministros"
+sidebar:
+  order: 4
 ---
 
 Los viajeros, mercenarios y exploradores necesitan transportar provisiones y herramientas para sobrevivir lejos de los asentamientos. Buena parte de este equipo está fabricado con cuero, madera, lino, cáñamo y cerámica. Los objetos de mejor calidad suelen ser productos artesanales y pueden variar considerablemente de precio.

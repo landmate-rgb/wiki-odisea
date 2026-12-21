@@ -1,5 +1,7 @@
----
-title: 5. Armas
+﻿---
+title: "Armas"
+sidebar:
+  order: 5
 ---
 
 El bronce es el metal habitual para fabricar armas en Thylea. Aunque permite obtener filos eficaces, es más quebradizo que el hierro y el acero, por lo que las hojas excepcionalmente largas son poco prácticas. Las espadas suelen ser relativamente cortas, mientras que las lanzas dominan el combate organizado y la guerra entre ciudades y pueblos.

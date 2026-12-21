@@ -1,5 +1,7 @@
----
-title: 11. Tesoros
+﻿---
+title: "Tesoros"
+sidebar:
+  order: 11
 ---
 
 En Thylea, los tesoros no suelen consistir únicamente en monedas. Joyas, objetos de metal precioso, cerámicas decoradas, armas, armaduras, obras artesanales y mercancías exóticas pueden tener tanto o más valor que un cofre lleno de dinero.

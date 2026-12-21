@@ -1,5 +1,7 @@
----
-title: 8. Transporte y embarcaciones
+﻿---
+title: "Transporte y embarcaciones"
+sidebar:
+  order: 8
 ---
 
 Los carros y las embarcaciones permiten transportar personas, mercancías y suministros a distancias que resultarían difíciles de cubrir a pie o a lomos de un animal. En Thylea, los caminos terrestres son variables y el transporte por mar tiene una importancia fundamental para el comercio, los viajes y la guerra.

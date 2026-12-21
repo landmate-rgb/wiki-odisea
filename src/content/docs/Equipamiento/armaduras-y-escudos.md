@@ -1,5 +1,7 @@
----
-title: 6. Armaduras y escudos
+﻿---
+title: "Armaduras y escudos"
+sidebar:
+  order: 6
 ---
 
 En Thylea, las armaduras están condicionadas por los materiales y las técnicas de trabajo de la Edad del Bronce. El bronce es el metal dominante, especialmente en las forjas de Estoria y Mitros, pero resulta más pesado y propenso a las abolladuras que el acero. Por ello, muchos guerreros prefieren protegerse con prendas reforzadas de lino, cuero o escamas metálicas, en lugar de vestir una armadura completamente metálica.

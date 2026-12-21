@@ -1,5 +1,7 @@
----
-title: 10. Servicios y alojamiento
+﻿---
+title: "Servicios y alojamiento"
+sidebar:
+  order: 10
 ---
 
 Los viajeros pueden alojarse en casas particulares, alquilar una vivienda o recurrir a las posadas de las ciudades más importantes. Fuera de los principales núcleos urbanos, la hospitalidad de familias y comunidades suele ser la opción más habitual.

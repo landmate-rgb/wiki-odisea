@@ -1,5 +1,7 @@
----
-title: 1. Moneda, comercio y regateo
+﻿---
+title: "Moneda, comercio y regateo"
+sidebar:
+  order: 1
 ---
 
 ## Moneda
