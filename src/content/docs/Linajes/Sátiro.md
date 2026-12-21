@@ -4,15 +4,13 @@ updated: 2025-02-15T23:44:12
 created: 2023-10-03T21:18:47
 ---
 
-![image1](../resources/a01364b83fb74812999bb755e455ae06.webp)
-
 Los sátiros son una raza de criaturas feéricas con un fuerte vínculo con Feywild y todas las criaturas y razas que provienen de ese lugar. Prefieren la naturaleza boscosa, pero no tienen miedo de entrar en pueblos y ciudades para disfrutar de la compañía y otros beneficios de la civilización.
 
 Los sátiros no tienen la misma relación tensa con las razas civilizadas de Thylea que los centauros. Los sátiros se pueden encontrar en muchas ciudades y pueblos de Thylea, así como en la gran ciudad de Mytros. Se sienten atraídos por la abundancia de experiencias que proporciona la civilización: la comida, el vino y, sobre todo, la música.
 
 Las razas civilizadas de Thylea desconfían de los sátiros, porque hay muchas historias de sátiros que seducen y corrompen tanto a los viejos como a los jóvenes.
 
-# Hombres Cabra
+## Hombres Cabra
 Los sátiros tienen el cuerpo inferior de una cabra y el cuerpo superior de un elfo. De sus frentes brotan un par de cuernos de cabra. Estos cuernos pueden ir desde pequeños picos hasta enormes cuernos dignos de una cabra montesa. Además de una cabeza llena de pelo, a los sátiros les crece pelo en los brazos, las piernas y el torso. A algunos sátiros les crece menos pelo, y muchos optan por afeitarse cuidadosamente el pelo de los brazos y el cuerpo. Pueden tener el pelo castaño, negro, rubio, rojo, gris o blanco. El color de su piel varía de oscuro a pálido.
 
 # Hedonistas
@@ -28,7 +26,7 @@ Los sátiros tienen nombres que extraen de leyendas y mitos, y de los poderes qu
 
 **Nombres femeninos:** Acantha, Astraea, Briseida, Clio, Erato, Armonía, Ianthe, Jocasta, Melete, Fedra, Febe, Selene y Tetis.
 
-# Rasgos raciales del sátiro
+## Rasgos raciales del sátiro
 Los sátiros tienen los siguientes rasgos.
 
 **Aumento de la puntuación de habilidad.** Tu puntuación de Destreza aumenta en 2 y tu puntuación de Carisma aumenta en 1.
@@ -48,6 +46,8 @@ Los sátiros tienen los siguientes rasgos.
 **Memoria para la música.** Tienes competencia con un instrumento de tu elección. Tiene ventaja en las pruebas de habilidad realizadas con el instrumento seleccionado. También puedes memorizar y recitar perfectamente cualquier canción o poema después de escucharlo solo una vez.
 
 **Música encantadora.** Puedes lanzar el cantrip de Ilusión menor. Cuando alcances el nivel 3, puedes lanzar el hechizo de sueño una vez con este rasgo y recuperar la capacidad de hacerlo cuando termines un descanso prolongado. Cuando alcances el 5º nivel, también puedes lanzar el hechizo de Sugestión con este rasgo y recuperar la capacidad de hacerlo cuando termines un descanso prolongado. Lanzar estos hechizos requiere acceso a un instrumento con el que seas competente. El Carisma es tu habilidad de lanzar hechizos para estos hechizos.
+
+![image1](../resources/a01364b83fb74812999bb755e455ae06.webp)
 
 ---
 Reemplaza al Halfling / Mediano
