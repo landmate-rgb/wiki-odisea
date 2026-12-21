@@ -47,5 +47,6 @@ Los sátiros tienen los siguientes rasgos.
 **Memoria para la música.** Tienes competencia con un instrumento de tu elección. Tiene ventaja en las pruebas de habilidad realizadas con el instrumento seleccionado. También puedes memorizar y recitar perfectamente cualquier canción o poema después de escucharlo solo una vez.
 
 **Música encantadora.** Puedes lanzar el cantrip de Ilusión menor. Cuando alcances el nivel 3, puedes lanzar el hechizo de sueño una vez con este rasgo y recuperar la capacidad de hacerlo cuando termines un descanso prolongado. Cuando alcances el 5º nivel, también puedes lanzar el hechizo de Sugestión con este rasgo y recuperar la capacidad de hacerlo cuando termines un descanso prolongado. Lanzar estos hechizos requiere acceso a un instrumento con el que seas competente. El Carisma es tu habilidad de lanzar hechizos para estos hechizos.
+
 ---
 Reemplaza al Halfling / Mediano
