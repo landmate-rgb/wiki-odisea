@@ -3,8 +3,6 @@ title: "Creando Héroes"
 sidebar: 
   order: 2.0
 ---
-# Creando Héroes
-
 Esta sección incluye una guía para crear personajes de héroes para Odyssey of the Dragonlords. Lo primero que debes decidir es de dónde es tu héroe. Los héroes que vienen de Thylea tendrán un interés en su futuro–pero los forasteros pueden optar por buscar sólo algunos medios para escapar de estas costas.
 
 Los personajes del jugador pueden ser nativos nacidos en Thylea, o forasteros del extranjero. Los personajes nativos deben seguir las siguientes indicaciones. Los forasteros son aquellos que acaban de llegar a la costa tras un desafortunado viaje a través del gran océano, y pueden ser de cualquier raza o clase que exista en el mundo del que proceden.

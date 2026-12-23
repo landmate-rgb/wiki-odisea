@@ -4,8 +4,6 @@ sidebar:
   order: 1.0
 
 ---
-# El mundo de Thylea
-
 Esta campaña está basada en historias que combina la clásica mazmorra de fantasía con la épica influencia de la mitología griega. Tiene lugar en el mundo de Thylea – un continente olvidado donde criaturas feéricas hacen la guerra a la civilización y los dioses caminan por la tierra disfrazados de mortales.
 
 La campaña está diseñada para quinta edición de D&D. Ha sido diseñada para un grupo de 4-6 héroes de primer nivel. Al final de la campaña, los héroes deberán tener un nivel 15 o superior.

@@ -3,8 +3,6 @@ title: "¿Qué es el Heroísmo Mítico?"
 sidebar:
   order: 3.0
 ---
-# ¿Qué es el Heroísmo Mítico?
-
 _Odyssey of the Dragonlords_ pone a tus jugadores en el papel de héroes míticos, que han sido objeto de una terrible profecía. Esta profecía enfrenta a un pequeño grupo de mortales contra el último de los Titánes – promete un conflicto épico que reformará para siempre el mundo de Thylea.
 
 ## Dioses y Reyes
