@@ -60,9 +60,9 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'Equipamiento' } }],
 				},
 				{
-					label: 'Regiones',
+					label: 'Thylea',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'Regiones' } }],
+					items: [{ autogenerate: { directory: 'thylea' } }],
 				},
 				{
 					label: 'Religión',
