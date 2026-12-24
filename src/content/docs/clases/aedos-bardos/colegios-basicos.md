@@ -5,7 +5,7 @@ created: 2024-09-24T21:16:04
 sidebar:
   order: 1
 ---
-##Colegio de la Danza
+## Colegio de la Danza
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 

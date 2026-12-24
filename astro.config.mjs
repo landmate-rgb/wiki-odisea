@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import starlightAutoSidebar from 'starlight-auto-sidebar';
 
 // https://astro.build/config
 export default defineConfig({
@@ -12,6 +13,7 @@ export default defineConfig({
 			title: 'Odisea de los Señores Dragones',
 			description: 'Wiki de campaña, clases, linajes, religión y regiones de Thylea.',
 			customCss: ['./src/styles/custom.css'],
+			plugins: [starlightAutoSidebar()],
 			defaultLocale: 'root',
 			locales: {
 				root: {
@@ -22,12 +24,17 @@ export default defineConfig({
 			sidebar: [
 				{
 					label: 'Campaña',
-					items: [{ autogenerate: { directory: 'Campaña' } }],
+					items: [{ autogenerate: { directory: 'campana' } }],
+				},
+				{
+					label: 'Thylea',
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'thylea' } }],
 				},
 				{
 					label: 'Linajes',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'Linajes' } }],
+					items: [{ autogenerate: { directory: 'linajes' } }],
 				},
 				{
 					label: 'Clases',
@@ -37,42 +44,32 @@ export default defineConfig({
 				{
 					label: 'Trasfondos',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'Trasfondos' } }],
+					items: [{ autogenerate: { directory: 'trasfondos' } }],
 				},
 				{
 					label: 'Sendas épicas',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'Sendas epicas', collapsed: true } }],
+					items: [{ autogenerate: { directory: 'sendas-epicas', collapsed: true } }],
 				},
 				{
 					label: 'Dotes',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'Rasgos' } }],
+					items: [{ autogenerate: { directory: 'rasgos' } }],
 				},
 				{
 					label: 'Magia',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'Magia' } }],
+					items: [{ autogenerate: { directory: 'magia' } }],
 				},
 				{
 					label: 'Equipamiento',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'Equipamiento' } }],
-				},
-				{
-					label: 'Thylea',
-					collapsed: true,
-					items: [{ autogenerate: { directory: 'thylea' } }],
+					items: [{ autogenerate: { directory: 'equipamiento' } }],
 				},
 				{
 					label: 'Religión',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'Religion', collapsed: true } }],
-				},
-				{
-					label: 'Sociedad',
-					collapsed: true,
-					items: [{ autogenerate: { directory: 'Sociedad', collapsed: true } }],
+					items: [{ autogenerate: { directory: 'religion', collapsed: true } }],
 				},
 			],
 		}),
