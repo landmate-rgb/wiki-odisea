@@ -1,6 +1,7 @@
 ---
 Title: "Las clases de personaje"
-sidebar: order: 1
+sidebar: 
+  order: 1
 ---
 ## Las clases de personaje
 
