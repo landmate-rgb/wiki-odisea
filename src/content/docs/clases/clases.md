@@ -1,5 +1,5 @@
 ---
-Title: "Las clases de personaje"
+title: "Las clases de personaje"
 sidebar: 
   order: 1
 ---
