@@ -32,7 +32,7 @@ export default defineConfig({
 				{
 					label: 'Clases',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'Clases', collapsed: true } }],
+					items: [{ autogenerate: { directory: 'clases', collapsed: true } }],
 				},
 				{
 					label: 'Trasfondos',
