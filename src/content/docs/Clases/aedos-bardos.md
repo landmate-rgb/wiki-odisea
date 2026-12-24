@@ -25,7 +25,7 @@ En el nivel 3, profundizas en las avanzadas técnicas de un colegio de bardos de
 ### Colegios
 
 - [Colegios básicos](./colegios-basicos/)
-- [Colegio de Enviados](./colegio-de-los-enviados/)
 - [Colegio de la Elocuencia](./colegio-de-la-elocuencia/)
+- [Colegio de Enviados](./colegio-de-los-enviados/)
 - [Colegio de la Musa](./colegio-de-la-musa/)
 - [Colegio Épico](./colegio-de-los-rapsodas/)
