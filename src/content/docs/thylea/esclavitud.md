@@ -57,5 +57,5 @@ Un esclavo doméstico vendido en el mercado libre puede costar de 200 gp a 1000 
 ## Mytros
 En Mytros se practica una forma de esclavitud única con los minotauros, que son apreciados como luchadores en la arena. Los Señores Dragón al organizar el sistema judicial, prohibieron la posesión de minotauros al tratarse de una cuestión méramente racista. Pero eso no ha impedido que empresarios sin escrúpulos encontraran un manera de saltarse esta prohibición: la orden de Sydon otorga ahora cartas de derechos que permiten al maestro de esclavos vender Juramentos de servicio formalizados por minotauros. La Reina Vallus busca acabar con esta práctica, pues está fuera del orden jurídico normal, y sobre todo, es una forma de minar su poder en la ciudad.
 
-## Ixinos
-En la sociedad amazona, todo el que no sea una amazona es un esclavo. En Ixinos los esclavos son casi exclusivamente varones, una condición que se hereda. Puede haber mujeres esclavas, pero siempre como compensación por daños causados o una deuda, ya que para otros crímenes el castigo es el exilio.
+## Themis
+En la sociedad amazona, todo el que no sea una amazona es un esclavo. En Themis los esclavos son casi exclusivamente varones, una condición que se hereda. Puede haber mujeres esclavas, pero siempre como compensación por daños causados o una deuda, ya que para otros crímenes el castigo es el exilio.
