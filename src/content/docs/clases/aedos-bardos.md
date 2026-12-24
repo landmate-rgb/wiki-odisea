@@ -2,6 +2,8 @@
 title: Aedos (Bardos)
 updated: 2026-12-12T19:47:51
 created: 2024-09-22T21:18:22
+sidebar:
+  order: 0.1
 ---
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
