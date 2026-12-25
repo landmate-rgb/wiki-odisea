@@ -24,8 +24,7 @@ Todos los grandes héroes buscan aumentar su fama. Esto puede sonar a vanidad, p
 Pero el peligro de aumentar la fama de uno es la arrogancia. El orgullo excesivo, o la arrogancia, lleva a la caída y a la destrucción de muchos héroes famosos que sobreestiman sus habilidades, o que subestiman a los dioses.
 
 > Los más grandes héroes no son los que realizan los actos más valientes, sino los que llevan vidas que construyen historias 
-fantásticas. Para ser grabados en las memorias, uno debe alzarse cuando el destino llama, no importa cuán imposible parezca la tarea.
-> - Kyrah, Poeta Laureada
+fantásticas. Para ser grabados en las memorias, uno debe alzarse cuando el destino llama, no importa cuán imposible parezca la tarea. - Kyrah, Poeta Laureada
 
 ## El Destino y la Profecía
 
