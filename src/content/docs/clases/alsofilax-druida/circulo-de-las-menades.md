@@ -7,7 +7,7 @@ sidebar:
 ---
 <figure style="float: left; width: 35%; margin: 0 1.5rem 1rem 0;">
 
-![Druida del Círculo de las Ménades](../resources/8d8a55e6a0abd1e404f8c730a010ab61.webp)
+![Druida del Círculo de las Ménades](../../resources/8d8a55e6a0abd1e404f8c730a010ab61.webp)
 
 </figure>
 
