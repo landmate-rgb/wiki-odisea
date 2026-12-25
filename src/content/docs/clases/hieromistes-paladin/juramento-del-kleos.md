@@ -2,10 +2,18 @@
 title: Juramento del Kleos
 updated: 2026-10-07T22:45:08
 created: 2026-10-07T21:50:54
+sidebar:
+  order: 5.0
 ---
 
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![juramentado](../../resources/f3ea0ca1bfc84e26a43ac8c1671afbc8.webp)
+
+</figure>
+
 # JURAMENTO DEL KLEOS ETERNO
-*"Los hombres mueren. Los reinos caen. Incluso las murallas más grandiosas terminan convertidas en ruinas. Sólo el kleos perdura. Sólo la gloria desafía al tiempo."*
+_"Los hombres mueren. Los reinos caen. Incluso las murallas más grandiosas terminan convertidas en ruinas. Sólo el kleos perdura. Sólo la gloria desafía al tiempo."_
 
 En toda Thylea existen héroes que luchan por la justicia, por los dioses o por la protección de sus seres queridos. Sin embargo, hay unos pocos elegidos que persiguen algo aún más antiguo y poderoso: el kleos, la fama inmortal que permite que el nombre de un héroe sobreviva a su muerte.
 
@@ -35,29 +43,31 @@ El mayor enemigo del héroe suele encontrarse en su propio corazón. El orgullo 
 ## Rasgos
 
 **CONJUROS DEL JURAMENTO**
-*Rasgo de Juramento del Kleos Eterno de nivel 3*
+_Rasgo de Juramento del Kleos Eterno de nivel 3_
 Obtienes los siguientes conjuros de juramento en los niveles de paladín indicados en la tabla. Estos conjuros reflejan las bendiciones otorgadas a los héroes destinados a la leyenda y se consideran siempre preparados.
 
 **Conjuros del Juramento del Kleos Eterno**
-| **Nivel de Paladín** | **Conjuros**                      |
-|----------------------|-----------------------------------|
-| 3.º                  | *Guiding Bolt, Heroism*           |
-| 5.º                  | *Enhance Ability, Magic Weapon*   |
-| 9.º                  | *Haste, Protection from Energy*   |
-| 13.º                 | *Compulsion, Freedom of Movement* |
-| 17.º                 | *Commune, Flame Strike*           |
+
+| **Nivel de Paladín** | **Conjuros** |
+| :---: | :--- |
+| **3.º** | _Guiding Bolt_, _Heroism_ |
+| **5.º** | _Enhance Ability_, _Magic Weapon_ |
+| **9.º** | _Haste_, _Protection from Energy_ |
+| **13.º** | _Compulsion_, _Freedom of Movement_ |
+| **17.º** | _Commune_, _Flame Strike_ |
 
 ### CANALIZAR DIVINIDAD
-*Rasgo del Juramento del Kleos Eterno de nivel 3*
+_Rasgo del Juramento del Kleos Eterno de nivel 3_
 Obtienes las siguientes opciones de Canalizar Divinidad. Consulta el rasgo de Juramento Sagrado para conocer las reglas de Canalizar Divinidad.
 
-#### *Areté Heroica*
+#### Areté Heroica
 Como acción adicional, puedes utilizar tu Canalizar Divinidad para despertar la excelencia física que reside en tu interior.
+
 Durante los siguientes 10 minutos, obtienes ventaja en las pruebas de Fuerza (Atletismo) y Destreza (Acrobacias). Además, tu capacidad para cargar, empujar, arrastrar y levantar peso se duplica, y la distancia de tus saltos de longitud y altura aumenta en 10 pies (esta distancia adicional consume movimiento de forma normal).
 
 A los ojos de los mortales, pareces poseer la fuerza de los héroes de las leyendas. Tus movimientos se vuelven más ágiles, tus músculos se tensan con poder divino y realizas proezas físicas que sólo suelen atribuirse a campeones bendecidos por los dioses.
 
-#### *Hazaña Inspiradora*
+#### Hazaña Inspiradora
 Inmediatamente después de infligir daño a una criatura con tu rasgo Castigo Divino, puedes utilizar tu Canalizar Divinidad como acción adicional para inspirar a tus aliados mediante la demostración de tu grandeza heroica.
 
 Distribuye una cantidad de puntos de golpe temporales igual a 2d8 + tu nivel de paladín entre cualquier número de criaturas que elijas situadas a menos de 30 pies de ti, incluyéndote a ti mismo si lo deseas.
@@ -65,7 +75,7 @@ Distribuye una cantidad de puntos de golpe temporales igual a 2d8 + tu nivel de 
 El relato de tu hazaña parece escribirse ante los ojos de quienes te acompañan. Al contemplar tu valor, tus aliados encuentran nuevas fuerzas para continuar luchando y sienten, aunque sólo sea por un instante, que participan en una epopeya destinada a ser recordada por generaciones.
 
 ### AURA DE LA ARETÉ
-*Rasgo del Juramento del Kleos Eterno de nivel 7 y 18*
+_Rasgo del Juramento del Kleos Eterno de nivel 7 y 18_
 
 Tu búsqueda de la excelencia inspira a quienes luchan a tu lado. La mera presencia de un héroe destinado a la leyenda impulsa a sus compañeros a superar sus propios límites y seguirle sin vacilar hacia la gloria.
 
@@ -76,7 +86,7 @@ Además, mientras no estés incapacitado, cualquier aliado que comience su turno
 Cuando alcanzas el nivel 18 en esta clase, el alcance de esta aura aumenta a 10 pies.
 
 ### DESAFÍO AL DESTINO
-Rasgo del Juramento del Kleos Eterno de nivel 15
+_Rasgo del Juramento del Kleos Eterno de nivel 15_
 
 Tu destino aún no ha sido completado, y los dioses no permiten que una simple estocada ponga fin a tu leyenda. Cuando el peligro amenaza a tus compañeros, eres capaz de interponerte entre ellos y una muerte que parecía inevitable.
 
@@ -87,7 +97,7 @@ Si el ataque falla, puedes realizar inmediatamente un ataque con arma contra el 
 Puedes utilizar este rasgo un número de veces igual a tu modificador de Carisma (mínimo una vez). Recuperas todos los usos gastados al finalizar un descanso largo.
 
 ### ENCARNACIÓN DEL KLEOS
-*Rasgo del Juramento del Kleos Eterno de nivel 20*
+_Rasgo del Juramento del Kleos Eterno de nivel 20_
 
 Tus hazañas han trascendido el ámbito de los mortales. Las historias sobre tus victorias se extienden por toda Thylea, engrandecidas por poetas y narradores. Durante breves instantes, puedes encarnar la gloria inmortal que has buscado durante toda tu vida.
 
@@ -106,4 +116,3 @@ Los guerreros encuentran valor al contemplarte. Los monstruos reconocen que se e
 Tu nombre ya no es simplemente el de un mortal.
 
 Es el de una historia que será recordada durante generaciones.
-![image1](../../resources/f3ea0ca1bfc84e26a43ac8c1671afbc8.webp)

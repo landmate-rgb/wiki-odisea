@@ -2,10 +2,18 @@
 title: Juramento de Niké
 updated: 2026-09-21T18:46:21
 created: 2025-03-03T23:52:28
+sidebar:
+  order: 6.0
 ---
 
-![image1](../../resources/da3feb15e71c40c8bc535d9d01f839b7.webp)
-*«La verdadera victoria no consiste en sobrevivir, sino en alcanzar una gloria que perdure cuando nuestros nombres ya no puedan pronunciarse.»*
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Niké](../../resources/da3feb15e71c40c8bc535d9d01f839b7.webp)
+
+</figure>
+
+_«La verdadera victoria no consiste en sobrevivir, sino en alcanzar una gloria que perdure cuando nuestros nombres ya no puedan pronunciarse.»_
+
 **Máxima de los Juramentados de Niké**
 El Juramento de Niké representa la devoción a la Victoria como la más alta aspiración de los héroes. Sus paladines combaten en primera línea, quebrando a los enemigos de la civilización y sosteniendo a sus compañeros en los momentos más oscuros. A aquellos que entregan su vida con honor les conceden los ritos sagrados que preparan el alma para su último viaje. Para los juramentados de Niké, ninguna muerte noble es en vano, pues la verdadera victoria no consiste solo en sobrevivir, sino en alcanzar una gloria que será recordada por las generaciones venideras.
 
@@ -22,25 +30,24 @@ Para sus aliados, el paladín despliega su poder para sanar heridas y restaurar 
 
 Sin embargo, en ocasiones el paladín concede una misericordia temporal a un guerrero que, pese a haber fracasado en el campo de batalla, aún muestra el potencial para alcanzar la grandeza. A tales individuos se les encomienda un juramento de redención, una oportunidad para demostrar su valor y prepararse para el día en que sus actos determinen si son dignos de la gloria imperecedera de Niké.
 
-<span style='background:white'>Estos son los preceptos del paladín.</span>
+Estos son los preceptos del paladín.
+
 - **Lleva la Victoria a los Dignos Rivales.** Identifica a aquellos enemigos cuya derrota decidirá el destino de la contienda y enfréntate a ellos sin vacilar. Busca a los más poderosos y temibles adversarios del campo de batalla y, al vencerlos, alcanza la gloria para ti y la victoria para tus aliados.
 - **Sé Testigo de la Gloria.** Presencia los actos de valentía y heroísmo allí donde se libran las grandes gestas. Conserva el recuerdo de tales hazañas y compártelo para que el sacrificio y el verdadero valor jamás caigan en el olvido. Cuando llegue tu hora, afronta la muerte con coraje y procura un final digno de ser recordado.
 - **Socorre a los Heroicos.** Ofrece ayuda y apoyo a tus compañeros, especialmente a aquellos que demuestran valor frente a la adversidad. Sana a quienes aún puedan ser salvados y devuélvelos a la lucha para que completen el destino que les aguarda.
 - **Honra a los Caídos**. Cuando el estruendo del combate se desvanezca, honra a los muertos mediante los ritos adecuados. Concede consuelo a los moribundos y, siempre que sea posible, muestra respeto por los restos de los dignos, ya sea mediante sepultura, cremación o cualquier otro rito acorde.
 
 # Conjuros del juramento
-<span style='background:white'>La devoción a Niké concede a sus juramentados poderosos dones mágicos. Obtienes los conjuros de juramento indicados en la tabla </span><span style='font-weight:bold;background:white'>Conjuros del Juramento de Niké</span><span style='background:white'>, según tu nivel de paladín. Estos conjuros reflejan los ideales de victoria, gloria y protección que encarna este juramento. Consulta los rasgos de clase del paladín para las reglas relativas a los conjuros de juramento.</span>
-<span style='color:#333333'></span>
-| <span style='color:white; text-align:center'>**Paladin Level**</span> | <span style='color:white; text-align:center'>**Spells**</span> |
-|:--:|----|
-| 3rd | [bane](https://www.5esrd.com/database/spell/bane), compelled duel |
-| 5th | branding smite,[magic weapon](https://www.5esrd.com/database/spell/magic-weapon) |
-| 9th | blinding smite, crusader’s mantle |
-| 13th | [death ward](https://www.5esrd.com/database/spell/death-ward),[locate creature](https://www.5esrd.com/database/spell/locate-creature) |
-| 17th | banishing smite,[geas](https://www.5esrd.com/database/spell/geas) |
-<span style='color:black'></span>
-<span style='color:black'></span>
-<span style='color:black'></span>
+La devoción a Niké concede a sus juramentados poderosos dones mágicos. Obtienes los conjuros de juramento indicados en la tabla Conjuros del Juramento de Niké, según tu nivel de paladín. Estos conjuros reflejan los ideales de victoria, gloria y protección que encarna este juramento. Consulta los rasgos de clase del paladín para las reglas relativas a los conjuros de juramento.
+
+|**Nivel de Paladín**|**Conjuros**|
+|:--------------------:|---------------------------------------|
+|**3rd**|_bane_, _compelled duel_|
+|**5th**|_branding smite_, _magic weapon_|
+|**9th**|_blinding smite_, _crusader’s mantle_|
+|**13th**|_death ward_, _locate creature_|
+|**17th**|_banishing smite_, _geas_|
+
 # Canalizar Divinidad
 Cuando adoptas el Juramento de Niké, obtienes las siguientes opciones de Canalizar Divinidad.
 
@@ -52,7 +59,7 @@ Además, mientras este efecto dure, el enemigo señalado tiene desventaja en las
 ## Guardián de los caídos
 Puedes usar tu Canalizar Divinidad para adquirir una percepción sobrenatural del campo de batalla. Como acción, puedes lanzar el conjuro Vigía de muerte.
 
-Además, mientras Vigía de muerte permanezca activo, puedes emplear una acción para lanzar *gentle repose / reposo apacible* sobre un número de criaturas igual a tu bonificador por competencia.
+Además, mientras Vigía de muerte permanezca activo, puedes emplear una acción para lanzar _gentle repose / reposo apacible_ sobre un número de criaturas igual a tu bonificador por competencia.
 
 # Aura de Niké
 A partir del nivel 7, emanas un aura que infunde valor a tus aliados y siembra la duda en el corazón de tus enemigos mientras permanezcas consciente. Al comienzo de cada asalto, todas las criaturas aliadas a 10 pies o menos de ti que puedan verte obtienen puntos de golpe temporales iguales a tu modificador de Carisma (mínimo 1).
@@ -62,23 +69,25 @@ Además, cualquier criatura enemiga que comience su turno dentro del área del a
 Cuando alcanzas el nivel 18, el alcance de esta aura aumenta a 30 pies.
 
 # Égida de Niké
-A partir del nivel 15, puedes emplear tu reacción para lanzar *santuario* sobre ti mismo y sobre una criatura aliada que puedas ver a 30 pies o menos de distancia.
+A partir del nivel 15, puedes emplear tu reacción para lanzar _santuario_ sobre ti mismo y sobre una criatura aliada que puedas ver a 30 pies o menos de distancia.
 
 Si una criatura enemiga supera la tirada de salvación para ignorar el efecto de santuario y consigue infligir daño, sufre daño psíquico igual a la mitad de tu nivel de paladín.
 
 # Avatar de Niké
 Cuando alcanzas el nivel 20, puedes emplear una acción para asumir durante 1 hora la forma radiante de un auténtico avatar de Niké.
 
-Unas alas luminosas brotan de tu espalda, otorgándote una velocidad de vuelo de 90 pies. Además, puedes lanzar *plane shift / desplazamiento entre planos* una vez al día. Mientras permanezcas en esta forma, puedes usar tu reacción para añadir tu modificador de Carisma a tu Clase de Armadura contra un ataque. Una vez utilizada, esta capacidad no puede volver a emplearse hasta que completes un descanso largo.
+Unas alas luminosas brotan de tu espalda, otorgándote una velocidad de vuelo de 90 pies. Además, puedes lanzar _plane shift / desplazamiento entre planos_ una vez al día. Mientras permanezcas en esta forma, puedes usar tu reacción para añadir tu modificador de Carisma a tu Clase de Armadura contra un ataque. Una vez utilizada, esta capacidad no puede volver a emplearse hasta que completes un descanso largo.
 
 Por último, mientras mantienes la forma de avatar de Niké, puedes extraer el alma de una criatura fallecida recientemente (muerta hace no más de un día) y custodiarla en tu arma. De este modo, puedes guiarla de forma segura hasta su lugar de reposo final.
 
 Una vez que un alma ha sido depositada en tu arma mediante este poder, no puede ser devuelta a la vida por ningún medio que no sea la intervención directa de una deidad. La criatura debe consentir voluntariamente que su alma sea acogida para que este efecto tenga lugar.
 
-*Desde \< <https://www.5esrd.com/database/classoption/oath-of-the-valkyrie-3pp/>\>*
+_Desde \< <https://www.5esrd.com/database/classoption/oath-of-the-valkyrie-3pp/>\>_
+
 ---
+
 ### Vigía de la Muerte (Deathwatch)
-*Conjuro de Necromancia de nivel 1*
+_Conjuro de Necromancia de nivel 1_
 
 - **Tiempo de lanzamiento:** 1 acción
 - **Alcance:** Personal
@@ -96,4 +105,4 @@ Visualmente, el conjuro te revela de forma innata si una criatura se encuentra e
 - **Muerta o No muerta:** La criatura está muerta, o es del tipo de criatura No muerto.
 - **Sin vida detectable:** La criatura es un Constructo (Autómata) u objeto inanimado.
 
-**Detección de engaños:** Este conjuro traspasa instantáneamente cualquier intento no mágico de fingir la muerte (como la habilidad de Fingir muerte de un pícaro). Si se usa magia para ocultar el estado vital (como el conjuro *Feign Death / Fingir muerte*), debes superar una prueba de tu característica para lanzar conjuros contra la CD del lanzador del engaño para ver la verdad.
+**Detección de engaños:** Este conjuro traspasa instantáneamente cualquier intento no mágico de fingir la muerte (como la habilidad de Fingir muerte de un pícaro). Si se usa magia para ocultar el estado vital (como el conjuro _Feign Death / Fingir muerte_), debes superar una prueba de tu característica para lanzar conjuros contra la CD del lanzador del engaño para ver la verdad.

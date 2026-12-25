@@ -2,7 +2,14 @@
 title: Goetas (Hechicero)
 updated: 2026-12-13T01:46:07
 created: 2026-12-13T01:46:04
+sidebar:
+  order: 1.0
 ---
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Hechicera griega](../../resources/1db54d38f6f247d04f06aaca7cde6f2d.webp)
+
+</figure>
 
 Hay mortales que dedican toda su vida a estudiar los misterios de la magia, y otros que imploran a los dioses una pequeña parte de su poder. Pero existen unos pocos que nacen llevando lo sobrenatural en su propia sangre.
 

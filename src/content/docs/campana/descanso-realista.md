@@ -17,7 +17,7 @@ Para reflejar el peso real del desgaste físico y espiritual en esta odisea, nue
 
 Dado que el _Manual del Jugador_ de 2024 ha actualizado varias mecánicas principales de clase para que se recarguen tras un descanso corto o largo, esta variante altera el equilibrio del juego. Tendrás que tener en cuenta las siguientes interacciones:
 
-### 1. La mejora al Bárbaro y al Guerrero
+### La mejora al Bárbaro y al Guerrero
 
 Con las reglas estándar, los lanzadores de conjuros completos suelen dominar gastando todos sus recursos de golpe (quemando todos sus espacios de conjuro de nivel alto en un solo combate). El Realismo descarnado equilibra esto de forma natural:
 
@@ -27,19 +27,30 @@ Con las reglas estándar, los lanzadores de conjuros completos suelen dominar ga
 
 Como estas clases marciales recuperan sus rasgos principales a diario, se vuelven muy fiables, mientras que los Magos, Clérigos y Hechiceros deben racionar estrictamente sus espacios de conjuro a lo largo de toda una semana.
 
-### 2. Trance y Realismo descarnado
+### Trance y Realismo descarnado
 
 Los elfos conservan su capacidad de entrar en Trance durante cuatro horas en lugar de dormir. Sin embargo, esta característica no reduce la duración de los descansos largos, que siguen requiriendo siete días.
 
 Durante esas cuatro horas, el elfo puede permanecer de guardia y realizar actividades ligeras que no interrumpan su descanso. No puede aprovechar el Trance para viajar, combatir, trabajar ni realizar actividades físicas o mentales exigentes.
 
-### 3. Objetos y rasgos de recuperación diaria
+### Objetos y rasgos de recuperación diaria
 
 En el modo Realismo descarnado, los objetos mágicos, rasgos de clase, capacidades raciales y demás características que recuperen sus usos, cargas o activaciones «al amanecer» o «una vez al día» solo recuperan esos recursos al finalizar un descanso largo.
 
 Dado que los descansos largos tienen una duración de siete días, estos recursos se recuperan, por norma general, una vez cada siete días, en lugar de hacerlo cada amanecer.
 
 Esta modificación no afecta a los objetos o características cuya recuperación dependa de un mecanismo específico distinto del transcurso del tiempo, como absorber energía de una fuente determinada o cumplir una condición particular. En esos casos, se conserva el mecanismo de recuperación descrito originalmente.
+
+### La oscuridad y la visión
+
+Ninguno de los linajes de Thylea posee visión en la oscuridad ni visión en la penumbra. Todos dependen de la luz para percibir su entorno con claridad.
+
+La oscuridad es el reino de los monstruos. En ella acechan criaturas que los mortales apenas conocen, se ocultan peligros invisibles y cualquier ruido puede anunciar una amenaza. Incluso la luz de una antorcha ofrece una protección limitada frente a lo que puede esconderse más allá de su alcance.
+
+En el modo Realismo descarnado, ningún personaje puede ver en la oscuridad ni percibir los detalles de su entorno en condiciones de luz tenue sin una fuente de iluminación adecuada. La oscuridad y la penumbra se resuelven utilizando las reglas normales de iluminación y visibilidad.
+
+**En Thylea, aventurarse en la oscuridad sin luz no es una ventaja que se pueda dar por sentada: es un riesgo que todo viajero debe temer.**
+
 
 <div style="display: flex; justify-content: center;">
 
