@@ -15,22 +15,40 @@ El objetivo de esta aventura es explorar lo que significa ser un héroe en una t
 En los siglos anteriores a la fundación de Mytros, los mortales no tenían dominio sobre las tierras indómitas de Thylea. Cuando los elfos, enanos y humanos llegaron a las costas de Thylea, sus armas les fallaron y su magia dejó de funcionar. Fueron abandonados por sus dioses, obligados a vivir como mendigos entre los feéricos.
 
 >**Línea de tiempo de la historia de Thylea**
+>
 >~2,000 DA El Alzamiento del Imperio Gygan
+>
+>
 >24 DA La llegada de los Señores del Dragón
+>
 >18 DA Fundación de los primeros reinos de colonos
+>
 >14 DA La Primera Guerra comienza
+>
 >12 DA Sydon mata al último dragón
+>
 >10 DA Los Cinco Dioses aparecen
+>
 >1 DA Mytros asciende a los cielos
+>
 >**0 CE** El juramento de paz se realiza
+>
 >1 CE Fundación del Reino de Mytros
+>
 >28 CE Desaparición de los Ultros
+>
 >35 CE La construcción de la Necrópolis
+>
 >125 CE Comienzan las campañas Aresianas
+>
 >330 CE Pythor se convierte en rey de Estoria
+>
 >370 CE El Kraken destruye uno de los Colossi
+>
 >400 CE La última gran campaña Aresiana termina
+>
 >468 CE Acastus se convierte en el Rey de Mytros
+>
 >**500 CE La Profecía del Oráculo (Actualidad)**
 
 Intrigados por estos extraños refugiados, las ninfas y sátiros les ofrecieron hospitalidad, y se fundaron muchos pequeños asentamientos. Los centauros, sin embargo, no les dieron cuartel, y los cíclopes eran conocidos por devorar hombres enteros. La vida en Thylea era corta y brutal para los llamados "intrusos" de tierras extranjeras.
@@ -108,152 +126,5 @@ Los marineros atentos pueden vislumbrar cosas extrañas en las islas: humanos im
 
 Thylea se puede encontrar en casi cualquier escenario de aventura. Existe más allá de los límites de todos los mapas, y su ubicación es desconocida incluso para los viajeros más experimentados. Los marineros a menudo naufragan aquí desde otros mundos.
 
-# Los Poderes de Thylea
-
-## Los Antiguos Titanes
-
-Los Titanes son fuerzas divinas nativas de Thylea. Han existido desde el principio de los tiempos.
-
-### Thylea, Gran Madre de todos
-
-Thylea es la homónima de la Tierra Perdida. Tiene la forma de un árbol gigantesco en una isla en el corazón del Golfo de Cerúlea. Sus seguidores creen que sus raíces llegan a lo profundo de la tierra, uniendo al mundo en un abrazo eterno. Se cree que Thylea es una diosa generosa y vivificante. Los druidas del Bosque Antiguo creen que su voluntad se comunica a través del cambio de las estaciones, más que a través de palabras. Los largos inviernos, por ejemplo, señalan su desagrado; los largos veranos son una señal de su aprobación.
-
-### Kentimane, el Cien Manos
-
-Kentimane era el más poderoso de los Titanes. Se cree que es tanto el esposo como el guardián eterno de la Gran Madre. Se encuentran muchas referencias a él en la poesía de los gygans y los centauros, pero pocas fuentes creíbles han sobrevivido a los estragos del tiempo.
-
-Kentimane suele ser representado con cien cabezas y cien manos.
-
-### Sydon, El Señor de las Tormentas
-
-Sydon es el Señor de los Océanos y todo lo que fluye desde ellos. Tiene la forma de un colosal hombre barbudo con tres ojos y carga con un aterrador glaciar negro. Observa incansablemente la tierra y el agua, convocando tormentas para castigar a los que le desagradan. Sydon es un dios celoso y vengativo que no adora a ningún otro dios que no sea él mismo o su hermana-esposa, Lutheria.
-
-Todos los templos de Thylea temen la ira de Sydon. Se le ofrecen sacrificios diarios en cada pueblo, incluso mientras los colonos continúan sus silenciosas oraciones a los Cinco. Cada vez que un trueno atraviesa los cielos de Thylea, puedes estar seguro de que alguien ha provocado la ira de Sydon.
-
-### Lutheria, la dama de los sueños
-
-Lutheria toma la forma de una hermosa mujer de ojos negros que camina dormida por el inframundo, saludando a los espíritus de los muertos. Lleva una guadaña de cristal, que utiliza para recoger las almas de aquellos que la molestaron en vida. Lutheria ordena a sus seguidores que vivan sin remordimientos, que beban, bailen y se den un festín si lo desean, porque cualquier día puede ser el último. Es una madre para las razas feéricas de Thylea, a las que favorece fuertemente.
-
-El culto a Lutheria es raro entre los colonos, pero sin embargo es honrada con muchas fiestas y festivales porque Sydon lo exige. Cada vez que se vierte una bebida, se debe hacer una libación a Lutheria o de lo contrario un rápido castigo será inevitable.
-
-## Los Cinco Dioses
-
-Los Cinco Dioses son ampliamente reconocidos como los dioses favoritos de los colonos. Con la excepción de Mytros, no son deidades celestiales sino rostros familiares que caminan entre su gente. Se sabe que toman maridos y esposas mortales, gobiernan las ciudades y engendran hijos semidioses. Ayudaron a los señores del dragón y a las razas mortales a derrotar a Sydon y Lutheria durante la Primera Guerra. Durante siglos, han bendecido a las razas mortales, protegiéndolas de la dominación tiránica de Sydon y Lutheria.
-
-Los santuarios a los Cinco Dioses pueden encontrarse en casi todos los hogares de los colonos. Las oraciones a los Cinco deben ir acompañadas de la señal contra el mal de ojo para alejar la mirada celosa de Sydon y Lutheria.
-
-### Mytros, La Diosa del Amanecer
-
-Mytros, llamada por algunos la "Reina de Plata" es la más benevolente de los Cinco Dioses y la diosa protectora del reino más importante de Thylea. Se le atribuye la supervivencia de la ciudad durante la destrucción y las secuelas de la Primera Guerra. Se dice que aparece ante sus sacerdotes como una reina guerrera vestida con una brillante armadura dorada. Habiendo ascendido a los cielos después de una catastrófica batalla con Sydon y Lutheria, ya no camina entre los mortales. Es la más poderosa de los Cinco Dioses y la mayor fuente de la magia sacerdotal de Thylea.
-
->La diosa del amanecer tomó su nombre de la ciudad que amaba. Murió protegiendo a Mytros durante la Primera Guerra y ascendió a los cielos. Nosotros, humildes sacerdotes, todavía usamos el poder de su magia.
->– Esopo del Santuario del Dragón
-
-
-### Volkan, el Dios de las Fraguas 
-No se sabe mucho sobre Volkan excepto que es el marido de Mytros. Se preocupa por el artificio y la artesanía y es principalmente adorado por enanos, herreros y magos. Es representado como un hombre anciano y de aspecto sabio (y a veces como un enano). Se rumorea que viaja por Heartlands en el solsticio de invierno, distribuyendo juguetes y dulces a los niños.
-
-### Pythor, El Dios de la Batalla 
-Hijo de Mytros y Volkan, Pythor se mostró a los colonos durante la Primera Guerra y luchó incansablemente contra los centauros y los gygans que amenazaban con arrasar la ciudad de Mytros. Sus alabanzas fueron cantadas durante siglos después, y se dice que caminó entre los colonos en forma mortal, llevando mujeres a su cama y engendrando hijos semidioses. Hace algunos siglos se convirtió en el rey de la ciudad de Estoria cuando derrocó a un tirano loco.
-
-### Las Deidades de Thylea
-
-| Deidad | Alineamiento | Dominios sugeridos | Símbolo |
-| :--- | :---: | :--- | :--- |
-| ***Los Antiguos Titanes*** | | | |
-| Thylea, Gran Madre de todos | N | Naturaleza | El eterno y dorado fresno |
-| Kentimane, El Cien Manos | N | Destrucción | Espiral de diez manos de piedra |
-| Sydon, El Señor de las Tormentas | N | Tempestad | Ojos negros y rojos sin párpados |
-| Lutheria, La Dama de los Sueños | CM | Muerte | Corona de astas negras |
-| ***Los Cinco Dioses*** | | | |
-| Mytros, la Diosa del Amanecer | LB | Vida, Luz | Dragón de plata con ojos dorados |
-| Volkan, el Dios de las Fraguas | NB | Forja | Yunque de plata envuelto en una llama azul |
-| Pythor, el Dios de la Batalla | CB | Guerra | Martillo de oro y cinco estrellas |
-| Kyrah, la Diosa de la Música | CB | Engaño | Laúd de cuerda de plata con cinco estrellas |
-| Vallus, la Diosa de la Sabiduría | LB | Conocimiento | Corona de laurel dorado con cinco estrellas |
-
-### Vallus, Diosa de la Sabiduría
-
-Vallus es venerada como la diosa de la sabiduría y la belleza, y se cree que sabe tanto de la historia de Thylea como de Sydon y Lutheria. Una vez fue conocida por viajar a lo largo y ancho, examinando antiguas ruinas y recolectando información sobre los orígenes de la tierra y las razas feéricas. Se ofrecen oraciones a Vallus cuando se necesita orientación y la información es escasa. Es la hija mayor de Mytros y, en muchos sentidos, ha heredado el legado de su madre, sirviendo como reina y diosa patrona de la ciudad.
-
-### Kyrah, la Diosa de la Música
-
-Kyrah es venerada como la diosa seductora de la música y la poesía. Es la más rápida de todos los dioses, capaz de desaparecer en un abrir y cerrar de ojos y puede recorrer grandes distancias a cada paso. Se dice que su voz es más hermosa que cualquier instrumento musical. Hay muy pocos santuarios para ella, excepto entre los bardos, que la veneran como la Musa.
-
-> Mi hermana Vallus: la más sabia de los dioses, reina de los que odian la diversión.
-> –Kyrah, Poeta Laureado
-
-## Los reinos mortales
-
-### El Reino de Mytros
-La ciudad de Mytros fue el primer asentamiento fundado por los Señores del Dragón. Fue protegida por la Diosa del Amanecer y creció hasta convertirse en un poderoso reino después del final de la Primera Guerra. Es la ciudad más grande de toda Thylea y el centro del comercio, la religión y la política. Los Grandes Juegos se celebran fuera de la ciudad una vez al año. El Templo de los Cinco se encuentra en el centro de la ciudad, pero en los últimos años el culto a Sydon ha ido creciendo en popularidad. El Titán tiene ahora su propio gran templo que se encuentra al otro lado de la calle del Templo de los Cinco.
-
-Mytros está gobernado por el poderoso Rey Acastus, el último verdadero descendiente de los Señores del Dragón. Acastus es venerado en toda Thylea y es el esposo de la Reina Vallus, la más sabia de los Cinco Dioses. A través de alguna milagrosa hazaña de magia, ha resucitado recientemente la raza de los dragones, que se creía extinta desde el final de la Primera Guerra. Ahora busca reconstruir la antigua orden de los Señores del Dragón y restaurar la ciudad de Mytros a su antigua gloria.
-
-### El Reino de Estoria
-Estoria es una antigua fortaleza que ha resistido siglos de ataques de centauros, cíclopes, mantícoras y otros peligros que proliferan en las estepas más allá del río Arkelon. El rey de Estoria es Pythor, el más poderoso de los Cinco Dioses. Gobierna desde su palacio en el punto más alto de la ciudad.
-
-Desde su trono, Pythor puede controlar los extensos cultivos de su reino hacia el y vigilar atentamente cualquier nueva amenaza que pueda surgir del norte. Aunque los Estorianos son considerados pueblerinos por la gente de Mytros, todos saben que los más grandes guerreros y aventureros de esta época se forjan al servicio del Señor de la Batalla.
-
-### El Reino de Aresia
-El reino de Aresia ha sido durante mucho tiempo un rival del reino de Mytros. Las dos ciudades han estado involucradas en docenas de guerras en los últimos cientos de años, que se conocen comúnmente como las campañas Aresianas. Las razones de la lucha varían, pero una cosa es cierta: los guerreros de ambos lados buscan la gloria en la batalla.
-
-Los monjes guerreros de la costa este están entre los más temidos de toda Thylea. Sus hijos empiezan a entrenar con lanzas desde el día en que dan sus primeros pasos y todos los adultos están obligados a servir en la milicia. Los Aresianos pasan sus vidas obteniendo “títulos” en escuelas de filosofía militar, que han sido perfeccionadas durante muchos siglos de defensa de sus fronteras.
-
-Los guerreros Aresianos cultivan un aire de gran austeridad debido a un sentimiento de orgullo por su historia, pero esto disfraza las largas horas dedicadas a rituales de belleza, recitales de poesía y fiestas decadentes. Las familias más poderosas de Aresia son las que más se esfuerzan por parecer ascéticas–comiendo gachas sin especias y vistiendo poco o nada en público, mientras prodigan a sus sirvientes alimentos finos y vestidos lujosos en paradójicas y llamativas muestras de riqueza. Los guerreros de las castas más altas se empeñan en llevar un estilo de vida que se asemeja mucho al de sus antepasados.
-
-### Bárbaros del Golfo
-Durante milenios antes de la llegada de los Señores del Dragón, los forasteros raramente se bañaban en las costas de Thylea. Estos eran generalmente exploradores o mercaderes que se habían alejado de su rumbo o habían naufragado. De todas las razas y nacionalidades, esta gente tuvo que aprender a vivir en armonía con los nativos de Thylea. Formaron tribus y vivieron en las islas del Golfo de Cerúlea. Cuando llegaron los Señores del Dragón, estas tribus lucharon con los nativos de Thylea contra los recién llegados. 
-
-En la actualidad, las razas civilizadas siguen mirando a los bárbaros con miedo y desconfianza. Son vistos tan peligrosos como las tribus de centauros o las criaturas feéricas del Bosque Antiguo. Aunque no son una tribu bárbara, el pueblo más temido son las amazonas piratas, que desafian al reino amazona de la isla de Themis.
-
-# Mitos de Thylea
-
-## La Leyenda de la Creación
-Thylea perteneció a los Viejos Dioses–antiguos incluso cuando el mundo era joven. Gentil y generosa, nació en una época de guerra y caos entre los de su clase. Rechazando tomar partido en sus disputas, vivió toda su vida en silencio contemplativo, sin decir una sola palabra.
-
-Aunque estaba en silencio, poseía una poderosa determinación que los otros dioses percibían y respetaban. Incluso Kentimane de las Cien Manos–el más violento y belicoso de todos–fue atraído por su calmada fortaleza. Sólo ella, de todos los dioses, podía calmar su furioso temperamento con su espíritu tranquilo.
-
-Eventualmente, Thylea se cansó de las interminables luchas y conflictos. Se aisló de los otros dioses, buscando un respiro en los bordes más lejanos del océano. Kentimane– ahora su amante y protector–la siguió, dándole la espalda a la guerra y a la violencia para caminar con Thylea por el camino de la tranquilidad.
-
-Solos, la pareja fue feliz por un tiempo. Pero Thylea aún sentía todo el dolor y el sufrimiento del mundo como un millón de flechas atravesando su delicada alma. Con el tiempo, su alegría dio paso a la desesperación hasta que, incapaz de soportarla por más tiempo, se ahogó bajo el agua.
-
-Sin embargo, su muerte no fue una rendición... fue un glorioso sacrificio. El cuerpo de Thylea se separó; su cabeza y torso volvieron a la superficie para convertirse en una cadena de islas vírgenes. Su corazón salió de su pecho y se transformó en un gran árbol que se alzaba desde el centro del continente que había dado a luz. Sus extremidades se hundieron en el fondo del mar, estirándose y retorciéndose en grandes raíces que conectaban cada isla, nutriendo las plantas fértiles y los mansos animales que surgieron en la superficie de las islas.
-
-El dolor de Kentimane por la muerte de su amante era inconsolable. Sin Thylea para templar sus estados de ánimo, sucumbió una vez más a sus impulsos más violentos.
-
-> Gran parte de la historia antigua de Thylea se ha perdido en el tiempo, pero los grandes poetas de Mytros han mantenido viva una tradición de mitos e historias orales. Estos han sido recopilados en muchos volúmenes, algunos de los cuales ya no pueden ser encontrados fuera de la Biblioteca Prohibida de Yonder. He incluido algunas de las partes más interesantes aquí para su lectura. Debo advertir que estos cuentos han crecido de algún modo en la narración. No tome nada en serio, especialmente en lo que respecta a los dioses.
-> – Esopo del Santuario del Dragón
-
-Gritando su furia a los cielos, golpeó y se enfureció en los océanos alrededor del cuerpo de su amante, desatando terribles tormentas y maremotos gigantescos que amenazaban con tragarse las islas recién nacidas.
-
-Sin embargo, incluso después de su muerte, una parte del espíritu de Thylea permaneció en el gran Árbol del Corazón en el centro de las islas. Alargó la mano, silenciosa como siempre, y rozó la mente de su loco marido, calmando su torturado espíritu con una suave caricia. Al sentir su presencia, el gigante de cien manos transformó su dolor en un nuevo propósito. Atándose a lo que quedaba de su amante con un voto solemne, Kentimane se convirtió en el guardián y protector de las islas, realizando una eterna vigilia en las aguas que rodean sus costas vírgenes.
-
-Alimentado por el generoso espíritu de Thylea–y con Kentimane manteniendo a raya los males del mundo exterior–la vida en la Tierra Olvidada floreció en un paraíso perfecto e intacto. Y finalmente, la Diosa que nunca habló se contentó.
-
-## El nacimiento de los Titanes
-
-Al principio, las islas de Thylea estaban pobladas sólo por plantas inofensivas y animales gentiles–la flora y la fauna son un reflejo del espíritu nutritivo de la Diosa Madre que se sacrificó para crearlas. Un paraíso virgen, la Tierra Olvidada fue mantenida a salvo de los peligros y males del mundo exterior por el gigante Kentimane de las Cien Manos–amante y protector de Thylea. Y juntos, los dos eras felices.
-
-Pero un día, el árbol del centro de las islas–el corazón transformado de la propia Diosa Madre–floreció con siete frutos extraños. Cada uno del tamaño de una roca, brillaban y palpitaban con colores vibrantes y cambiantes, casi como si estuvieran vivos. Viendo la tentadora recompensa que brotaba de las ramas, Kentimane llegó desde el océano y arrancó la fruta. Sus cincuenta cabezas se atiborraron de la suculenta carne, desgarrando y masticando hasta que todo lo que quedó fueron siete cubiertas de espinas, que arrojó al océano.
-
-En lugar de hundirse, las semillas flotaron sobre las olas, subiendo y bajando. Molesto por su presencia burlona, Kentimane tomó cada semilla en un puño cerrado, apretando tan fuerte que las púas se clavaron en su carne y derramaron sangre. Aullando de rabia, Kentimane lanzó las semillas bajo el agua, enterrándolas profundamente bajo el lodo del fondo del suelo oceánico.
-
-Pero a la mañana siguiente las semillas volvieron a flotar hasta la superficie. Antes de que Kentimane pudiera volver a apoderarse de ellas, se abrieron de golpe y los niños de Thylea y Kentimane salieron a la luz.
-
-> Los mitos más antiguos hablan de dioses mayores que tenían el mismo poder que Thylea y Kentimane. Sus nombres no son conocidos por nosotros.
-> – Chondrus, Sacerdote de Lutheria
-
-El dios de las cien manos miró con asombro a su descendencia: ocho Titanes nacidos del fruto del árbol de Thylea, fertilizados por la sangre del propio Kentimane. Cada una de las seis primeras semillas había concebido un único niño bendecido con un atributo diferente de uno de sus padres: Fuerza; Belleza; Sabiduría; Artesanía; Profecía y Rapidez. A medida que estos seis Titanes pasaron de niños a adultos, se convirtieron en semidioses, cada uno representando el aspecto de sus padres que más encarnaban.
-
-Sin embargo, de la séptima semilla nacieron dos Titanes: Sydon y Lutheria, hermano y hermana gemelos. Sydon encarnó la furia de su padre, y a medida que crecía se convirtió en el Dios del Tiempo y el Señor de las Tormentas. Su hermana, Lutheria, heredó la quietud y la calma de su madre... pero sin la compasión o la dulzura de Thylea, se convertiría eventualmente en la Diosa de la Muerte y la Dama de los Sueños.
-
-Pero todo esto estaba muy lejos en el futuro, y Kentimane no predijo en qué se convertiría su descendencia algún día. No podía imaginar la lucha y el sufrimiento que los gemelos traerían a las islas pacíficas. Si lo hubiera sabido, podría haberlos ahogado en el acto. Pero en vez de eso, recogió a sus hijos de las olas–incluyendo a Sydon y Lutheria–y los colocó suavemente en la base del gran Árbol del Corazón que se levantaba en el centro de la isla, donde Thylea podía vigilarlos.
-
-Habiendo depositado a los niños en el cálido seno de su madre, Kentimane regresó al mar y reanudó su eterna vigilia, obligado por su voto sagrado de mantener a Thylea–y ahora también a sus hijos–a salvo del mundo exterior.
-
-Thylea es el hogar de muchas construcciones antiguas que fueron forjadas durante las guerras entre los dioses y los titanes.
-
+---
 [^1]: Puede aparecer como Maelstrom, por ser el término original
-[^2]: La Gran Hylea o "bosque" o "materia primordial" puede aparecer como Oldwood, por ser el término original
-[^3]: [^5]Mesogea (literalmente "tierra de en medio" o "interior") puede aparecer como Heartlands, por ser el término original

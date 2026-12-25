@@ -3,7 +3,7 @@ title: "Los bárbaros y las tierras civilizadas"
 updated: 2024-09-19T22:29:37
 created: 2023-10-03T21:29:34
 sidebar: 
-  order: 4
+  order: 7
 
 ---
 En Thylea, el término _bárbaro_ no designa una clase de personaje ni una forma particular de combatir, sino una condición social y cultural. Para los habitantes de las grandes polis, la civilización florece allí donde se alzan las murallas de las ciudades, imperan las leyes y se honra a los dioses mediante los ritos establecidos. Más allá de sus fronteras se extienden las tierras de los bárbaros, pueblos ajenos a las costumbres, instituciones y tradiciones de las ciudades-estado.

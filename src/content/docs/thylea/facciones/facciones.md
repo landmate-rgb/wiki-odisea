@@ -19,7 +19,7 @@ La Academia se formó hace siglos y es el centro de aprendizaje en Thylea. El gr
 El Oráculo es una famosa ninfa del agua que habita en las aguas termales debajo de un templo al sur de Estoria. Tiene el don de la profecía y su adivinación es escuchada por dioses y reyes por igual. A pesar de su herencia como hija de Sydon, siempre ha tenido un cariño especial por los mortales de Thylea y es atendida por muchos sacerdotes fieles.
 
 ## Los Druidas de La Gran Hylea
-En lo profundo de **La Gran Hylea**[^2]  hay una arboleda de druidas rodeada de piedras monolíticas. Los druidas de la foresta son hombres y mujeres vestidos de blanco que llevan laureles y empuñan bastones de roble. Adoran a la diosa madre Thylea, y creen que la gente de Mytros nunca debería haberse establecido en **Mesogea**[^3]. Realizan un sacrificio ritual diario a Thylea, esperando expiar los pecados de las razas mortales.
+En lo profundo de **La Gran Hylea**[^1]  hay una arboleda de druidas rodeada de piedras monolíticas. Los druidas de la foresta son hombres y mujeres vestidos de blanco que llevan laureles y empuñan bastones de roble. Adoran a la diosa madre Thylea, y creen que la gente de Mytros nunca debería haberse establecido en **Mesogea**[^2]. Realizan un sacrificio ritual diario a Thylea, esperando expiar los pecados de las razas mortales.
 
 ## La Orden de Sydon
 La Orden de Sydon son fanáticos que veneran al titán del océano Sydon por encima de todos los demás dioses. Vigilan las señales de los cielos, especialmente los rayos, y sus sacerdotes comunican la voluntad del dios del océano al consejo de Mytros. Las filas de la orden están llenas de paladines con armaduras pesadas que llevan capas cerúleas y cierres dorados, pero acogen a verdaderos creyentes de cualquier origen guerrero. La Orden sólo desea hacer cumplir la voluntad de Sydon. Se conoce que han destruido los santuarios de los Cinco.
@@ -34,4 +34,10 @@ Los gygans eran el pueblo favorito de Sydon, seis gigantes armados con un solo o
 Los centauros de las estepas son un pueblo nómada dividido en docenas de tribus guerreras. Se mueven por las colinas en atronadoras estampidas, cazando, buscando comida y asaltando los campamentos de otros pueblos. Los centauros se rigen por un estricto código de honor. Los hijos de los guerreros muertos en batalla son adoptados y criados como parte de la tribu conquistadora. Durante los tiempos de tregua, las tribus de centauros establecen campamentos a lo largo de los ríos de la estepa, beben miel bajo las estrellas y cantan cuentos de la antigua Thylea.
 
 ## Los Delirantes
-Los delirantes son unas criaturas feéricas que adoran a Lutheria. En los bordes de Mesogea, al oeste de Atrokos, hay un sistema de cuevas donde se dice que viven. A veces viajan por los caminos disfrazadas de doncellas en apuros, atrayendo a los viajeros de vuelta a la guarida para ser despedazados y devorados en los rituales a la diosa del jolgorio. Los delirantes son las madres de los Caprinos, que nacen de la unión de un sátiro y una ménade.
+Los delirantes son unas criaturas feéricas que adoran a Lutheria. En los bordes de Mesogea[^3], al oeste de Atrokos, hay un sistema de cuevas donde se dice que viven. A veces viajan por los caminos disfrazadas de doncellas en apuros, atrayendo a los viajeros de vuelta a la guarida para ser despedazados y devorados en los rituales a la diosa del jolgorio. Los delirantes son las madres de los Caprinos, que nacen de la unión de un sátiro y una ménade.
+
+----
+
+[^1]: La Gran Hylea o "bosque" o "materia primordial" puede aparecer como Oldwood, por ser el término original
+ 
+[^3]: Mesogea (literalmente "tierra de en medio" o "interior") puede aparecer como Heartlands, por ser el término original
