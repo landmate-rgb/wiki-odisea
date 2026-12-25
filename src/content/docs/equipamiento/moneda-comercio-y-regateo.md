@@ -1,7 +1,7 @@
 --- 
 title: "Moneda, comercio y regateo" 
 sidebar: 
-  order: 1 .0
+  order: 1.0
   
 ---
 
