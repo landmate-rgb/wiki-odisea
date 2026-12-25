@@ -3,7 +3,7 @@ title: Colegios básicos
 updated: 2026-12-12T20:00:28
 created: 2024-09-24T21:16:04
 sidebar:
-  order: 1
+  order: 2.0
 ---
 ## Colegio de la Danza
 

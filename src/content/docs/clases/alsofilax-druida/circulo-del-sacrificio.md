@@ -2,6 +2,8 @@
 title: Círculo del sacrificio
 updated: 2026-12-17T11:30:43
 created: 2025-02-16T22:11:40
+sidebar:
+  order: 6.0
 ---
 
 Druids of the Circle of Sacrifice believe that nature connects one to the entire universe, including the stars and the astral void between planes. They know that immutable laws have been set down by the great powers of the universe and that sacrifices must be made to these powers in order to keep the balance. Such sacrifices take the form of great bonfires, wherein fallen creatures are immolated.

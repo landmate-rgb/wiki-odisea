@@ -3,7 +3,7 @@ title: Colegio de la Elocuencia
 updated: 2026-12-15T14:38:35
 created: 2024-09-22T21:32:41
 sidebar:
-  order: 2
+  order: 3.0
 ---
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">

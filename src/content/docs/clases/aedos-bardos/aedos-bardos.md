@@ -8,7 +8,7 @@ sidebar:
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-![image1](../resources/3fa5521c0b4046348a8a69056bb29811.webp)
+![image1](../../resources/3fa5521c0b4046348a8a69056bb29811.webp)
 
 </figure>
 

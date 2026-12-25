@@ -2,6 +2,8 @@
 title: Círculo de la bestia
 updated: 2026-12-17T11:31:49
 created: 2025-02-16T22:06:04
+sidebar:
+  order: 4.0
 ---
 
 Druids of the Circle of Beasts are shapechangers, masters of many forms capable of turning not only themselves but also their allies and even their foes into wild beasts. They often live as wanderers or secluded hermits, in deep wilds or on mist-shrouded

@@ -3,7 +3,7 @@ title: Colegio de la Musa
 updated: 2026-12-15T14:42:23
 created: 2024-09-22T21:27:21
 sidebar:
-  order: 3
+  order: 4.0
 ---
 
 *«Los dioses conceden la victoria, pero son las Musas quienes la hacen eterna. El guerrero conquista la gloria con su lanza; el aedo la preserva con su canto.»*

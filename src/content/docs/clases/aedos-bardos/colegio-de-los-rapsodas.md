@@ -3,7 +3,7 @@ title: Colegio de los Rapsodas
 updated: 2026-12-15T14:41:04
 created: 2024-09-29T16:49:10
 sidebar:
-  order: 5
+  order: 6.0
 ---
 
 *«Las espadas se rompen, los reinos se hunden y los nombres de los reyes son olvidados. Pero mientras un solo rapsoda recuerde la verdad de una hazaña, ningún héroe desaparece realmente.»*

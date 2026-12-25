@@ -2,9 +2,16 @@
 title: Sendas básicas
 updated: 2025-02-01T18:09:27
 created: 2024-09-23T21:16:05
+sidebar:
+  order: 2.0
 ---
 
+<figure style="text-align: center;">
+
 ![image1](../../resources/b7fc7424eab340efa57561e97ad1310e.webp)
+
+</figure>
+
 ## Senda de la Furia (Path of the Berserker)
 Para los enraizados que caminan por esta senda, su ira se dirige principalmente hacia la violencia. Su camino es uno de furia sin límites, y se emocionan en el caos de la batalla mientras permiten que su ira se apodere de ellos.
 

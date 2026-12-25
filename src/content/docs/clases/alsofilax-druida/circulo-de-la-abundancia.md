@@ -2,6 +2,8 @@
 title: Círculo de la abundancia
 updated: 2026-12-17T11:16:39
 created: 2025-02-16T22:00:50
+sidebar:
+  order: 3.0
 ---
 
 CIRCLE OF ABUNDANCE

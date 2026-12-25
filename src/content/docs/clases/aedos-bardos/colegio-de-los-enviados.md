@@ -3,7 +3,7 @@ title: Colegio de los Enviados
 updated: 2026-12-15T14:40:06
 created: 2024-09-29T01:09:11
 sidebar:
-  order: 4
+  order: 5.0
 ---
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">

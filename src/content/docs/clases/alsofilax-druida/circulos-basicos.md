@@ -3,7 +3,7 @@ title: Círculos básicos
 updated: 2026-12-17T11:20:09
 created: 2026-12-17T11:08:41
 sidebar:
-  order: 1.0
+  order: 2.0
 ---
 <figure style="float: left; width: 35%; margin: 0 1.5rem 1rem 0;">
 

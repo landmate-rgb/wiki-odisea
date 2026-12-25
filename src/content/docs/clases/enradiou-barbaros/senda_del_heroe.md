@@ -2,9 +2,16 @@
 title: Senda del Héroe
 updated: 2026-08-22T22:43:03
 created: 2024-09-22T21:02:49
+sidebar:
+  order: 4.0
 ---
 
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
 ![image1](../../resources/a3245bb5d36743b5b5e0be3dad964f8a.webp)
+
+</figure>
+
 El camino del héroe es un viaje a la leyenda, en el que el enraizado busca la fama y la gloria a través de hazañas de gran audacia y fuerza hercúlea. Tus hazañas y tu reputación despiertan coraje en los corazones de tus compañeros y de aquellos a quienes defiendes.
 
 ## Presencia heroica

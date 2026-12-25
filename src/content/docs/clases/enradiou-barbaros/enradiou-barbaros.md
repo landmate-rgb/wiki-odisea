@@ -3,7 +3,7 @@ title: Enradiou (Bárbaros)
 updated: 2026-08-19T00:09:59
 created: 2023-10-03T21:05:41
 sidebar:
-  order: 1
+  order: 1.0
 ---
 
 _«Canto a la Tierra, madre de todas las cosas, cuna de firme fundamento, la más antigua de las deidades, que nutre a cuanto existe sobre el suelo sagrado... A ti te pertenece otorgar la fuerza de la vida a los hombres mortales, y a ti te pertenece arrebatarla. Dichoso aquel a quien decides honrar en tu espíritu, pues de ti emana el vigor indomable.»
@@ -11,7 +11,7 @@ _«Canto a la Tierra, madre de todas las cosas, cuna de firme fundamento, la má
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-![image1](../resources/5f423cb386e94bc0b3482f51cf965698.webp)
+![image1](../../resources/5f423cb386e94bc0b3482f51cf965698.webp)
 
 </figure>
 

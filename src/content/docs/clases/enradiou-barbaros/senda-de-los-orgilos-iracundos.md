@@ -2,11 +2,14 @@
 title: Senda de los Órgilos (iracundos)
 updated: 2026-12-08T12:46:58
 created: 2025-02-02T00:04:01
+sidebar:
+  order: 6.0
 ---
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-Senda de los Órgilos (iracundos)
-domingo, 2 de febrero de 2025
-0:04
+![image1](../../resources/4b643c12418244f281f43b8c2920c70e.webp)
+
+</figure>
 
 *«He visto a hombres desafiar a titanes y sobrevivir. He visto a héroes desafiar a los dioses y prosperar. Pero nada inspira más terror que un órgilo en plena furia, pues no lucha solo: tras él marchan los condenados del Tártaro.»*
 — *Aetos el Errante, cronista de las Guerras del Juramento*
@@ -71,4 +74,4 @@ Una vez que utilices este rasgo con éxito, no podrás volver a hacerlo hasta qu
 
 *Desde \<<https://www.5esrd.com/database/classoption/path-of-the-wrathful/>\>*
 **5E RPG: Infernal Adventures**
-![image1](../../resources/4b643c12418244f281f43b8c2920c70e.webp)
+
