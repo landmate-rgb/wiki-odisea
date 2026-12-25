@@ -2,11 +2,18 @@
 title: Agrophýlax (Guardiana de las tierras salvajes)
 updated: 2026-11-05T15:50:24
 created: 2024-09-22T18:38:29
+sidebar:
+  order: 3.0
+
 ---
 
-![image1](../../resources/ff3adb417bca4c949f95021c6c2ea7e0.webp)
-*«Observa el sendero, escucha el viento y vigila a tus compañeras. La bestia siempre puede regresar; una vida perdida jamás.»*
-— Proverbio de las Agrophýlakes
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![exploradora](../../resources/ff3adb417bca4c949f95021c6c2ea7e0.webp)
+
+</figure>
+
+_«Observa el sendero, escucha el viento y vigila a tus compañeras. La bestia siempre puede regresar; una vida perdida jamás.» — Proverbio de las Agrophýlakes_
 
 Las Agrophýlakes son las guardianas de las tierras salvajes de la nación amazona. Patrullan los bosques, colinas y costas de su isla, vigilando las fronteras contra monstruos, invasores y cualquier amenaza que pueda poner en peligro a su pueblo. Allí donde otras guerreras defienden murallas o marchan a la guerra, las Agrophýlakes permanecen en la naturaleza, aprendiendo a leer cada huella, cada sendero y cada cambio en el viento.
 
@@ -17,30 +24,38 @@ Las Agrophýlakes destacan por su percepción sobrenatural y su precisión letal
 ## Magia de las Agrophýlakes
 Desde el nivel 3, aprendes conjuros adicionales al alcanzar determinados niveles de explorador, tal y como se muestra en la tabla de Conjuros de las Agrophýlakes. Estos conjuros cuentan como conjuros de explorador para ti, pero no cuentan para el número de conjuros que conoces.
 
-| **Nivel de Explorador** | **Conjuros**      |
-|-------------------------|-------------------|
-| 3                       | *Guiding Bolt*    |
-| 5                       | *Warding Bond*    |
-| 9                       | *Haste*           |
-| 13                      | *Death Ward*      |
-| 17                      | *Telepathic Bond* |
-## 
+|**Nivel de Explorador**|**Conjuros**|
+|:---------------------:|------------|
+|**3º**|_Guiding Bolt_|
+|**5º**|_Warding Bond_|
+|**9º**|_Haste_|
+|**13º**|_Death Ward_|
+|**17º**|_Telepathic Bond_|
+
 ## Ojo Vigilante
+_Rasgo de nivel 3 de la Agrophylax_
+
 Al alcanzar el nivel 3, tus sentidos han sido entrenados para detectar el peligro antes de que alcance a aquellos bajo tu protección.
 
 Cuando una criatura que puedas ver dentro del alcance de tu arma ataque a uno de tus aliados, puedes usar tu reacción para realizar un ataque contra ella después de que se efectúe la tirada de ataque, pero antes de que se resuelva el daño.
 
 ## Hostigar a la Presa
+_Rasgo de nivel 7 de la Agrophylax_
+
 Has aprendido a controlar los movimientos de tus enemigos mediante ataques precisos y oportunos.
 
 A nivel 7, cuando infliges daño a una criatura con un ataque armado, la siguiente tirada de ataque de oportunidad que realice antes del comienzo de tu siguiente turno se realiza con desventaja.
 
 ## Golpe de la Cazadora
+_Rasgo de nivel 11 de la Agrophylax_
+
 Puedes concentrar toda tu destreza en un único ataque dirigido a los puntos más vulnerables de tu enemigo.
 
 Cuando alcances el nivel 11, como acción, puedes realizar un ataque armado con ventaja. Si impactas, el objetivo tiene desventaja en la siguiente tirada de ataque que realice antes del comienzo de tu siguiente turno.
 
 ## Flecha Intercesora
+_Rasgo de nivel 15 de la Agrophylax_
+
 Ninguna amenaza escapa a tu vigilancia. Incluso los ataques más devastadores pueden ser frustrados por una flecha disparada en el instante preciso.
 
 A partir de nivel 15, cuando una criatura que puedas ver te obligue a realizar una tirada de salvación de Destreza, puedes usar tu reacción para efectuar inmediatamente un ataque armado contra ella.
