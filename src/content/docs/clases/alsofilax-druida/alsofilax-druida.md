@@ -7,7 +7,7 @@ sidebar:
 ---
 <figure style="float: right; width: 35%; margin: 0 1.5rem 1rem 0;">
 
-![Personaje griego con bastón](../../resources/8d8a55e6a0abd1e404f8c730a010ab61.webp)
+![Personaje griego con bastón](../../resources/07d2f8edc4d658307073eb5471449d1b.webp)
 
 </figure>
 
