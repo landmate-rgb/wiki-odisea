@@ -5,7 +5,7 @@ created: 2024-10-06T12:02:04
 sidebar:
   order: 1.0
 ---
-<figure style="float: left; width: 35%; margin: 0 1.5rem 1rem 0;">
+<figure style="float: right; width: 35%; margin: 0 1.5rem 1rem 0;">
 
 ![Personaje griego con bastón](../../resources/8d8a55e6a0abd1e404f8c730a010ab61.webp)
 

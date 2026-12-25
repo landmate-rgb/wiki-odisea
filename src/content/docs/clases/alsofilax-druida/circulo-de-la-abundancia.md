@@ -5,105 +5,96 @@ created: 2025-02-16T22:00:50
 sidebar:
   order: 3.0
 ---
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-CIRCLE OF ABUNDANCE
-Because of Freyja’s connection to fertility and
-abundance, many druids are members of Freyja’s
-cult. Members of the Circle of Abundance celebrate
-the proliferation of new life in the Spring in both
-the plant and animal kingdoms. They also celebrate
-beauty in all of its forms—the curves of a woman’s
-body, the delicate petals of a snowdrop flower, the
-uniqueness of a snowflake, the scent of fresh
-strawberries.
+![Druida griega en la costa del Egeo](../../resources/711c0e02cf4da1bf77d6917e481f51f0.webp)
 
-These druids serve their communities as arborists,
-farmers, and herbalists. Some specialize in
-husbandry overseeing the births of cattle and other
-livestock. Druids of the Circle of Abundance hold a
-yearly meeting in the Spring to exchange seeds,
-share herbal remedies for various ailments, and
-discuss best practices in husbandry.
+</figure>
 
-GREEN THUMB
-When you choose this circle at 2nd level, you can
-touch any plant as an action and instantly cause
-a berry to grow on it. When the berry is eaten
-(which counts as interacting with an object), the
-injester is nourished for one day and gains 1
-temporary hit point plus 1 additional hit point
-for every 5 druid levels you possess. After using
-this ability 10 times, you can’t use it again until
-you complete a long rest. A berry loses its
-potency if it is not consumed within 24 hours of
-its creation.
+Los druidas del Círculo de la Abundancia veneran la fuerza generadora de la naturaleza, aquella que hace germinar las semillas, madurar los frutos y traer nuevas vidas al mundo. Para ellos, la fertilidad de la tierra y la prosperidad de sus habitantes forman parte de un mismo orden sagrado, sostenido por los ciclos eternos de nacimiento, crecimiento, muerte y renovación.
 
-MANTLE OF ALLURE
-When you choose this circle at 2nd level, you are
-constantly surrounded by an invisible mantle of
-divine energy that empowers your magic
-designed to captivate your foes. Whenever you
-cast a spell that causes a creature to make a
-saving throw against being charmed, the
-duration of the spell is doubled.
+Estos druidas son especialmente respetados en las comunidades agrícolas, donde ejercen como guardianes de los campos, protectores de los rebaños, herbolarios y consejeros. Sus bendiciones favorecen las cosechas, alivian las enfermedades y aseguran la continuidad de la vida, mientras que su cólera puede manifestarse en forma de espinos, malas cosechas y tierras estériles.
 
-CIRCLE SPELLS
-Your mystical connection to beauty and abundance
-manifests itself in certain spells that bedazzle your
-foes, create food, and make replicas of yourself. At
-3rd, 5th, 7th, and 9th level you gain access to circle
-spells. Once you gain access to a circle spell, you
-always have it prepared, and it doesn’t count
-against the number of spells you can prepare each
-day. If you gain access to a spell that doesn’t
-appear on the druid spell list, the spell is
-nevertheless a druid spell for you.
-Druid
-Level Spells
-3rd enthrall, mirror image
-5th aura of vitality, create food and water
-7th conjure woodland beings, fabricate
-9th commune with nature, raise dead
+Muchos participan en antiguos cultos mistéricos que celebran la muerte y el renacimiento de la vegetación. Durante las festividades estacionales, presiden ceremonias de siembra y recolección, bendicen los primeros frutos y ofrecen sacrificios para asegurar la fertilidad de los campos.
 
-CUP OVERFLOWETH
-Starting at 6th level, you gain two abundance dice,
-which are d8s. An abundance die is expended
-when you use it. You regain all of your expended
-abundance dice when you finish a short or long
-rest. When you cast a spell that cures hit points,
-you can use a bonus action and expend
-one abundance die. Roll a d8 and add that
-amount to the total amount of hit points you
-heal. For example, if you cast aura of vitality and
-expend an abundance die (and roll a 4), you would
-heal the target creature 2d6 +4 hit points.
-HEART-STOPPING BEAUTY
-When you reach 10th level, you can use an action to
-wrap your mantle around you and make your
-features glow with unimaginable beauty for 1
-minute. During this time, any creature that can see
-you and attempts a melee attack against you must
-make a Wisdom saving throw or be paralyzed until
-the start of its next turn on a failed save, or gain
-disadvantage on attack rolls until the start of its
-next turn on a successful one.
-You can use this feature twice, and you regain
-all expended uses of it when you finish a long rest.
-MENAGERIE
-Starting at 14th level, you become a wellspring of
-life and are constantly surrounded by small animals
-that perpetually spring from your essence.
-You gain the effects of a permanent conjure
-animals spell cast as a 9th level spell. You are
-constantly surrounded by your choice of animals
-ranging from 2 HD down to ¼ HD. There can be any
-combination of HD and creatures you want,
-ranging from 4 beasts of 2 HD each up to 24 beasts
-of ¼ HD each or anything in between.
-An hour after each conjured animal appears, it
-becomes a real animal and runs off to live its life in
-the wilderness. When that happens, new animals
-of your choice spring from your essence and
-behave in all ways as conjured animals for 1 hour,
-when they also become true animals and run off.
+Aunque suelen ser pacíficos, los miembros de este círculo comprenden que la abundancia debe protegerse. Cuando la guerra, la corrupción o la codicia amenazan el equilibrio natural, se convierten en defensores implacables de las tierras y comunidades bajo su cuidado.
 
+En Thylea, algunos miembros del círculo veneran a Deméter y Perséfone, mientras que otros consideran la fertilidad una manifestación de las fuerzas primordiales de la naturaleza. Independientemente de sus creencias, todos comparten el compromiso de preservar la vida y garantizar que la tierra continúe proporcionando sus frutos.
+
+# Rasgos del Círculo de la Abundancia
+
+## Conjuros del Círculo
+_Rasgo de nivel 3 del Círculo de la Abundancia_
+
+Tu conexión con las fuerzas de la fertilidad y la abundancia te permite acceder a determinados conjuros que favorecen el crecimiento, preservan la vida y aseguran el sustento.
+
+Cuando alcanzas un nivel de druida indicado en la tabla de Conjuros del Círculo de la Abundancia, siempre tienes preparados los conjuros correspondientes. Estos conjuros no cuentan para el número de conjuros que puedes preparar.
+
+Si alguno de estos conjuros no aparece en la lista de conjuros de druida, se considera un conjuro de druida para ti.
+
+|**Nivel de druida**|**Conjuros**|
+|:-----------------:|------------|
+|**3**|Buenas bayas (_Goodberry_), Auxilio (_Aid_), Restablecimiento menor (_Lesser Restoration_)|
+|**5**|Aura de vitalidad (_Aura of Vitality_), Crear comida y agua (_Create Food and Water_)|
+|**7**|Custodia contra la muerte (_Death Ward_), Fabricar (_Fabricate_)|
+|**9**|Comunión con la naturaleza (_Commune with Nature_), Reencarnar (_Reincarnate_)|
+
+## Bendición de la Abundancia
+_Rasgo de nivel 3 del Círculo de la Abundancia_
+
+Puedes infundir la energía vital de la naturaleza en plantas y tierras cultivables, favoreciendo su fertilidad y proporcionando sustento y protección a las criaturas.
+
+Obtienes los siguientes beneficios.
+
+**Frutos de la abundancia.** Como acción mágica, puedes tocar una planta viva y hacer que produzca un fruto bendecido. Una criatura puede consumir el fruto como acción adicional para obtener una cantidad de puntos de golpe temporales igual a 1d4 + tu modificador por Sabiduría (mínimo de 1). Además, el fruto proporciona alimento suficiente para sustentar a esa criatura durante un día.
+
+Cuando alcanzas el nivel 10 de druida, los puntos de golpe temporales proporcionados por cada fruto aumentan a 2d4 + tu modificador por Sabiduría.
+
+Puedes crear un número de frutos igual a tu bonificador por competencia. Recuperas todos los usos gastados al finalizar un descanso largo.
+
+Un fruto pierde sus propiedades mágicas si no se consume durante las 24 horas siguientes a su creación o cuando finalizas un descanso largo, lo que suceda primero. Los puntos de golpe temporales obtenidos de estos frutos no pueden acumularse entre sí.
+
+**Bendición de la tierra.** Puedes realizar un ritual de una hora durante el cual bendices un terreno cultivable de hasta 30 metros de radio.
+
+Durante el año siguiente, las cosechas de ese terreno producen el doble de su rendimiento habitual, siempre que reciban los cuidados necesarios y dispongan de agua y nutrientes suficientes.
+
+Esta bendición no permite cultivar plantas en terrenos que normalmente no podrían sustentarlas ni acelera su crecimiento. Sus efectos no se acumulan con los de otras aplicaciones de este rasgo ni con efectos mágicos que multipliquen el rendimiento de las cosechas.
+
+Una vez utilizado este beneficio, no puedes volver a emplearlo hasta finalizar un descanso largo.
+
+## Cuerno de la Abundancia
+_Rasgo de nivel 6 del Círculo de la Abundancia_
+
+Puedes canalizar la generosidad de la naturaleza para potenciar tus conjuros curativos.
+
+Dispones de dos dados de abundancia, que son d8. Una vez por turno, inmediatamente después de que un conjuro que hayas lanzado utilizando un espacio de conjuro restaure puntos de golpe a una o más criaturas, puedes gastar un dado de abundancia para aumentar los puntos de golpe recuperados por una de ellas en una cantidad igual al resultado del dado más tu modificador por Sabiduría (mínimo de 1).
+
+Solo puedes gastar un dado de abundancia por lanzamiento de conjuro. Recuperas todos los dados de abundancia gastados al finalizar un descanso corto o largo.
+
+El número de dados de abundancia aumenta a tres cuando alcanzas el nivel 10 de druida y a cuatro cuando alcanzas el nivel 14.
+
+## Guardián de la Cosecha
+_Rasgo de nivel 10 del Círculo de la Abundancia_
+
+Tu vínculo con las fuerzas de la vida te permite impedir que una criatura sucumba a sus heridas.
+
+Cuando tú o una criatura que puedas ver a 9 metros o menos de ti vaya a quedar reducida a 0 puntos de golpe como consecuencia de recibir daño, puedes utilizar tu reacción para hacer que quede reducida a 1 punto de golpe en su lugar.
+
+Puedes utilizar este rasgo dos veces y recuperas todos los usos gastados al finalizar un descanso largo.
+
+## Abrazo de la Tierra Fértil
+_Rasgo de nivel 14 del Círculo de la Abundancia_
+
+Puedes manifestar el poder regenerador de la naturaleza, envolviendo a tus aliados en una bendición de fertilidad y renovación.
+
+Como acción adicional, creas un aura de energía vital de 9 metros de radio centrada en ti. El aura dura 1 minuto o hasta que quedes incapacitado o mueras. No requiere concentración.
+
+Mientras el aura permanezca activa, obtienes los siguientes beneficios.
+
+**Vitalidad renovada.** Al comienzo de cada uno de tus turnos, puedes elegir una criatura que puedas ver dentro del aura, incluida tu propia persona. Si la criatura tiene al menos 1 punto de golpe, recupera una cantidad de puntos de golpe igual a tu modificador por Sabiduría (mínimo de 1).
+
+**Protección de la tierra.** Tú y las criaturas aliadas que se encuentren dentro del aura tenéis resistencia al daño necrótico.
+
+**Abundancia desbordante.** Una vez durante cada uno de tus turnos, cuando lances un conjuro que restaure puntos de golpe a una criatura dentro del aura, puedes volver a tirar uno de los dados de curación del conjuro y utilizar cualquiera de los dos resultados.
+
+Una vez utilizado este rasgo, no puedes volver a emplearlo hasta finalizar un descanso largo.

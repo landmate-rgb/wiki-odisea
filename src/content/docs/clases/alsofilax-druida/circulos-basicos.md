@@ -5,7 +5,7 @@ created: 2026-12-17T11:08:41
 sidebar:
   order: 2.0
 ---
-<figure style="float: left; width: 35%; margin: 0 1.5rem 1rem 0;">
+<figure style="float: right; width: 35%; margin: 0 1.5rem 1rem 0;">
 
 ![Diosa o sacerdotisa de la cosecha](../../resources/3d9a557961ea9d727f4d3390ace8723d.webp)
 
