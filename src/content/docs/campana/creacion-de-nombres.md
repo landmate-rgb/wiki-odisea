@@ -1,5 +1,5 @@
 ---
-title: "Nombres y linajes de Thylea"
+title: "Nombres y estirpes de Thylea"
 updated: 2026-12-20T01:34:30
 created: 2026-09-22T13:39:23
 sidebar:

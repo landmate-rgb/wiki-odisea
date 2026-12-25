@@ -33,7 +33,7 @@ Los elfos conservan su capacidad de entrar en Trance durante cuatro horas en lug
 
 Durante esas cuatro horas, el elfo puede permanecer de guardia y realizar actividades ligeras que no interrumpan su descanso. No puede aprovechar el Trance para viajar, combatir, trabajar ni realizar actividades físicas o mentales exigentes.
 
-### Objetos y rasgos de recuperación diaria
+### 3. Objetos y rasgos de recuperación diaria
 
 En el modo Realismo descarnado, los objetos mágicos, rasgos de clase, capacidades raciales y demás características que recuperen sus usos, cargas o activaciones «al amanecer» o «una vez al día» solo recuperan esos recursos al finalizar un descanso largo.
 
