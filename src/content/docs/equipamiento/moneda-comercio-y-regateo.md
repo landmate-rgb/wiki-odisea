@@ -1,7 +1,8 @@
-﻿---
-title: "Moneda, comercio y regateo"
-sidebar:
-  order: 1
+--- 
+title: "Moneda, comercio y regateo" 
+sidebar: 
+  order: 1 .0
+  
 ---
 
 ## Moneda
@@ -28,7 +29,6 @@ Las equivalencias siguen el sistema habitual de D&D:
     
 - 10 estáteras de oro = 1 mina de platino.
     
-
 La plata es el metal más habitual en las transacciones de cierto valor. El bronce se emplea para las compras cotidianas, mientras que el oro se reserva para operaciones importantes, pagos a mercenarios, tributos y mercancías costosas. Las monedas de platino son extremadamente poco frecuentes y suelen aparecer en grandes transacciones o tesoros.
 
 Las monedas acuñadas por una polis extranjera pueden aceptarse sin dificultad en los principales centros comerciales, aunque en localidades pequeñas su valor puede depender de la reputación de la ciudad emisora. En algunas regiones también se pesa la moneda para comprobar que conserva su peso y pureza.
