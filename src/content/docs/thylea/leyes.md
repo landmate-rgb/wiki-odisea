@@ -1,13 +1,11 @@
 ---
-title: "Leyes de Thylea"
+title: "Las leyes de Thylea"
 updated: 2026-10-09T22:13:29
 created: 2023-10-03T21:21:08
 sidebar: 
   order: 6
 
 ---
-
-# Las leyes de Thylea
 
 Hay varios aspectos de Thylea que son diferentes de un mundo de fantasía típico. Se espera que los juramentos sean honrados en la vida del jurador, y los invitados pueden esperar que se les muestre hospitalidad incluso en las casas de sus más feroces enemigos. Cuando estas antiguas leyes de Thylea son desobedecidas, el castigo resultante puede cambiar para siempre la vida de un héroe.
 
@@ -56,3 +54,9 @@ Esta maldición se aplica a alguien que toma cualquier objeto mágico de la tumb
 
 ### La Maldición de los Traidores 
 Esta maldición afecta a los que abusan de la amistad de los invitados o rompen juramentos poderosos. Aquellos que violan los principios de la amistad del invitado corren el riesgo de ser maldecidos por el anfitrión o el invitado agraviado. Romper un juramento hecho a los dioses casi siempre hacen que el mortal ofensor sea maldecido, pero una persona también puede ser maldecida por romper un juramento a un rey especialmente poderoso, o incluso a un mendigo piadoso. El efecto de esta maldición está directamente relacionado con la injusticia de la ofensa.
+
+<div style="display: flex; justify-content: center;">
+
+![El juramento de los Horacios de Jacques-Louis David](../resources/27f1687d9d2b3c8733c4e54dbdb61fd6.webp)
+
+</div>

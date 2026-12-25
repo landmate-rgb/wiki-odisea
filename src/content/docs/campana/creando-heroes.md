@@ -9,11 +9,11 @@ Los personajes del jugador pueden ser nativos nacidos en Thylea, o forasteros de
 
 Para crear personajes deberás consultar otras secciones de la web, como las clases y Linajes. 
 
-## NATIVOS THYLEANOS
+## Nativos Thyleanos
 
 Las especies o linajes nativos de Thylea se describen en la sección de Linajes. Esta sección es "viva", porque a medida que los jugadores descubran nuevas tierras en sus viajes, se podrán a añadir más linajes a ella.
 
-## LOS FORASTEROS THYLEANOS
+## Los forasteros Thyleanos
 
 Los forasteros pueden llevar vidas difíciles en Thylea. A menudo comienzan su trayectoria en la Tierra Olvidada con muy poco–por ejemplo, equipo básico al que lograron aferrarse después de un naufragio. Como en muchas sociedades, esta visible pobreza los convierte en objetos de sospecha para los nativos: ¿quiénes son estos extraños y qué están tratando de robar? Los miembros de las razas poco comunes o desconocidas en Thylea se enfrentarán a la constante sombra de la sospecha. En casos extremos, necesitarán persuadir a los nativos de que no son un monstruo enviado como castigo por los dioses.
 
