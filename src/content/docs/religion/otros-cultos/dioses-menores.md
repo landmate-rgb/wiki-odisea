@@ -2,6 +2,8 @@
 title: Dioses menores
 updated: 2026-10-20T14:59:23
 created: 2026-10-20T14:59:12
+sidebar:
+  order: 1.0
 ---
 
 Las siguientes deidades menores representan ejemplos habituales de las cinco categorías de cultos menores presentes en Thylea. A diferencia de los Cinco Dioses, los Titanes o las Potencias Primordiales, estas entidades poseen una influencia limitada, regional o especializada.

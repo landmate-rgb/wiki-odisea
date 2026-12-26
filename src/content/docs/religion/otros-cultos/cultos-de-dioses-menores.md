@@ -2,6 +2,9 @@
 title: Cultos de dioses menores
 updated: 2026-10-20T15:15:13
 created: 2026-10-20T14:59:31
+sidebar:
+  order: 2.0
+  
 ---
 
 # Cultos Menores de Thylea
