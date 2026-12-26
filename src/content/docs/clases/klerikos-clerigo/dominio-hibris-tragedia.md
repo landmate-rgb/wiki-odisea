@@ -2,7 +2,15 @@
 title: 'Dominio: Hibris (Tragedia)'
 updated: 2026-12-19T00:24:37
 created: 2026-12-17T11:05:55
+sidebar:
+  order: 3.0
+  
 ---
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Oráculo y guerrera griega](../../resources/b46bb7a2cbb636d606b78ae20827f293.webp)
+
+</figure>
 
 Este diseño está equilibrado para funcionar como un clérigo de control, apoyo reactivo y castigo, muy centrado en darle la vuelta a las peores situaciones del combate.
 

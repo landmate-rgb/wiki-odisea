@@ -92,6 +92,6 @@ Una vez utilices este rasgo, no podrás volver a hacerlo hasta finalizar un desc
 
 ---
 
-_Basado en el **Soulguide** publicada en _Wrath of Olympus_
+_Basado en el **Soulguide** publicada en Wrath of Olympus_
 
 

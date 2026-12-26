@@ -12,7 +12,6 @@ sidebar:
 
 </figure>
 
-# JURAMENTO DEL KLEOS ETERNO
 _"Los hombres mueren. Los reinos caen. Incluso las murallas más grandiosas terminan convertidas en ruinas. Sólo el kleos perdura. Sólo la gloria desafía al tiempo."_
 
 En toda Thylea existen héroes que luchan por la justicia, por los dioses o por la protección de sus seres queridos. Sin embargo, hay unos pocos elegidos que persiguen algo aún más antiguo y poderoso: el kleos, la fama inmortal que permite que el nombre de un héroe sobreviva a su muerte.
