@@ -2,11 +2,11 @@
 title: Culto de Kyrah
 updated: 2026-10-19T18:02:24
 created: 2026-10-19T18:02:14
+sidebar:
+  order: 5.0
 ---
 
-# CULTO MISTÉRICO DE KYRAH
-
-*Heroína Divinizada de la Inspiración, la Poesía, la Música y la Memoria de los Héroes*
+_Heroína Divinizada de la Inspiración, la Poesía, la Música y la Memoria de los Héroes_
 
 ## Información General
 **Nombre Completo:** 
@@ -240,4 +240,4 @@ Kyrah se comunica mediante:
 
 ## Juramento Sagrado
 
-*"Mientras mi voz conserve fuerza, los héroes no serán olvidados. Que mis palabras inspiren valor, que mis canciones preserven la verdad y que mi nombre merezca ser recordado."*
+_"Mientras mi voz conserve fuerza, los héroes no serán olvidados. Que mis palabras inspiren valor, que mis canciones preserven la verdad y que mi nombre merezca ser recordado."_

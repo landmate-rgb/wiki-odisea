@@ -2,14 +2,18 @@
 title: Culto de Sydon
 updated: 2026-10-19T17:58:30
 created: 2026-10-19T17:58:18
+sidebar:
+  order: 6.0
 ---
 
-**CULTO MISTÉRICO DE SYDON**
-*Titán del Mar, las Tormentas, los Terremotos y la Soberanía Primordial*
+_Titán del Mar, las Tormentas, los Terremotos y la Soberanía Primordial_
 
 **Información General**
+
 **Nombre Completo:** Sydon, Rey de las Tempestades, Señor del Mar Sin Límites, Amo de la Ira Primordial.
+
 **Tipo de Poder:** Titán.
+
 **Esferas de Influencia:**
 - Océanos
 - Tormentas
@@ -19,17 +23,20 @@ created: 2026-10-19T17:58:18
 - Poder primordial
 - Miedo y respeto
 - Fuerzas indómitas de la naturaleza
+
 **Símbolos Sagrados:**
 - El tridente
 - El kraken
 - La ola gigantesca
 - El rayo sobre el mar
 - La corona de coral negro
+
 **Colores Sagrados:**
 - Azul oscuro
 - Verde tormenta
 - Negro
 - Plata eléctrica
+
 **Centros de Culto Principales:**
 - Templos costeros
 - Acantilados azotados por tormentas
@@ -37,17 +44,16 @@ created: 2026-10-19T17:58:18
 - Islas sometidas a la influencia titánica
 - Cuevas abiertas al océano
 
-**Mito y Teología**
+## Mito y Teología
 **La Naturaleza del Titán**
-Los Misterios de Sydon enseñan una verdad que los sacerdotes de los Cinco Dioses consideran peligrosa:
-**la civilización es una ilusión pasajera.**
-Las murallas caen.
-Los reinos desaparecen.
-Las leyes cambian.
-Pero el mar permanece.
-Los iniciados creen que Sydon encarna las fuerzas eternas y auténticas del universo. Para ellos, los dioses civilizadores solamente han construido refinadas jaulas para ocultar la realidad fundamental: el fuerte domina al débil y las tempestades terminan reclamándolo todo.
-No consideran a Sydon maligno.
-Lo consideran inevitable.
+Los Misterios de Sydon enseñan una verdad que los sacerdotes de los Cinco Dioses consideran peligrosa: **la civilización es una ilusión pasajera.**
+
+- Las murallas caen.
+- Los reinos desaparecen.
+- Las leyes cambian.
+- Pero el mar permanece.
+
+Los iniciados creen que Sydon encarna las fuerzas eternas y auténticas del universo. Para ellos, los dioses civilizadores solamente han construido refinadas jaulas para ocultar la realidad fundamental: el fuerte domina al débil y las tempestades terminan reclamándolo todo. No consideran a Sydon maligno. Lo consideran inevitable.
 
 **Enseñanzas Fundamentales**
 Los Misterios de Sydon enseñan:
@@ -57,7 +63,7 @@ Los Misterios de Sydon enseñan:
 4.  El mar recompensa a los audaces.
 5.  Nada creado por mortales es eterno.
 
-**Organización del Culto**
+## Organización del Culto
 **Sacerdocio**
 Los servidores de Sydon suelen ser:
 - navegantes;
@@ -69,8 +75,7 @@ Los servidores de Sydon suelen ser:
 La autoridad dentro del culto se obtiene mediante fuerza, liderazgo y demostraciones del favor del Titán.
 
 **Lugares Sagrados**
-Los santuarios de Sydon rara vez son edificios cómodos.
-Prefiere:
+Los santuarios de Sydon rara vez son edificios cómodos. Prefiere:
 - farallones marinos;
 - arrecifes;
 - cavernas inundadas;
@@ -101,17 +106,21 @@ Un devoto de Sydon nunca debe:
 4.  Mostrar debilidad para obtener simpatía.
 
 **Piedad**
+
 **Ganar Piedad**
+
 **+1 Piedad**
 - Sobrevivir a una tormenta peligrosa.
 - Completar una travesía difícil.
 - Mantener la calma frente al peligro.
 - Imponer disciplina en una situación crítica.
+
 **+2 a +3 Piedad**
 - Derrotar a un rival poderoso.
 - Dominar una criatura marina peligrosa.
 - Liderar una expedición arriesgada.
 - Ganar autoridad sobre una comunidad o tripulación.
+
 **+5 o más Piedad**
 - Sobrevivir a una catástrofe marítima legendaria.
 - Derrotar a un gran campeón de los Cinco Dioses.
@@ -119,21 +128,26 @@ Un devoto de Sydon nunca debe:
 - Realizar una hazaña que demuestre la supremacía del poder titánico.
 
 **Perder Piedad**
+
 **-1 Piedad**
 - Mostrar indecisión durante una crisis.
 - Rechazar un desafío importante por miedo.
+
 **-2 a -3 Piedad**
 - Ceder ante amenazas menores.
 - Rehuir una responsabilidad de liderazgo.
+
 **-5 o más Piedad**
 - Actuar con cobardía manifiesta.
 - Abandonar a tus seguidores para salvarte.
 - Desafiar abiertamente la autoridad de Sydon tras haber jurado lealtad.
 
 **Rango II: Iniciado**
+
 **Piedad 10+**
 
 **Rito de Iniciación**
+
 **La Aceptación de la Tempestad**
 El aspirante es llevado mar adentro durante una noche de tormenta.
 Atado al mástil de una nave consagrada, debe permanecer despierto mientras los sacerdotes invocan la furia del Titán.
@@ -147,12 +161,14 @@ Los sacerdotes afirman que, durante un instante, contemplan la mirada de Sydon e
 El iniciado escoge uno de los siguientes.
 
 **Milagro de Poder**
+
 **Ira de la Tempestad**
 Una vez por descanso largo, cuando impactes con un ataque o conjuro que requiera una tirada de ataque:
 - inflige 1d8 de daño de trueno o relámpago adicional.
 A nivel 11, el daño aumenta a 2d8.
 
 **Milagro de Protección**
+
 **Calma en el Ojo de la Tormenta**
 Has aprendido a conservar la sangre fría cuando otros sucumben al caos.
 Obtienes:
@@ -161,6 +177,7 @@ Además, una vez por descanso largo:
 - puedes superar automáticamente una tirada de salvación contra Miedo después de realizarla.
 
 **Milagro de Favor**
+
 **Voz del Dominio**
 La autoridad de Sydon impregna tus palabras.
 Obtienes competencia en Intimidación.
@@ -168,9 +185,11 @@ Si ya la poseías, obtienes Pericia.
 Además, una vez por descanso largo puedes obtener ventaja en una prueba de Intimidación, Persuasión o Mando antes de realizarla.
 
 **Rango III: Elegido**
+
 **Piedad 25+**
 Los Elegidos de Sydon son temidos incluso entre sus seguidores.
 Para alcanzar este rango deben demostrar una capacidad extraordinaria para imponerse sobre el mundo y sobrevivir donde otros fracasarían.
+
 Ejemplos:
 - derrotar un monstruo marino legendario;
 - sobrevivir a una tormenta sobrenatural;
@@ -178,6 +197,7 @@ Ejemplos:
 - someter a un poderoso enemigo del Titán.
 
 **Bendición del Elegido**
+
 **Heraldo de la Tempestad**
 Sydon te reconoce como uno de sus campeones.
 Obtienes:
@@ -226,49 +246,4 @@ Sydon se comunica mediante:
 - sueños de océanos infinitos.
 
 **Juramento Sagrado**
-*"Las olas derriban las murallas, las tormentas doblegan a los reyes y el mar recuerda todas las cosas. Que Sydon fortalezca mi espíritu para no temer jamás su poder."*
-
-**Resumen Mecánico**
-
-SYDON
-Titán del Mar y las Tempestades
-
-PIEDAD
-
-0-9 Fiel
-10+ Iniciado
-25+ Elegido
-
-MILAGROS
-
-• Ira de la Tempestad
- +1d8 daño de trueno o relámpago 1/LR
-
-• Calma en el Ojo de la Tormenta
- Ventaja contra Miedo
- Superar una salvación contra Miedo 1/LR
-
-• Voz del Dominio
- Competencia o Pericia en Intimidación
- Ventaja social 1/LR
-
-BENDICIÓN DEL ELEGIDO
-
-• +1 Fue o Car
-• Resistencia al trueno
-• Tempestad Viviente 1/LR durante 1 minuto
-
-MANDAMIENTOS
-
-• Afrontar el miedo
-• Demostrar fortaleza
-• Ejercer la autoridad
-• Respetar el poder primordial
-
-TABÚES
-
-• Cobardía
-• Indecisión en la crisis
-• Abandonar a los seguidores
-• Negar la fuerza de la tormenta
-Observa que he evitado presentar a Sydon como un dios "malvado". Desde una perspectiva helénica resulta mucho más interesante concebirlo como un **Titán legítimo que representa una visión alternativa del cosmos**: la supremacía de la naturaleza indómita frente al proyecto civilizador de los Cinco Dioses. Eso hace mucho más plausible que héroes, marineros, aristócratas costeros o incluso aventureros virtuosos puedan sentirse atraídos por sus Misterios sin convertirse automáticamente en villanos.
+_"Las olas derriban las murallas, las tormentas doblegan a los reyes y el mar recuerda todas las cosas. Que Sydon fortalezca mi espíritu para no temer jamás su poder."_

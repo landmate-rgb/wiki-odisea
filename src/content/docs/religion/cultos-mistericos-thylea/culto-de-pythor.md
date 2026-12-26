@@ -2,26 +2,18 @@
 title: Culto de Pythor
 updated: 2026-10-19T17:39:50
 created: 2026-10-19T17:39:39
+sidebar:
+  order: 2.0
 ---
 
-Siguiendo el orden que propusimos, el siguiente culto debería ser **Pythor**, porque representa el contrapunto perfecto a Mytros.
-Mientras Mytros exalta:
-- la ley,
-- la civilización,
-- el deber,
-Pythor exalta:
-- la gloria,
-- la valentía,
-- la pasión,
-- la excelencia individual.
-Es, en muchos aspectos, el dios más "homérico" de Thylea.
-
-**CULTO MISTÉRICO DE PYTHOR**
-*Dios del Trueno, la Guerra, la Tormenta y la Gloria Heroica*
+_Dios del Trueno, la Guerra, la Tormenta y la Gloria Heroica_
 
 **Información General**
+
 **Nombre Completo:** Pythor, Señor del Trueno, Rey de los Héroes, Portador de la Tempestad.
+
 **Tipo de Poder:** Dios Mayor.
+
 **Esferas de Influencia:**
 - Guerra
 - Tormentas
@@ -30,30 +22,30 @@ Es, en muchos aspectos, el dios más "homérico" de Thylea.
 - Valor
 - Competición
 - Heroísmo
+
 **Símbolos Sagrados:**
 - El rayo
 - El hacha de guerra
 - El toro
 - El águila tormentosa
 - La corona de roble
+
 **Colores Sagrados:**
 - Azul eléctrico
 - Bronce
 - Blanco
+
 **Centros de Culto Principales:**
 - Templos militares
 - Palabras de entrenamiento
 - Cimas montañosas
 - Campos de batalla históricos
 
-**Mito y Teología**
+## Mito y Teología
 **La Naturaleza del Dios**
-Pythor enseña que los dioses favorecen a quienes se atreven.
-La vida no debe vivirse con cautela, sino con intensidad.
-Los héroes se prueban a sí mismos mediante desafíos, competiciones y grandes riesgos.
-La gloria conquistada mediante el esfuerzo personal es una forma de inmortalidad.
+Pythor enseña que los dioses favorecen a quienes se atreven. La vida no debe vivirse con cautela, sino con intensidad. Los héroes se prueban a sí mismos mediante desafíos, competiciones y grandes riesgos. La gloria conquistada mediante el esfuerzo personal es una forma de inmortalidad.
 
-**Enseñanzas Fundamentales**
+### Enseñanzas Fundamentales
 Los Misterios de Pythor enseñan:
 1.  La valentía es más importante que la seguridad.
 2.  El fracaso honorable es preferible a la cobardía.
@@ -61,7 +53,7 @@ Los Misterios de Pythor enseñan:
 4.  El poder conlleva responsabilidad.
 5.  La gloria debe ganarse mediante acciones.
 
-**Organización del Culto**
+### Organización del Culto
 **Sacerdocio**
 Los sacerdotes de Pythor suelen ser:
 - veteranos de guerra;
@@ -69,6 +61,7 @@ Los sacerdotes de Pythor suelen ser:
 - estrategas;
 - capitanes;
 - antiguos aventureros.
+- 
 Muchos templos funcionan también como academias de combate.
 
 **Lugares Sagrados**
@@ -221,48 +214,4 @@ Pythor se comunica mediante:
 - truenos en momentos decisivos.
 
 **Juramento Sagrado**
-*"Que el trueno recuerde mi nombre. Que mi gloria sea fruto de mis actos. Que jamás retroceda mientras aún quede esperanza de victoria."*
-
-**Resumen Mecánico**
-
-PYTHOR
-Dios del Trueno y la Gloria Heroica
-
-PIEDAD
-
-0-9 Fiel
-10+ Iniciado
-25+ Elegido
-
-MILAGROS
-
-• Sangre del Campeón
- +1d8 daño de trueno 1/LR
-
-• Coraje Inquebrantable
- Ventaja contra miedo
- Finalizar Asustado 1/LR
-
-• Gloria de los Héroes
- Inspiración d6 1/LR
-
-BENDICIÓN DEL ELEGIDO
-
-• +1 Fue o Con
-• Resistencia al trueno
-• Tempestad Heroica 1/LR
-
-MANDAMIENTOS
-
-• Ser valiente
-• Buscar la excelencia
-• Mantener la palabra dada
-• Proteger a los compañeros
-
-TABÚES
-
-• Cobardía
-• Traición
-• Gloria inmerecida
-• Humillar a los derrotados
-Este culto queda deliberadamente más orientado a personajes marciales que el de Mytros, pero sus tres Milagros siguen siendo útiles para guerreros, exploradores, pícaros, bardos y lanzadores de conjuros, manteniendo la filosofía que hemos establecido para todo el sistema. El siguiente culto natural sería **Vallus**, que aportaría el eje de sabiduría, conocimiento, estrategia, profecía y gobierno, completando así la tríada fundamental Mytros-Pythor-Vallus.
+_"Que el trueno recuerde mi nombre. Que mi gloria sea fruto de mis actos. Que jamás retroceda mientras aún quede esperanza de victoria."_

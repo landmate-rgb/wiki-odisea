@@ -14,7 +14,7 @@ La escala tradicional que enseñan los santuarios desciende desde el origen cós
 
 * **Titanes:** figuras colosales y fracturadas —como **Sydon** o **Lutheria**— que encarnan fuerzas desbordadas de mar, abismo, memoria, ruina o soberanía disputada. Quien se acerca a sus misterios suele cargar con deudas antiguas, marcas visibles y un favor que exige tanto como otorga.
 
-* **Los Cinco Dioses:** **Mytros, Pythor, Vallus, Volkan y Thylea** articulan el orden reconocible de la civilización: la ley, la guerra, la forja, la tierra consagrada y los vínculos que sostienen a las _poleis_. Son el eje más habitual del culto público y de los misterios de largo alcance.
+* **Los Cinco Dioses:** **Mytros, Pythor, Vallus, Volkan y Kyrah** articulan el orden reconocible de la civilización: la ley, la guerra, la forja, la tierra consagrada y los vínculos que sostienen a las _poleis_. Son el eje más habitual del culto público y de los misterios de largo alcance.
 
 * **Dioses Menores:** un mosaico vivo de **héroes divinizados**, **dioses de _polis_**, **ninfas y espíritus locales**, **daimones conceptuales** y **antepasados divinos**. Que ocupen un peldaño inferior en la genealogía no significa que sean débiles en su terreno: su fuerza está anclada a una costa, una muralla, una sangre o un umbral.
 

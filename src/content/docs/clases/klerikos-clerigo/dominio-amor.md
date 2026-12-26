@@ -9,7 +9,7 @@ sidebar:
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-!sacerdotisa del amor](../../resources/8ca0b28322b748f2acdc6b980dc741c5.webp)
+![sacerdotisa del amor](../../resources/8ca0b28322b748f2acdc6b980dc741c5.webp)
 
 </figure>
 

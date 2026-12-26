@@ -2,14 +2,18 @@
 title: Culto de Volkan
 updated: 2026-10-19T17:46:14
 created: 2026-10-19T17:46:06
+sidebar:
+  order: 4.0
 ---
 
-**CULTO MISTÉRICO DE VOLKAN**
-*Dios del Fuego, la Forja, la Creación y el Trabajo Maestro*
+_Dios del Fuego, la Forja, la Creación y el Trabajo Maestro_
 
 **Información General**
+
 **Nombre Completo:** Volkan, Señor de la Forja Eterna, Artesano de los Dioses, Custodio de las Llamas Primordiales.
+
 **Tipo de Poder:** Dios Mayor.
+
 **Esferas de Influencia:**
 - Fuego
 - Forja
@@ -18,17 +22,20 @@ created: 2026-10-19T17:46:06
 - Trabajo
 - Perseverancia
 - Transformación
+
 **Símbolos Sagrados:**
 - El yunque
 - El martillo
 - La llama eterna
 - El metal al rojo vivo
 - La cadena forjada
+
 **Colores Sagrados:**
 - Rojo oscuro
 - Negro
 - Cobre
 - Oro fundido
+
 **Centros de Culto Principales:**
 - La Gran Forja de Volkan
 - Fraguas consagradas
@@ -36,13 +43,12 @@ created: 2026-10-19T17:46:06
 - Complejos mineros
 - Enclaves volcánicos
 
-**Mito y Teología**
+## Mito y Teología
 **La Naturaleza del Dios**
-Volkan enseña que nada valioso surge completo del mundo.
-La piedra debe ser tallada.
-El mineral debe fundirse.
-El héroe debe perfeccionarse.
+Volkan enseña que nada valioso surge completo del mundo. La piedra debe ser tallada. El mineral debe fundirse. El héroe debe perfeccionarse.
+
 Los Misterios de Volkan afirman que el universo entero es una gran obra inacabada y que los mortales honran a los dioses cuando crean, construyen y mejoran aquello que les rodea.
+
 Para los iniciados, la creación es un acto sagrado.
 Construir algo duradero constituye una plegaria tan poderosa como cualquier sacrificio.
 
@@ -54,7 +60,7 @@ Los Misterios de Volkan enseñan:
 4.  Crear es un acto sagrado.
 5.  Nada excelente surge sin sacrificio.
 
-**Organización del Culto**
+## Organización del Culto
 **Sacerdocio**
 Los sacerdotes de Volkan suelen ser:
 - herreros;
@@ -99,17 +105,21 @@ Un devoto de Volkan nunca debe:
 4.  Reivindicar como propia la obra de otro.
 
 **Piedad**
+
 **Ganar Piedad**
+
 **+1 Piedad**
 - Fabricar un objeto excepcional.
 - Reparar una estructura importante.
 - Enseñar un oficio.
 - Concluir una obra difícil.
+
 **+2 a +3 Piedad**
 - Crear un objeto memorable.
 - Reconstruir un santuario.
 - Desarrollar una innovación útil.
 - Completar una obra comunal relevante.
+
 **+5 o más Piedad**
 - Construir una fortaleza o monumento legendario.
 - Forjar una reliquia heroica.
@@ -117,21 +127,26 @@ Un devoto de Volkan nunca debe:
 - Crear una obra destinada a perdurar generaciones.
 
 **Perder Piedad**
+
 **-1 Piedad**
 - Descuidar gravemente un trabajo.
 - Desperdiciar recursos valiosos.
+
 **-2 a -3 Piedad**
 - Sabotear la obra de otro artesano.
 - Incumplir deliberadamente una obligación importante.
+
 **-5 o más Piedad**
 - Destruir una gran obra de creación.
 - Corromper una reliquia sagrada.
 - Arruinar una comunidad mediante negligencia consciente.
 
 **Rango II: Iniciado**
+
 **Piedad 10+**
 
 **Rito de Iniciación**
+
 **La Noche de las Brasas**
 El aspirante trabaja durante una noche completa junto a una forja sagrada.
 Sin ayuda mágica ni descanso, debe crear un objeto que represente aquello que más desea aportar al mundo.
@@ -144,6 +159,7 @@ Si Volkan acepta la ofrenda, una chispa sobrenatural prende brevemente en la pie
 El iniciado elige uno de los siguientes.
 
 **Milagro de Poder**
+
 **Fuego del Artesano**
 La llama de Volkan arde en tu interior.
 Obtienes el truco **Crear Fogata** (*Create Bonfire*).
@@ -153,6 +169,7 @@ Durante 1 minuto:
 - una vez por turno inflige 1d4 de daño de fuego adicional si se usa para realizar un ataque.
 
 **Milagro de Protección**
+
 **Hierro Templado**
 Volkan fortalece tu cuerpo como si fueras acero forjado.
 Una vez por descanso largo, cuando recibas daño:
@@ -160,6 +177,7 @@ Una vez por descanso largo, cuando recibas daño:
 Alternativamente, puedes utilizar este poder para proteger a una criatura adyacente.
 
 **Milagro de Favor**
+
 **Maestro Artesano**
 Obtienes competencia con una herramienta artesanal de tu elección.
 Si ya la poseías:
@@ -167,6 +185,7 @@ Si ya la poseías:
 Además, una vez por descanso largo puedes obtener ventaja en una prueba realizada con herramientas artesanales o de artesano.
 
 **Rango III: Elegido**
+
 **Piedad 25+**
 Para convertirse en Elegido de Volkan, un héroe debe completar una obra destinada a perdurar.
 Ejemplos:
@@ -176,13 +195,14 @@ Ejemplos:
 - crear una innovación que transforme la vida de una polis.
 
 **Bendición del Elegido**
+
 **Maestro de la Llama Eterna**
 Volkan te reconoce como uno de sus mayores artesanos.
 Obtienes:
 - +1 a Fuerza o Inteligencia (máximo 20).
 - Resistencia al daño de fuego.
-Además, una vez por descanso largo puedes invocar la Llama Eterna durante 1 minuto.
-Mientras permanezca activa:
+
+Además, una vez por descanso largo puedes invocar la Llama Eterna durante 1 minuto. Mientras permanezca activa:
 - emites luz brillante en un radio de 9 metros;
 - eres inmune al daño causado por fuego no mágico;
 - añades 1d6 de daño de fuego a tus ataques con armas o conjuros que requieran tirada de ataque;
@@ -221,55 +241,4 @@ Volkan se comunica mediante:
 - brasas que revelan presagios.
 
 **Juramento Sagrado**
-*"Que mis manos creen más de lo que destruyen. Que cada obra sea mejor que la anterior. Que la llama de Volkan nunca encuentre en mí pereza ni desesperanza."*
-
-**Resumen Mecánico**
-
-VOLKAN
-Dios del Fuego y la Forja
-
-PIEDAD
-
-0-9 Fiel
-10+ Iniciado
-25+ Elegido
-
-MILAGROS
-
-• Fuego del Artesano
- Truco Crear Fogata
- Arma o herramienta ígnea 1/LR
-
-• Hierro Templado
- Reducción de daño 1/LR
-
-• Maestro Artesano
- Competencia o Pericia con herramientas
- Ventaja en una prueba 1/LR
-
-BENDICIÓN DEL ELEGIDO
-
-• +1 Fue o Int
-• Resistencia al fuego
-• Llama Eterna 1/LR durante 1 minuto
-
-MANDAMIENTOS
-
-• Perfeccionar el oficio
-• Honrar el trabajo
-• Crear más de lo que destruyes
-• Cumplir los compromisos
-
-TABÚES
-
-• Destruir por capricho
-• Entregar trabajo defectuoso
-• Abandonar responsabilidades
-• Apropiarse de la obra ajena
-Con Volkan queda completado el núcleo civilizador de los Cuatro Grandes Dioses. Si observas el conjunto, cada uno ya ocupa un espacio claramente diferenciado:
-- **Mytros:** ley, comunidad y gobierno.
-- **Pythor:** gloria, valor y heroísmo.
-- **Vallus:** conocimiento, estrategia y sabiduría.
-- **Volkan:** creación, trabajo y transformación.
-El siguiente culto debería ser **Thylea**, que es probablemente el más complejo, pues actúa simultáneamente como diosa, tierra viva, madre primordial y contrapeso tanto de los Cinco Dioses como de los Titanes. Su culto debería sentirse mucho más mistérico y chamánico que los anteriores.
-
+_"Que mis manos creen más de lo que destruyen. Que cada obra sea mejor que la anterior. Que la llama de Volkan nunca encuentre en mí pereza ni desesperanza."_

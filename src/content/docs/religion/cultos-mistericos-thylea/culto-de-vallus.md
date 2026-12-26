@@ -2,14 +2,18 @@
 title: Culto de Vallus
 updated: 2026-10-19T17:43:37
 created: 2026-10-19T17:43:28
+sidebar:
+  order: 3.0
 ---
 
-**CULTO MISTÉRICO DE VALLUS**
-*Diosa de la Sabiduría, la Estrategia, las Artes y el Conocimiento*
+_Diosa de la Sabiduría, la Estrategia, las Artes y el Conocimiento_
 
 **Información General**
+
 **Nombre Completo:** Vallus, Señora de las Mil Estratagemas, Guardiana de los Secretos, Patrona de los Sabios.
+
 **Tipo de Poder:** Diosa Mayor.
+
 **Esferas de Influencia:**
 - Sabiduría
 - Conocimiento
@@ -19,16 +23,19 @@ created: 2026-10-19T17:43:28
 - Escritura
 - Profecía
 - Diplomacia
+
 **Símbolos Sagrados:**
 - La lechuza
 - El pergamino sellado
 - La máscara teatral
 - El olivo
 - El laberinto
+
 **Colores Sagrados:**
 - Azul profundo
 - Plata
 - Verde oliva
+
 **Centros de Culto Principales:**
 - Bibliotecas sagradas
 - Academias filosóficas
@@ -36,10 +43,11 @@ created: 2026-10-19T17:43:28
 - Observatorios
 - Oráculos de Vallus
 
-**Mito y Teología**
+## Mito y Teología
 **La Naturaleza de la Diosa**
 Donde Mytros ilumina el camino y Pythor impulsa al héroe a recorrerlo, Vallus enseña cómo llegar al destino.
 Los Misterios de Vallus afirman que la fuerza sin dirección conduce al desastre y que incluso los dioses han triunfado gracias al conocimiento, la previsión y la astucia.
+
 Sus iniciados buscan comprender el mundo, no dominarlo ciegamente.
 El conocimiento es un deber sagrado y la ignorancia voluntaria una forma de impiedad.
 
@@ -51,7 +59,7 @@ Los Misterios de Vallus enseñan:
 4.  La palabra sabia evita guerras que la espada no puede ganar.
 5.  La verdad merece ser perseguida incluso cuando resulta incómoda.
 
-**Organización del Culto**
+## Organización del Culto
 **Sacerdocio**
 Los servidores de Vallus suelen ser:
 - filósofos;
@@ -61,6 +69,7 @@ Los servidores de Vallus suelen ser:
 - estrategas;
 - escribas;
 - oráculos.
+
 Muchos gobernantes buscan sus consejos antes de tomar decisiones importantes.
 
 **Lugares Sagrados**
@@ -70,6 +79,7 @@ Los templos de Vallus suelen albergar:
 - salas de debate;
 - laboratorios;
 - observatorios astronómicos.
+
 Los templos más prestigiosos reúnen conocimientos procedentes de toda Thylea.
 
 **Ritos Habituales**
@@ -219,54 +229,4 @@ Vallus se comunica mediante:
 - respuestas inesperadas durante debates o investigaciones.
 
 **Juramento Sagrado**
-*"Que mi mente permanezca abierta a la verdad, aunque ésta contradiga mis creencias; que la sabiduría guíe siempre mi mano y mi palabra."*
-
-**Resumen Mecánico**
-
-VALLUS
-Diosa de la Sabiduría y el Conocimiento
-
-PIEDAD
-
-0-9 Fiel
-10+ Iniciado
-25+ Elegido
-
-MILAGROS
-
-• Visión de la Sabia
- Competencia o Pericia en una habilidad mental
- Ventaja en una prueba INT/SAB 1/LR
-
-• Previsión Divina
- Repetir una tirada 1/LR
-
-• Palabras de Concordia
- Competencia o Pericia social
- Comprensión Idiomática 1/LR
-
-BENDICIÓN DEL ELEGIDO
-
-• +1 INT o SAB
-• Competencia adicional
-• Claridad de Vallus 1/LR durante 1 minuto
-
-MANDAMIENTOS
-
-• Buscar la verdad
-• Preservar el conocimiento
-• Actuar con sabiduría
-• Compartir el saber
-
-TABÚES
-
-• Destruir conocimiento
-• Propagar falsedades
-• Cultivar la ignorancia
-• Ocultar verdades trascendentales por codicia
-Con Mytros, Pythor y Vallus ya definidos, empieza a dibujarse una estructura muy helénica de virtudes heroicas:
-- **Mytros** representa el deber hacia la comunidad.
-- **Pythor** representa la gloria individual y el valor.
-- **Vallus** representa la sabiduría y la excelencia intelectual.
-El siguiente culto lógico sería **Volkan**, completando la tétrada de los Cinco Dioses mediante el dominio del fuego, la forja, la artesanía y la creación.
-
+_"Que mi mente permanezca abierta a la verdad, aunque ésta contradiga mis creencias; que la sabiduría guíe siempre mi mano y mi palabra."_

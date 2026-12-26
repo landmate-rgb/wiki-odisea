@@ -2,14 +2,18 @@
 title: Culto de Mythros
 updated: 2026-10-19T17:36:45
 created: 2026-10-19T17:35:12
+sidebar:
+  order: 1.0
 ---
 
-**CULTO MISTÉRICO DE MYTROS**
-*Diosa del Sol, la Civilización, la Justicia y el Orden Heroico*
+_Diosa del Sol, la Civilización, la Justicia y el Orden Heroico_
 
 **Información General**
+
 **Nombre Completo:** Mytros, Señora del Sol Dorado, Protectora de las Poleis, Madre de las Leyes.
+
 **Tipo de Poder:** Diosa Mayor.
+
 **Esferas de Influencia:**
 - Sol
 - Civilización
@@ -18,29 +22,34 @@ created: 2026-10-19T17:35:12
 - Honor
 - Protección
 - Heroísmo
+
 **Símbolos Sagrados:**
 - El disco solar
 - El laurel dorado
 - La corona radiante
 - La espada de la justicia
 - El águila solar
+
 **Colores Sagrados:**
 - Oro
 - Blanco
 - Escarlata
+
 **Centros de Culto Principales:**
 - La Gran Acrópolis de Mytros
 - Los tribunales sagrados de las ciudades
 - Templos urbanos y altares cívicos
 
-**Mito y Teología**
+## Mito y Teología
+
 **La Naturaleza de la Diosa**
 Mytros es la portadora de la luz civilizadora que puso fin al reinado del caos titánico. Allí donde llega su luz florecen las ciudades, las leyes y la cooperación entre mortales.
+
 Los fieles enseñan que la barbarie, la tiranía y la anarquía son sombras nacidas de la ausencia de su guía.
 
 Para sus devotos, la civilización es un ideal sagrado. Construir, gobernar, proteger y mejorar la polis constituye una forma de adoración tan válida como los sacrificios rituales.
 
-**Enseñanzas Fundamentales**
+### Enseñanzas Fundamentales
 Los Misterios de Mytros enseñan que:
 1.  La civilización es el mayor logro de los mortales.
 2.  La justicia debe prevalecer sobre la fuerza bruta.
@@ -205,49 +214,4 @@ Mytros se comunica mediante:
 - sueños iluminados por el sol naciente.
 
 **Juramento Sagrado**
-*"Que mi nombre se extinga antes que mi honor, y que la luz de Mytros me abandone si abandono a aquellos que he jurado proteger."*
-
-**Resumen Mecánico**
-
-MYTROS
-Diosa Mayor del Sol y la Civilización
-
-PIEDAD
-
-0-9 Fiel
-10+ Iniciado
-25+ Elegido
-
-MILAGROS
-
-• Luz de la Civilización
- - Truco Luz
- - Heroísmo 1/LR
-
-• Escudo de la Justa Causa
- - +1d6 a una salvación fallida 1/LR
-
-• Voz de la Polis
- - Competencia o Pericia en Persuasión
- - Ventaja en Persuasión o Perspicacia 1/LR
-
-BENDICIÓN DEL ELEGIDO
-
-• +1 CAR o SAB
-• Resistencia al daño radiante
-• Corona de la Aurora 1/LR
-
-MANDAMIENTOS
-
-• Proteger a los inocentes
-• Defender la civilización
-• Mantener el honor
-• Respetar los juramentos
-
-TABÚES
-
-• Romper juramentos
-• Practicar la tiranía
-• Traicionar a los protegidos
-• Permitir injusticias graves
-Mi impresión es que esta versión de Mytros se siente mucho más **Atenea + Helios + Hestia cívica** que la versión original de *Odyssey of the Dragonlords*, encajando mejor con la helenización que estás haciendo y proporcionando opciones atractivas tanto para guerreros como para personajes sociales o lanzadores de conjuros sin romper el equilibrio de 5e.
+_"Que mi nombre se extinga antes que mi honor, y que la luz de Mytros me abandone si abandono a aquellos que he jurado proteger."_
