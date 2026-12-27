@@ -10,6 +10,7 @@ created: 2025-01-26T22:27:21
 - **Competencia con herramientas:** Útiles de curtidor
 - **Equipo:** _Elige A o B:_ (A) Arco corto, carcaj con 20 flechas, útiles de curtidor, ropa de viajero adornada con pieles y pinturas rituales rojas, un amuleto tallado con el árbol sagrado de Thylea y 15 po; o (B) 50 po.
 
+---
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![Guerrera amazona con arco y lanza](../../resources/8f19009034019745a058910d6add5a47.webp)

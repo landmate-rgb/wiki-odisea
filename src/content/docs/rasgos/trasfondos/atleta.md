@@ -9,7 +9,8 @@ created: 2024-09-22T21:29:49
 - **Competencias con habilidades:** Acrobacias y Atletismo
 - **Competencia con herramientas:** Vehículos terrestres
 - **Equipo:** _Elige A o B:_ (A) Un disco de bronce o pelota de cuero, un amuleto de la suerte o antiguo trofeo de competición, ropa de viajero y 10 po; o (B) 50 po.
-  
+
+---
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![Atleta griega lanzando el disco al atardecer](../../resources/628e3d63cc69104c8834f5ff47b6eb9b.webp)

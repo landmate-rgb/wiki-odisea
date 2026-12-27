@@ -10,6 +10,7 @@ created: 2024-09-21T13:23:25
 - **Competencia con herramientas:** Herramientas de herrero
 - **Equipo:** _Elige A o B:_ (A) Herramientas de herrero, 6 jabalinas, una cadena (10 pies), un disfraz o atuendo de espectáculo, útiles de sanador, ropa de viajero y 15 po; o (B) 50 po.
 
+---
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![Gladiadora con armadura de bronce y casco emplumado](../../resources/c7f6e7ce0daf28000f0d0c20718e93c5.webp)

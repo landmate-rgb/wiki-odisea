@@ -10,6 +10,7 @@ created: 2025-02-18T21:56:12
 - **Competencia con herramientas:** _Elige una:_ un tipo de herramientas de artesano o un instrumento musical
 - **Equipo:** _Elige A o B:_ (A) Un tipo de herramientas de artesano o un instrumento musical (a tu elección), un pergamino con las leyes o decretos reales, un sello oficial de epístates, ropa fina y 25 po; o (B) 50 po.
 
+---
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![image1](../../resources/3e0f3b7fcfe941159d0c6e4a8c2e3ebe.webp)

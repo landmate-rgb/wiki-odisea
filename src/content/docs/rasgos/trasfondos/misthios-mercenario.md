@@ -10,6 +10,7 @@ created: 2025-01-25T19:49:35
 - **Competencia con herramientas:** _Elige una:_ un tipo de juego, un instrumento musical o útiles de herboristería
 - **Equipo:** _Elige A o B:_ (A) Un arma sencilla o marcial (de buena factura o reliquia familiar sin propiedades mágicas), una carta o nota de un ser querido, ropa de viajero usada, un saco de dormir, un juego de azar y 15 po; o (B) 50 po.
 
+----
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![mercenaria](../../resources/e96ed569c173457aa853033280e0f25a.webp)

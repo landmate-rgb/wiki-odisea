@@ -10,6 +10,7 @@ created: 2025-02-02T20:50:03
 - **Competencia con herramientas:** Útiles de disfraz
 - **Equipo:** _Elige A o B:_ (A) Útiles de disfraz, un instrumento musical a tu elección, un estuche de aseo personal, ropa fina, un perfume y 10 po; o (B) 50 po.
 
+---
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![Hetera con túnica verde y oro
