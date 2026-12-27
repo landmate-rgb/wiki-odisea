@@ -114,3 +114,15 @@ h1[data-page-title],
   font-family: 'Cinzel', serif !important;
   font-variant: small-caps;
 }
+
+/* Efecto sutil al pasar el ratón por imágenes ampliables en la wiki */
+.sl-markdown-content figure a img {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 6px;
+}
+
+.sl-markdown-content figure a:hover img {
+  transform: scale(1.015);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+

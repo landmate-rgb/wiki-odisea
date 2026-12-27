@@ -3,10 +3,13 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightAutoSidebar from 'starlight-auto-sidebar';
 
-// https://astro.build/config
+// Calculamos la base igual que en tu configuración original para reutilizarla en los scripts
+const basePath = process.env.BASE_PATH === '' ? '' : (process.env.BASE_PATH ?? '/wiki-odisea');
+
+// https://astro.build
 export default defineConfig({
-	site: process.env.SITE_URL || 'https://landmate-rgb.github.io',
-	base: process.env.BASE_PATH === '' ? '/' : (process.env.BASE_PATH ?? '/wiki-odisea'),
+	site: process.env.SITE_URL || 'https://github.io',
+	base: basePath || '/',
 	trailingSlash: 'always',
 	integrations: [
 		starlight({
@@ -21,20 +24,37 @@ export default defineConfig({
 					lang: 'es',
 				},
 			},
+			head: [
+				{
+					tag: 'script',
+					attrs: {
+						src: `${basePath}/scripts/image-links.js`,
+						defer: true,
+					},
+				},
+				{
+					tag: 'script',
+					attrs: {
+						src: `${basePath}/scripts/sidebar-accordion.js`,
+						defer: true,
+					},
+				},
+			],
 			sidebar: [
 				{
 					label: 'Campaña',
-					items: [{ autogenerate: { directory: 'campana' } }],
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'campana', collapsed: true } }],
 				},
 				{
 					label: 'Thylea',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'thylea' } }],
+					items: [{ autogenerate: { directory: 'thylea', collapsed: true } }],
 				},
 				{
 					label: 'Linajes',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'linajes' } }],
+					items: [{ autogenerate: { directory: 'linajes', collapsed: true } }],
 				},
 				{
 					label: 'Clases',
@@ -42,9 +62,9 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'clases', collapsed: true } }],
 				},
 				{
-					label: 'Trasfondos',
+					label: 'Rasgos',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'trasfondos' } }],
+					items: [{ autogenerate: { directory: 'rasgos', collapsed: true } }],
 				},
 				{
 					label: 'Sendas épicas',
@@ -52,19 +72,14 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'sendas-epicas', collapsed: true } }],
 				},
 				{
-					label: 'Dotes',
-					collapsed: true,
-					items: [{ autogenerate: { directory: 'rasgos' } }],
-				},
-				{
 					label: 'Magia',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'magia' } }],
+					items: [{ autogenerate: { directory: 'magia', collapsed: true } }],
 				},
 				{
 					label: 'Equipamiento',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'equipamiento' } }],
+					items: [{ autogenerate: { directory: 'equipamiento', collapsed: true } }],
 				},
 				{
 					label: 'Religión',
