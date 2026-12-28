@@ -2,6 +2,7 @@
 title: Goetas (Hechicero)
 updated: 2026-12-13T01:46:07
 created: 2026-12-13T01:46:04
+description: Tradiciones arcanas y linajes primordiales de los hechiceros en Tilea.
 sidebar:
   order: 1.0
 ---
@@ -13,7 +14,7 @@ sidebar:
 
 Hay mortales que dedican toda su vida a estudiar los misterios de la magia, y otros que imploran a los dioses una pequeña parte de su poder. Pero existen unos pocos que nacen llevando lo sobrenatural en su propia sangre.
 
-Los thyleanos los llaman goetas.
+Los tileanos los llaman goetas.
 
 Algunos descienden de antiguos linajes bendecidos por los dioses. Otros llevan en sus venas la sangre de monstruos primordiales, dragones o seres que habitaron el mundo antes de la llegada de los mortales. También los hay que fueron transformados por una maldición, una profecía o un encuentro con fuerzas que ningún ser humano debería contemplar.
 
