@@ -10,8 +10,8 @@ Los mercados de Thylea ofrecen productos artesanales, materias primas y mercanc�
 
 | Artículo | Cantidad | Precio |
 | --- | --- | --- |
-| Cesta grande | 1 unidad | 3 ob |
-| Cesta pequeña | 1 unidad | 5 ob |
+| Cesta grande | 1 unidad | 5 ob |
+| Cesta pequeña | 1 unidad | 3 ob |
 | Aceite corporal perfumado | 1 pinta | 3 ob |
 | Carbón | 1 lb | 1 dr |
 | Tela común | 10 yardas cuadradas | 7 dr |

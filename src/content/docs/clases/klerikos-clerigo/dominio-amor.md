@@ -1,10 +1,9 @@
 ---
-title: 'Dominio: Amor'
-updated: 2026-12-19T00:28:18
+title: 'Dominio: Eros (Amor)'
+updated: 2026-12-28T00:37:00
 created: 2024-10-06T12:10:48
 sidebar:
   order: 2.0
-
 ---
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
@@ -13,104 +12,47 @@ sidebar:
 
 </figure>
 
-El amor es una de las fuerzas más poderosas e impredecibles que gobiernan el destino de los mortales. Puede inspirar grandes hazañas, reconciliar enemigos y fortalecer los vínculos entre familias y pueblos, pero también despertar pasiones incontrolables, provocar traiciones y conducir a la ruina de reyes y héroes. Los sacerdotes del Dominio del Amor conocen esta naturaleza contradictoria y han aprendido a invocar el poder divino que se manifiesta a través del deseo, la belleza y los afectos.
+El amor es una de las fuerzas más poderosas e impredecibles que gobiernan el destino de los mortales en Thylea. Capaz tanto de reconciliar enemigos y sellar juramentos sagrados como de despertar pasiones devastadoras y celos que derriban reinos, este dominio es venerado por sacerdotes que actúan como consejeros, mediadores, custodios de uniones y maestros del corazón humano.
 
-En Thylea, estos klerikoi son custodios de los misterios del amor y la atracción. Algunos consagran su existencia a reunir amantes separados, consolar corazones afligidos y proteger los juramentos pronunciados entre quienes se aman. Otros celebran los placeres de la vida, la belleza del cuerpo y la libertad de las pasiones, convencidos de que el deseo constituye una manifestación sagrada de las fuerzas que animan el mundo. También existen quienes conocen el lado más oscuro del amor y utilizan sus dones para despertar obsesiones, sembrar celos o someter voluntades.
+## Conjuros del Dominio del Eros
+_Rasgo de nivel 3 del Dominio del Amor_
 
-Los sacerdotes de este dominio suelen ejercer como consejeros, mediadores y guardianes de los vínculos afectivos. Presiden ceremonias de unión, ofrecen refugio a amantes perseguidos y procuran reconciliar a quienes han sido separados por rivalidades familiares, guerras o juramentos incompatibles. Sin embargo, su influencia no siempre es bienvenida, pues incluso los más poderosos pueden temer a quienes conocen los secretos del corazón.
+Tu vínculo con las fuerzas divinas del amor y la belleza asegura que siempre tengas listos ciertos conjuros. Al alcanzar cada nivel de Clérigo indicado en la tabla, tienes siempre preparados esos conjuros (cuentan como conjuros de Clérigo para ti y no ocupan espacio en tu límite diario de conjuros preparados):
 
-Mediante sus bendiciones, estos klerikoi manifiestan una gracia sobrenatural capaz de cautivar a quienes los contemplan, apaciguar las pasiones violentas y protegerlos de quienes pretenden causarles daño. Los más poderosos llegan a encarnar la belleza divina, convirtiéndose en manifestaciones vivientes de una fuerza ante la que incluso los héroes y los reyes deben mostrar cautela.
+| Nivel de Clérigo | Conjuros |
+| :---: | :--- |
+| **3** | _Calmar emociones_ (_Calm Emotions_), _Hechizar persona_ (_Charm Person_), _Perdición_ (_Bane_), _Sugestión_ (_Suggestion_) |
+| **5** | _Enviar mensaje_ (_Sending_), _Patrón hipnótico_ (_Hypnotic Pattern_) |
+| **7** | _Compulsión_ (_Compulsion_), _Confusión_ (_Confusion_) |
+| **9** | _Dominar persona_ (_Dominate Person_), _Modificar recuerdo_ (_Modify Memory_) |
 
-## Conjuros del Dominio del Amor
-_Rasgo de nivel 3 del dominio del Amor_
+## Gracia Divina
+_Rasgo de nivel 3 del Dominio del Amor_
 
-Tu vínculo con las fuerzas divinas del amor y la belleza te concede determinados conjuros. Siempre tienes preparados los conjuros indicados en la tabla de Conjuros del Dominio del Amor cuando alcanzas los niveles de clérigo correspondientes.
+Recibes una bendición que manifiesta el encanto y la gracia sobrenatural de tu divinidad:
 
-Estos conjuros se consideran conjuros de clérigo para ti y no cuentan para el número de conjuros que puedes preparar.
+- **Don de gentes.** Obtienes competencia en una habilidad a tu elección entre _Engaño_, _Interpretación_ o _Persuasión_ (si ya eres competente en ella, ganas Pericia en su lugar).
+- **Defensa agraciada.** Mientras no vistas armadura ni embrazas un escudo, tu Clase de Armadura base es igual a **10 + tu modificador de Destreza + tu modificador de Sabiduría**.
 
-|**Nivel de clérigo**|**Conjuros**|
-|:------------------:|------------|
-|**3.º**|Hechizar persona, Perdición, Calmar emociones, Sugestión|
-|**5.º**|Enviar mensaje, Patrón hipnótico|
-|**7.º**|Confusión, Compulsión|
-|**9.º**|Dominar persona, Modificar memoria|
+## Canalizar Divinidad: Fascinación
+_Rasgo de nivel 3 del Dominio del Amor_
 
-Nivel 3: Gracia Divina
-Rasgo de nivel 3 del dominio del Amor_
+Como Acción Mágica, gastas un uso de tu **Canalizar Divinidad**, muestras tu símbolo sagrado y eliges un número de criaturas visibles a **30 pies** o menos (que puedan verte) igual a tu modificador de Sabiduría (mínimo 1).
 
+Cada objetivo debe realizar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros. Si falla, sufre el estado de **Hechizado** por ti durante **1 minuto** (durante el cual queda fascinado por tu presencia, no puede atacarte ni elegirte como objetivo de conjuros o efectos perjudiciales, y su Velocidad se reduce a 0). El efecto termina antes para una criatura si tú o alguno de tus aliados le infligís daño, o si supera la tirada de salvación de Sabiduría que puede repetir al final de cada uno de sus turnos. Si supera la salvación inicial, es inmune a tu Fascinación durante 24 horas.
 
+## Belleza Intocable
+_Rasgo de nivel 6 del Dominio del Amor_
 
+Cuando una criatura visible te elija como objetivo de un ataque, puedes gastar tu Reacción para obligarla a superar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros (las criaturas inmunes al estado de **Hechizado** la superan automáticamente).
 
+Si falla, debe elegir de inmediato otro objetivo válido para el ataque o perderlo, y además no puede realizar Reacciones hasta el comienzo de su siguiente turno. Puedes usar este rasgo tantas veces como tu modificador de Sabiduría (mínimo 1), recuperando todos los usos gastados al finalizar un descanso largo.
 
+## Encarnación del Eros
+_Rasgo de nivel 17 del Dominio del Amor_
 
+Tu vínculo con las fuerzas divinas del amor transforma tu naturaleza mortal y te convierte en una manifestación viviente de belleza sobrenatural. Dejas de envejecer, recuperas el aspecto de tu plenitud vital, eres inmune al envejecimiento mágico y obtienes estos beneficios:
 
-
-
-
-
-
-
-
-
-
-
-
-Cuando eliges este dominio a nivel 3, recibes una bendición que manifiesta la gracia sobrenatural de las divinidades del amor.
-
-Obtienes competencia en una de las siguientes habilidades, a tu elección: Engaño, Interpretación o Persuasión. Si ya eres competente en la habilidad elegida, tu bonificador por competencia se duplica para cualquier prueba de característica que realices utilizando dicha habilidad.
-
-Además, mientras no lleves armadura ni empuñes un escudo, tu Clase de Armadura es igual a 10 + tu modificador por Destreza + tu modificador por Sabiduría.
-
-Puedes utilizar esta fórmula para calcular tu Clase de Armadura en lugar de cualquier otra que tengas disponible.
-
-Nivel 3: Canalizar Divinidad: Fascinación
-
-A partir del nivel 3, puedes utilizar Canalizar Divinidad para manifestar una presencia sobrenatural capaz de cautivar a quienes te contemplan.
-
-Como acción, muestras tu símbolo sagrado e invocas el poder divino del amor y la belleza. Elige un número de criaturas igual a tu modificador por Sabiduría (mínimo una criatura) que puedas ver a 30 pies o menos de ti y que puedan verte.
-
-Cada objetivo debe realizar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros. Si falla, queda Hechizado por ti durante 1 minuto.
-
-Mientras permanezca Hechizado de esta manera, el objetivo queda fascinado por tu presencia y no puede realizar ataques contra ti ni incluirte entre los objetivos de sus conjuros o efectos perjudiciales.
-
-Una criatura afectada puede repetir la tirada de salvación al final de cada uno de sus turnos, terminando el efecto sobre sí misma si tiene éxito.
-
-El efecto también termina inmediatamente para una criatura si tú o uno de tus aliados le infligís daño.
-
-Una criatura que supere la tirada de salvación inicial es inmune a tu Fascinación durante las siguientes 24 horas.
-
-Nivel 6: Belleza Intocable
-
-A partir del nivel 6, tu gracia sobrenatural protege tu cuerpo de quienes pretenden dañarte.
-
-Cuando una criatura que puedas ver te elija como objetivo de un ataque, puedes utilizar tu reacción para obligarla a realizar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros.
-
-Si falla, debe elegir inmediatamente otro objetivo válido para el ataque o perderlo. Si supera la tirada de salvación, el ataque se resuelve normalmente.
-
-Una criatura inmune al estado Hechizado supera automáticamente esta tirada de salvación.
-
-Puedes utilizar este rasgo un número de veces igual a tu modificador por Sabiduría (mínimo una vez) y recuperas todos los usos gastados cuando terminas un descanso largo.
-
-Además, cuando una criatura falla la tirada de salvación contra este rasgo, no puede realizar reacciones hasta el comienzo de su siguiente turno.
-
-Nivel 8: Golpes Benditos
-
-Obtienes el rasgo Golpes Benditos de la clase Clérigo.
-
-Para este dominio, la opción Lanzamiento Potente representa especialmente bien el poder de tus conjuros, aunque puedes elegir cualquiera de las opciones permitidas por el rasgo.
-
-Nivel 17: Encarnación del Amor
-
-A partir del nivel 17, tu vínculo con las fuerzas divinas del amor transforma tu naturaleza mortal y te convierte en una manifestación viviente de la belleza sobrenatural.
-
-Dejas de envejecer y tu apariencia recupera el aspecto que poseías en el momento de mayor plenitud de tu vida. No puedes ser envejecido mágicamente.
-
-Además, obtienes los siguientes beneficios:
-
-Fascinación irresistible. Cuando utilizas Canalizar Divinidad: Fascinación, puedes elegir cualquier número de criaturas que puedas ver a 30 pies o menos de ti y que puedan verte, en lugar del número habitual de objetivos.
-
-Belleza eterna. Cuando una criatura falla una tirada de salvación contra tu rasgo Belleza Intocable, también queda Hechizada por ti hasta el final de tu siguiente turno. Este efecto termina antes si tú o uno de tus aliados le infligís daño.
-
-Recuerdos de un encuentro divino. Cuando termina un efecto de Hechizado causado por uno de tus conjuros de encantamiento o por tu rasgo Fascinación, puedes hacer que una criatura afectada olvide que estuvo sometida a una influencia sobrenatural. La criatura recuerda sus acciones y los acontecimientos ocurridos, pero los interpreta como decisiones tomadas por su propia voluntad.
-
-Este último beneficio no modifica los recuerdos de otros acontecimientos ni impide que la criatura descubra posteriormente que fue víctima de un encantamiento.
+- **Fascinación irresistible.** Cuando empleas _Canalizar Divinidad: Fascinación_, puedes afectar a **cualquier número de criaturas** visibles a 30 pies o menos que puedan verte, en lugar de limitarte a tu modificador de Sabiduría.
+- **Belleza eterna.** Cuando una criatura falla la tirada de salvación contra tu rasgo _Belleza Intocable_, también sufre el estado de **Hechizado** por ti hasta el final de tu siguiente turno (terminando antes si tú o tus aliados le infligís daño).
+- **Recuerdos de un encuentro divino.** Cuando finaliza el estado de **Hechizado** provocado por uno de tus conjuros de Encantamiento o por tu _Fascinación_, puedes hacer que la criatura afectada olvide que estuvo bajo un influjo mágico; recordará todo lo ocurrido, pero lo interpretará como decisiones tomadas por propia voluntad (aunque no impide que lo descubra más adelante por otros medios).

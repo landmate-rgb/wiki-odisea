@@ -7,13 +7,14 @@ sidebar:
   
 ---
 
+## Intermediarios entre los mortales y los dioses
+
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![sacerdote en un templo](../../resources/47e62d19595c4500b14c9495124c93c1.webp)
 
 </figure>
 
-## Intermediarios entre los mortales y los dioses
 En Thylea, donde los dioses caminan entre los mortales y las antiguas potencias todavía reclaman su dominio, la fe posee un poder verdadero. Los klerikoi son sacerdotes elegidos para actuar como intermediarios entre los mortales y las divinidades, canalizando su poder mediante plegarias y ritos sagrados.
 
 Estos servidores de los dioses pueden sanar heridas, proteger a sus compañeros, purificar lugares profanados o descargar la cólera divina sobre sus enemigos. Su autoridad procede tanto de sus milagros como de su conocimiento de las tradiciones religiosas.

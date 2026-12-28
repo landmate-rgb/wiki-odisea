@@ -1,10 +1,9 @@
 ---
 title: Círculo de las Ménades
-updated: 2026-12-17T11:23:39
+updated: 2026-12-28T00:22:00
 created: 2026-12-17T11:16:49
 sidebar:
   order: 6.0
-  
 ---
 <figure style="float: right; width: 35%; margin: 0 1.5rem 1rem 0;">
 
@@ -12,42 +11,50 @@ sidebar:
 
 </figure>
 
-Los druidas del Círculo de las Ménades rechazan la serena armonía de la naturaleza para abrazar su faceta más caótica, desinhibida y embriagadora. Inspirados por los antiguos cultos extáticos de los bosques y las montañas, estos druidas actúan como heraldos del frenesí salvaje, desatando las pasiones ocultas de los mortales y rompiendo las cadenas de la civilización mediante la danza, el vino sagrado y el terror primigenio.
+Los alsófilakes del **Círculo de las Ménades** rechazan la serena armonía de la naturaleza para abrazar su faceta más caótica, desinhibida y embriagadora. Inspirados por los antiguos cultos extáticos de los bosques y las montañas de Thylea —y por las festividades salvajes de Lutheria—, estos druidas actúan como heraldos del frenesí primordial, desatando las pasiones ocultas de los mortales y rompiendo las cadenas de la civilización mediante la danza, el vino sagrado y el terror pánico.
 
 ## Conjuros del Círculo
-Tu conexión con el éxtasis divino te otorga acceso a ciertos conjuros. Cuando alcanzas los niveles indicados en la tabla, obtienes los conjuros correspondientes, que siempre tienes preparados y no cuentan para el número de conjuros que puedes preparar cada día. Si obtienes un conjuro que no aparece en la lista de conjuros de druida, para ti cuenta como un conjuro de druida.
+_Rasgo de nivel 3 del Círculo de las Ménades_
 
-| **Nivel de Druida** | **Conjuros** |
-| :---: | --- |
-| **2º** | Perdición _(Bane)_, Risa horrible de Tasha _(Tasha's Hideous Laughter)_ |
-| **3º** | Cautivar _(Enthrall)_, Sordera/Ceguera _(Blindness/Deafness)_ |
-| **5º** | Acelerar _(Haste)_, Patrón hipnótico _(Hypnotic Pattern)_ |
-| **7º** | Compulsión _(Compulsion)_, Confusión _(Confusion)_ |
-| **9º** | Danza irresistible de Otto _(Otto's Irresistible Dance)_, Modificar recuerdo _(Modify Memory)_ |
+Tu conexión con el éxtasis divino te otorga acceso constante a conjuros que alteran los sentidos y desatan el frenesí. Cuando alcanzas cada nivel de Druida indicado en la tabla, tienes siempre preparados esos conjuros (cuentan como conjuros de Druida para ti y no ocupan espacio en tu lista preparada):
 
-## Éxtasis Bacanal (Nivel 2)
-A partir del nivel 2, puedes canalizar el frenesí salvaje en tu propio cuerpo en lugar de adoptar la forma de una bestia. Como acción adicional, puedes gastar un uso de tu **Forma Salvaje** para entrar en un estado de Éxtasis Bacanal durante 1 minuto. Termina antes si quedas incapacitado o si decides terminarlo como acción adicional.
+| Nivel de Druida | Conjuros |
+| :---: | :--- |
+| **3** | _Cautivar_ (_Enthrall_), _Perdición_ (_Bane_), _Risa horrible de Tasha_ (_Tasha's Hideous Laughter_), _Sordera/Ceguera_ (_Blindness/Deafness_) |
+| **5** | _Acelerar_ (_Haste_), _Patrón hipnótico_ (_Hypnotic Pattern_) |
+| **7** | _Compulsión_ (_Compulsion_), _Confusión_ (_Confusion_) |
+| **9** | _Dominar persona_ (_Dominate Person_), _Modificar recuerdo_ (_Modify Memory_) |
 
-Mientras estás en este estado, obtienes los siguientes beneficios:
+## Éxtasis Bacanal
+_Rasgo de nivel 3 del Círculo de las Ménades_
 
-- **Aura de Desinhibición:** Todas las criaturas a 10 pies (3 metros) o menos de ti (incluyéndote) tienen desventaja en las tiradas de salvación de Sabiduría para resistir efectos de encanto o miedo. Sin embargo, tú eres inmune a ser asustado o hechizado mientras dure el éxtasis.
-- **Danza Frenética:** Tu velocidad aumenta en 10 pies y los ataques de oportunidad contra ti tienen desventaja.
-- **Garras de la Locura:** Tus ataques desarmados infligen 1d6 de daño cortante o contundente (a tu elección), puedes usar tu modificador de Sabiduría en lugar de Fuerza para las tiradas de ataque y daño, y se consideran mágicos.
+Canalizas el frenesí salvaje en tu propio cuerpo en lugar de adoptar la forma de una bestia. Como Acción Adicional, gastas un uso de tu **Forma Salvaje** para obtener una cantidad de **Puntos de Golpe Temporales** igual a tu nivel de Druida y entrar en un estado de Éxtasis Bacanal durante **1 minuto** (termina antes si sufres el estado de **Incapacitado**, mueres o lo finalizas como Acción Adicional).
 
-## Ritmo Contagioso (Nivel 6)
-En el nivel 6, tu música, tus cánticos o tus movimientos erráticos arrastran a quienes te rodean hacia la locura. Mientras tu **Éxtasis Bacanal** esté activo, puedes usar una acción adicional en tu turno para forzar a una criatura que puedas ver a 30 pies (9 metros) o menos de ti a realizar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros.
+Mientras permanezcas en este estado, obtienes los siguientes beneficios:
 
-Si falla, la criatura queda atrapada en el frenesí hasta el final de su siguiente turno. Tú eliges uno de los siguientes efectos:
+- **Aura de Desinhibición.** Creas una **Emanación de 10 pies** centrada en ti. Todas las criaturas dentro de la Emanación (excepto tú) tienen Desventaja en las tiradas de salvación de Sabiduría para evitar o poner fin a los estados de **Asustado** o **Hechizado**, mientras que tú eres inmune a ambos estados durante todo el éxtasis.
+- **Danza Frenética.** Tu Velocidad aumenta en **10 pies** y los ataques de oportunidad contra ti se realizan con Desventaja.
+- **Garras de la Locura.** Tus ataques desarmados infligen **1d6 de daño cortante, contundente o psíquico** (a tu elección), y puedes usar tu modificador de Sabiduría en lugar de Fuerza para sus tiradas de ataque y daño.
 
-- **Euforia Imprudente (Aliado o Enemigo):** La criatura obtiene ventaja en su próxima tirada de ataque antes del final de su turno, pero las tiradas de ataque contra ella también tienen ventaja hasta el inicio de tu próximo turno.
-- **Paso Errático (Enemigo):** La criatura debe usar su reacción inmediatamente para moverse hasta la mitad de su velocidad en una dirección aleatoria (tira 1d8 para determinar la dirección) sin provocar ataques de oportunidad.
+## Ritmo Contagioso
+_Rasgo de nivel 6 del Círculo de las Ménades_
 
-## Coro del Delirio (Nivel 10)
-A partir del nivel 10, tu conexión con el caos primordial protege tu mente y castiga a quienes intentan controlarla. Obtienes resistencia al daño psíquico.
-Además, cuando una criatura a 60 pies (18 metros) o menos de ti falle una tirada de salvación contra uno de tus conjuros de encantamiento o ilusión (o contra tu habilidad de _Ritmo Contagioso_), puedes usar tu reacción para infligirle daño psíquico igual a tu nivel de druida y dejarla ensordecida hasta el final de su próximo turno debido a los ecos de música salvaje en su mente.
+Tu música, tus cánticos y tus movimientos erráticos arrastran a quienes te rodean hacia el delirio. Mientras tu **Éxtasis Bacanal** esté activo, puedes usar una Acción Adicional en tu turno para obligar a una criatura visible a **30 pies** o menos a realizar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros. Si falla, queda atrapada en el frenesí hasta el final de su siguiente turno bajo uno de estos efectos a tu elección:
 
-## Avatar del Caos Primigenio (Nivel 14)
-Al alcanzar el nivel 14, te conviertes en una encarnación viva de la fiesta salvaje y el terror pánico. Cuando activas tu **Éxtasis Bacanal**, desatas una onda de locura divina en un radio de 30 pies (9 metros) a tu alrededor:
+- **Euforia Imprudente (Aliado o Enemigo).** La criatura obtiene Ventaja en su próxima tirada de ataque antes del final de su turno, pero las tiradas de ataque contra ella también se realizan con Ventaja hasta el comienzo de tu siguiente turno.
+- **Paso Errático (Enemigo).** La criatura debe usar su Reacción inmediatamente para desplazarse hasta la mitad de su Velocidad en una dirección aleatoria (tira 1d8 para determinar la dirección) sin provocar ataques de oportunidad.
 
-- **Estallido Bacanal:** Cada criatura hostil en el área debe hacer una tirada de salvación de Sabiduría. Si falla, sufre 4d8 de daño psíquico y queda aturdida hasta el inicio de tu próximo turno. Si tiene éxito, recibe la mitad de daño y no queda aturdida.
-- **Furia Desatada:** Mientras dure el éxtasis, puedes realizar un ataque con tus _Garras de la Locura_ como parte de la misma acción adicional que usas para activar _Ritmo Contagioso_, o cada vez que lances un conjuro de nivel 1 o superior usando tu acción.
+## Coro del Delirio
+_Rasgo de nivel 10 del Círculo de las Ménades_
+
+El caos primordial blinda tu mente y castiga a quienes intentan resistirse a tu influjo. Obtienes **resistencia al daño psíquico**.
+
+Además, cuando una criatura situada a **60 pies** o menos falle una tirada de salvación contra uno de tus conjuros de Encantamiento o Ilusión (o contra tu rasgo _Ritmo Contagioso_), puedes gastar tu Reacción para infligirle **daño psíquico igual a tu nivel de Druida** y dejarla **Ensordecida** hasta el final de su siguiente turno por los ecos de música salvaje en su mente.
+
+## Avatar del Caos Primigenio
+_Rasgo de nivel 14 del Círculo de las Ménades_
+
+Te conviertes en una encarnación viva de la fiesta salvaje y el terror pánico. Cuando activas tu **Éxtasis Bacanal**, desatas una onda de locura divina en una **Emanación de 30 pies** centrada en ti:
+
+- **Estallido Bacanal.** Cada criatura hostil dentro de la Emanación debe realizar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros; si falla, recibe **4d8 de daño psíquico** y sufre el estado de **Aturdido** hasta el comienzo de tu siguiente turno (si tiene éxito, recibe la mitad del daño y no queda Aturdida).
+- **Furia Desatada.** Mientras dure el éxtasis, puedes realizar un ataque con tus _Garras de la Locura_ como parte de la misma Acción Adicional que empleas para activar _Ritmo Contagioso_, o como Acción Adicional en cualquier turno en el que lances un conjuro de nivel 1 o superior usando tu Acción de Magia.

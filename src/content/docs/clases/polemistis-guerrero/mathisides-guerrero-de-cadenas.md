@@ -2,15 +2,17 @@
 title: Mathisides (Guerrero de cadenas)
 updated: 2026-12-11T13:06:23
 created: 2025-02-01T00:49:51
+sidebar:
+  order: 6.0
 ---
 
-Mathisides (Guerrero de cadenas)
-sábado, 1 de febrero de 2025
-0:49
+_«La fuerza rompe huesos. La cadena decide dónde y cuándo se libra la batalla.» **— Exekias**_
 
-![image1](../../resources/f5870629877646a8bd489c040b81af58.webp)
-*«La fuerza rompe huesos. La cadena decide dónde y cuándo se libra la batalla.»*
-— Exekias
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Guerrera usando sus cadenas](../../resources/172b939d2f5143dbb07324addb6b8f1a.webp)
+
+</figure>
 
 Los **Mathisides** son guerreros que siguen las enseñanzas de Exekias, legendario lugarteniente de los Señores Dragón durante la Primera Guerra. Estos combatientes han dedicado sus vidas al dominio de las cadenas de guerra, un arte marcial tan exigente como letal que combina fuerza, alcance y precisión táctica.
 
@@ -19,60 +21,37 @@ En manos de un Mathisides, una cadena se convierte en una extensión de su propi
 Muchos Mathisides empuñan cadenas heredadas de maestros anteriores o forjadas especialmente para este estilo de combate. Algunas están imbuidas con poderes divinos o fuerzas oscuras, mientras que otras destacan únicamente por la habilidad extraordinaria de quienes las blanden. Sea cual sea su origen, estas armas son tan características como los propios guerreros que las manejan.
 
 ## Dominio de la Cadena
-A partir del nivel 3, puedes vincular armas a las cadenas unidas permanentemente a tu cuerpo, convirtiéndolas en extensiones de tu propia voluntad.
+_Rasgo de nivel 3 del Mathisides_
 
-Cada vez que finalizas un **descanso largo**, puedes elegir hasta dos armas cuerpo a cuerpo para encadenarlas. Mientras permanezcan encadenadas, obtienen los siguientes beneficios:
-
-- Su alcance aumenta en 5 pies.
-- Se consideran mágicas, si no lo eran ya.
-- No puedes ser desarmado de ellas.
-
-Estas armas permanecen encadenadas hasta que finalizas otro descanso largo y eliges armas diferentes para sustituirlas.
+Al terminar un descanso largo, vinculas hasta dos armas cuerpo a cuerpo a tus cadenas de guerra hasta tu siguiente descanso largo. Mientras las empuñes, no puedes ser desarmado de ellas, su alcance aumenta en 5 pies (conservando sus Maestrías de Armas) y puedes elegir que inflijan daño de fuerza en lugar de su tipo habitual.
 
 ## Edicto del Cadenero
-También a partir del nivel 3, cuando golpeas a una criatura con un arma encadenada, puedes imponer uno de los siguientes edictos. Solo puedes aplicar un edicto por turno.
+_Rasgo de nivel 3 del Mathisides_
 
-### Mutilar
-Las defensas de la criatura quedan comprometidas por tus cadenas. La criatura sufre una penalización de **-1 a la Clase de Armadura** hasta el comienzo de tu siguiente turno.
+Una vez por turno, al golpear a un objetivo con un arma encadenada, le impones uno de estos efectos hasta el inicio de tu siguiente turno:
 
-### Lisiar
-Tus cadenas restringen los movimientos de la criatura. Su **velocidad se reduce en 10 pies** hasta el comienzo de tu siguiente turno. Una criatura no puede verse afectada por este efecto más de una vez por ronda.
+* **Mutilar.** Su Clase de Armadura se reduce en 1.
+* **Lisiar.** Su Velocidad disminuye en 10 pies (acumulable con otras reducciones, máximo una vez por ronda por objetivo).
 
 ## Encadenado a las Rocas
-A partir del nivel 7, has aprendido a aprisionar a tus enemigos mediante cadenas imbuidas con las enseñanzas de Exekias.
+_Rasgo de nivel 7 del Mathisides_
 
-Cuando golpeas a una criatura con un ataque cuerpo a cuerpo realizado con un **arma encadenada**, puedes obligarla a realizar una **tirada de salvación de Fuerza**. La CD es igual a **8 + tu modificador de Fuerza + tu bonificador por competencia**.
+Al acertar cuerpo a cuerpo con un arma encadenada, puedes exigir una salvación de Fuerza (CD 8 + Bonificador por Competencia + modificador de Fuerza) tantas veces como tu Bonificador por Competencia por descanso largo, además de aplicar un edicto:
 
-Si falla la tirada de salvación, cadenas espectrales surgen del suelo y la aprisionan. La criatura queda **restringida** hasta el final de tu siguiente turno. Mientras una criatura esté restringida por este rasgo, el primer ataque que la golpee antes del comienzo de tu siguiente turno ignora una de sus resistencias al daño, elegida por ti, siempre que posea dicha resistencia.
-
-Puedes utilizar este rasgo un número de veces igual a tu **bonificador por competencia**, y recuperas todos los usos gastados al finalizar un **descanso largo**.
-
-El uso de este rasgo no impide que apliques un efecto de tu rasgo **Edicto del Cadenero** al mismo ataque.
+- Si falla, cadenas espectrales la dejan **Apresada** hasta el final de tu siguiente turno.
+- El primer ataque que la alcance antes de tu siguiente turno ignora una de sus resistencias de daño a tu elección.
 
 ## Inspiración cruel
-A partir del nivel 10, tu ferocidad es una gran forma de inspiración. Si has dañado al menos dos criaturas desde el comienzo de tu último turno, tienes ventaja en todas las tiradas de salvación.
+_Rasgo de nivel 10 del Mathisides_
+
+Tu ferocidad alimenta tu temple: si has dañado al menos a dos criaturas desde el comienzo de tu último turno, disfrutas de Ventaja en todas tus tiradas de salvación.
 
 ## Cadenas Malditas
-A partir del nivel 15, tu vínculo con tus cadenas alcanza cotas legendarias. Los efectos de tu rasgo **Edicto del Cadenero** mejoran de las siguientes maneras:
+_Rasgo de nivel 15 del Mathisides_
 
-- **Mutilar.** La penalización a la **Clase de Armadura** aumenta a **-2**.
-
-- **Lisiar.** Mientras una criatura se encuentre afectada por este edicto, no puede **teletransportarse** ni utilizar ningún efecto que la traslade a otro plano de existencia.
+Tu control alcanza cotas míticas: la penalización de **Mutilar** aumenta a **-2 a la CA**, y cualquier objetivo bajo los efectos de tu **Edicto del Cadenero** no puede teletransportarse ni viajar entre planos mientras dure la penalización.
 
 ## Olvido Encadenado
-A partir del nivel 18, te has convertido en el heredero definitivo de las enseñanzas de Exekias. Tus cadenas no solo aprisionan el cuerpo de tus enemigos, sino también su voluntad y su destino, impidiéndoles escapar de tu juicio.
+_Rasgo de nivel 18 del Mathisides_
 
-Obtienes los siguientes beneficios:
-
-- Cualquier criatura afectada por tu rasgo **Edicto del Cadenero** no puede **teletransportarse** ni utilizar ningún efecto que la traslade a otro plano de existencia mientras dure dicho efecto.
-- Cuando consigues un **golpe crítico** con un **arma encadenada**, el ataque inflige **6d6 de daño psíquico adicional**.
-- Cuando golpeas a una criatura con un **arma encadenada**, puedes elegir uno de los siguientes efectos:
-  - **Agarrarla**.
-  - **Moverla hasta 20 pies hacia ti**.
-  - **Empujarla hasta 20 pies alejándola de ti**.
-
-Solo puedes aplicar uno de estos efectos por ataque.
----
-*Wrath of Olympus (Public Version)*
-
-![image2](../../resources/172b939d2f5143dbb07324addb6b8f1a.webp)
+Al lograr un golpe crítico con un arma encadenada, añades **6d6 de daño psíquico**. Además, una vez por ataque al impactar con un arma encadenada a un rival Enorme o menor, puedes elegir **Agarrarlo** (CD de escape 8 + Bonificador por Competencia + Fuerza o Destreza), acercarlo hasta 20 pies o empujarlo hasta 20 pies.

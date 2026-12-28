@@ -24,11 +24,3 @@ Los Exploradores persisten en su eterna vigilancia lejos del bullicio de las ciu
 ## Arquetipo de Explorador
 
 En el nivel 3 eliges un arquetipo de explorador, que te otorga rasgos en el nivel 3 y de nuevo en los niveles 7, 11 y 15.
-
-_Desde \< <https://www.enciclopediadnd.es/reglas/clases/explorador/#arquetipo>\>_
-
-- Arquetipos básicos
-- [Cazadora Amazona](./agroph%C3%BDlax-guardiana-de-las-tierras-salvajes/)
-- [Exterminador de Monstruos](./theroktonos-exterminador-de-monstruos/)
-- Vigilante Amazona
-

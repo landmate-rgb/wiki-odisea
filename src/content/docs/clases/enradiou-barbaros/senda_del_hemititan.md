@@ -1,6 +1,6 @@
 ---
-title: Senda del Hemititan
-updated: 2026-08-27T22:53:18
+title: Senda del Hemititán
+updated: 2026-12-28T00:24:00
 created: 2024-09-29T12:27:19
 sidebar:
   order: 3.0
@@ -12,25 +12,43 @@ sidebar:
 
 </figure>
 
-Algunas personas nacen con una fuerza aparentemente imposible, exhibiendo músculos impresionantes incluso antes de aprender a hablar o caminar. Tales hombres y mujeres aprenden rápidamente que todo lo bueno de este mundo se puede obtener mediante el ejercicio de un poder abrumador. Algunos los consideran una bendición de los antiguos titanes, mientras que otros los temen o los desprecian.
+Algunas personas nacen con una fuerza aparentemente imposible, exhibiendo una musculatura colosal incluso antes de aprender a hablar o caminar. Quienes portan este don —considerado por muchos una bendición de los antiguos titanes y temido por otros— saben que la verdadera medida de un héroe reside en su poder físico para aplastar a los monstruos y proteger a los suyos.
 
-Como una de esas personas, sabes que la fuerza es lo que determina el valor de uno en el mundo: la fuerza para aplastar a tus enemigos e impresionar a tus aliados. Saboreas la oportunidad de mostrar tu gran fuerza, ya sea en la batalla o en la competencia amistosa. Tu increíble fuerza te permite lograr hazañas increíbles que dejarán a tus enemigos llorando de angustia.
+Saboreas cada oportunidad de demostrar tu fuerza sobrehumana tanto en el campo de batalla como en las competiciones atléticas de Thylea, ejecutando proezas titánicas que dejan a tus adversarios abrumados.
 
-## Luchador precoz
-A partir del nivel 3, has aprendido a aprovechar tu fuerza innata para someterlos a tus enemigos. Eres competente en la habilidad de Atletismo y eres capaz de agarrar y empujar criaturas que pueden ser hasta dos categorías de tamaño más grandes que tú. En tu turno, puedes usar una acción adicional para intentar agarrar a una criatura. Mientras agarras a una criatura con una mano, puedes usar la mano libre para atacarla con armas a dos manos como si usaras ambas manos.
+## Luchador Precoz
+_Rasgo de nivel 3 de la Senda del Hemititán_
+
+Has aprendido a aprovechar tu fuerza innata para someter a oponentes colosales:
+
+- **Vigor atlético.** Obtienes competencia en **Atletismo** (o Pericia en ella si ya eras competente).
+- **Presa titánica.** Puedes **Agarrar** y **Empujar** a criaturas de hasta **dos categorías de tamaño superiores** a la tuya (usando la CD oficial de 2024: `8 + tu Bonificador por Competencia + tu modificador de Fuerza`).
+- **Agarre relámpago.** En tu turno, puedes usar una Acción Adicional para intentar **Agarrar** a una criatura dentro de tu alcance. Además, mientras mantengas agarrada a una criatura con una mano, puedes empuñar y atacar con armas a dos manos utilizando tu otra mano como si las sujetaras con ambas.
 
 ## Tirador Poderoso
-A partir de nivel 6, aprovechas tu inmensa fuerza al usar armas a distancia. Puedes usar armas pesadas sin incurrir en desventaja por tu tamaño. Además, puedes elegir usar tu modificador de Fuerza para tiradas de ataque y daño con arcos largos. Cuando haces ataques a distancia con arcos largos o armas arrojadizas mientras estás furioso, puedes añadir tu bonificación de daño de furia a las tiradas de daño.
+_Rasgo de nivel 6 de la Senda del Hemititán_
 
-### Disparo atronador
-Cuando haces un ataque a distancia, puedes elegir añadir el efecto de onda trueno al proyectil, centrado en la ubicación donde impacta. La CD de este efecto es 8 + tu bonificación de competencia + tu modificador de Fuerza. Una vez que hayas usado esta función, no podrás usarla de nuevo hasta completar un descanso corto o largo.
+Canalizas tu fuerza descomunal para tensar los arcos más pesados y lanzar proyectiles devastadores:
+
+- **Tensión titánica.** Puedes usar tu modificador de **Fuerza** en lugar de Destreza para cumplir los requisitos de propiedad _Pesada_, así como para las tiradas de ataque y daño con **arcos** (incluido el _Arco compuesto de cuerno_ de Thylea). Mientras estés en **Furia**, añades tu bonificador de daño de Furia a las tiradas de daño realizadas con arcos (además de con armas cuerpo a cuerpo y arrojadizas).
+- **Disparo atronador.** Cuando realizas un ataque con un arma a distancia o arrojadiza, puedes imbuir el proyectil con el efecto del conjuro _Ola atronadora_ (_Thunderwave_) a nivel 1, centrado en el punto o criatura donde impacte (CD = `8 + tu Bonificador por Competencia + tu modificador de Fuerza`). Una vez usado este efecto, no puedes volver a emplearlo hasta que completes un descanso corto o largo.
 
 ## Ira Divina
-A partir del nivel 10, tus periodos de furia adquieren cualidades legendarias y se vuelven más poderosas cuanto más duran. Al comienzo de cada uno de tus turnos, si ya estás furioso, tu bonificación de daño de furia aumenta en +1, hasta un máximo de tu modificador de Fuerza. Además, mientras estás furioso, eres inmune al daño por veneno y no puedes asustarte.
+_Rasgo de nivel 10 de la Senda del Hemititán_
 
-## Sismo primordial
-A partir del nivel 14, tu fuerza colosal hace que el suelo mismo tiemble y se estremezca. En tu turno, puedes usar tu acción para golpear el suelo y crear los efectos de un terremoto con un radio de 40 pies, centrado en tu ubicación. Esta zona se convierte en terreno difícil. Cada criatura en el suelo del área afectada que esté manteniendo la concentración debe realizar una tirada de salvación de Constitución con una CD de 8 + tu bonificación de competencia + tu modificador de Fuerza. En una tirada de salvación fallida, la concentración de la criatura se rompe. Al final de tu turno, cada criatura en el suelo debe realizar una tirada de salvación de Destreza con la misma dificultad que la anterior. En una tirada fallida, la criatura cae al suelo. Tienes ventaja en esta tirada de salvación.
+Tu **Furia** adquiere cualidades míticas y se intensifica a medida que se prolonga el combate. Al comienzo de cada uno de tus turnos, si ya estabas en Furia y has realizado una tirada de ataque o recibido daño desde el inicio de tu último turno, tu bonificador de daño de Furia aumenta en **+1**, hasta un máximo igual a tu modificador de Fuerza (mínimo +1).
 
-Al comienzo de cada uno de tus turnos siguientes, puedes usar tu acción adicional para pisar el suelo y continuar los efectos del terremoto hasta el inicio de tu siguiente turno, durante una duración máxima de 1 minuto. Una vez que hayas usado esta habilidad, no podrás usarla de nuevo hasta completar un descanso largo.
+Además, mientras estés en Furia, eres **inmune al daño de veneno** y al estado de **Asustado**.
+
+## Sismo Primordial
+_Rasgo de nivel 14 de la Senda del Hemititán_
+
+Tu fuerza colosal hace temblar la tierra bajo tus pies. Como Acción una vez por descanso largo, golpeas el suelo para desencadenar una onda sísmica en una **Emanación de 40 pies** centrada en ti, que convierte la zona en **terreno difícil** hasta el comienzo de tu siguiente turno:
+
+- **Ruptura de concentración.** Toda criatura en contacto con el suelo dentro del área que mantenga la **Concentración** debe realizar una tirada de salvación de Constitución (CD = `8 + tu Bonificador por Competencia + tu modificador de Fuerza`), perdiendo la Concentración si falla.
+- **Sacudida terrestre.** Al final de tu turno, cada criatura en contacto con el suelo dentro del área (incluido tú, aunque tienes Ventaja en esta tirada) debe superar una tirada de salvación de Destreza contra la misma CD o sufrir el estado de **Derribado**.
+
+Al comienzo de cada uno de tus turnos siguientes (hasta un máximo de 1 minuto), puedes usar tu Acción Adicional para volver a pisotear el suelo y mantener activos los efectos del sismo hasta el inicio de tu próximo turno.
+
 ---
-Esta senda se corresponde con la HERCULEAN PATH de Odyssey of the Dragonlords
+_Esta senda se corresponde con la Herculean Path de Odyssey of the Dragonlords._

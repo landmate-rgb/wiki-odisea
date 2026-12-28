@@ -1,6 +1,6 @@
 ---
 title: Senda de los Órgilos (iracundos)
-updated: 2026-12-08T12:46:58
+updated: 2026-12-28T00:28:00
 created: 2025-02-02T00:04:01
 sidebar:
   order: 6.0
@@ -11,67 +11,47 @@ sidebar:
 
 </figure>
 
-*«He visto a hombres desafiar a titanes y sobrevivir. He visto a héroes desafiar a los dioses y prosperar. Pero nada inspira más terror que un órgilo en plena furia, pues no lucha solo: tras él marchan los condenados del Tártaro.»*
-— *Aetos el Errante, cronista de las Guerras del Juramento*
-Los bárbaros que siguen la Senda de los Órgilos establecen un vínculo con las almas condenadas a los Campos de Tártaro, la más temida región del Inframundo. Allí, entre tormentos eternos y castigos impuestos por los dioses, sufren aquellos que en vida se dejaron dominar por la ira, la crueldad y la violencia desenfrenada.
+_«He visto a hombres desafiar a titanes y sobrevivir. He visto a héroes desafiar a los dioses y prosperar. Pero nada inspira más terror que un órgilo en plena furia, pues no lucha solo: tras él marchan los condenados del Tártaro.» — Aetos el Errante, cronista de las Guerras del Juramento_
 
-Lejos de rehuir estas almas atormentadas, los órgilos aprenden a escuchar sus lamentos y a canalizar su furia interminable. Cuando entran en cólera, los ecos de innumerables condenados resuenan en su espíritu, alimentando una rabia sobrenatural capaz de derribar incluso a los más poderosos adversarios. Sus golpes parecen ir acompañados por los gritos de los muertos, y quienes los contemplan en batalla afirman ver sombras espectrales aferrándose a sus armas y armaduras.
+Los bárbaros que siguen la **Senda de los Órgilos** establecen un vínculo con las almas condenadas a los Campos de Tártaro, la región más sombría del Inframundo de Thylea, más allá de los dominios de Lutheria. Allí sufren quienes en vida se dejaron arrastrar por la ira, la crueldad y la violencia desenfrenada.
 
-Muchos consideran a estos bárbaros malditos, pues se nutren de la misma fuerza que mantiene encadenados a los condenados en los Campos de Tártaro. Sin embargo, los órgilos sostienen que la ira no es una debilidad, sino una verdad primordial del alma mortal. Al dominar los resentimientos de los caídos, transforman el castigo de los muertos en un arma contra los enemigos de los vivos.
+Lejos de rehuir a estos espectros atormentados, los órgilos canalizan su furia interminable. Cuando entran en cólera, los lamentos de los condenados resuenan en su espíritu y sombras espectrales se aferran a sus armas, transformando el resentimiento eterno de los muertos en un arma devastadora contra los enemigos de los vivos.
 
-En una tierra donde héroes y dioses desafían
-constantemente al destino, los órgilos son un recordatorio de que incluso el Tártaro puede ser despojado de parte de su poder. Allí donde combaten, los condenados rugen una vez más a través de ellos.
+## Cólera del Tártaro
+_Rasgo de nivel 3 de la Senda de los Órgilos_
 
-### Cólera del Tártaro
-*Rasgo de la Senda de los Órgilos de nivel 3*
-Los lamentos de los condenados de los Campos de Tártaro alimentan tu furia en combate. Mientras estás bajo los efectos de tu **Furia**, puedes canalizar el resentimiento eterno de estas almas en uno de tus ataques.
+Los lamentos de los condenados alimentan tu furia en combate. Mientras estés en **Furia**, una vez por turno cuando impactes a una criatura con un ataque con arma cuerpo a cuerpo usando Fuerza, puedes infligir **daño adicional** igual a tu Bonificador por Competencia más la mitad de tu nivel de Bárbaro (redondeando hacia abajo). Este daño adicional puede ser del mismo tipo que el del arma o **daño necrótico** (a tu elección en cada impacto).
 
-**Una vez en cada uno de tus turnos**, cuando impactas a una criatura con un ataque de arma cuerpo a cuerpo usando Fuerza, puedes infligir daño adicional igual a tu bonificador por competencia más la mitad de tu nivel de bárbaro (redondeando hacia abajo).
+| Nivel de Bárbaro | Daño adicional |
+| :---: | :---: |
+| **3** | +3 |
+| **5** | +4 |
+| **9** | +6 |
+| **13** | +8 |
+| **17** | +11 |
+| **20** | +13 |
 
-El tipo de daño es el mismo que el del arma utilizada, aunque las manifestaciones sobrenaturales de este poder suelen adoptar la forma de sombras espectrales, gritos procedentes del Inframundo o manos fantasmales que guían el golpe.
+## Aura del Resentimiento
+_Rasgo de nivel 6 de la Senda de los Órgilos_
 
-**Valores resultantes:**
-| **Nivel** | **Daño adicional** |
-|-----------|--------------------|
-| 3         | +3                 |
-| 5         | +4                 |
-| 9         | +6                 |
-| 13        | +8                 |
-| 17        | +11                |
-| 20        | +13                |
+Las almas del Tártaro claman a tu alrededor, envolviéndote en una presencia cargada de odio y desesperación. Mientras estés en **Furia**, proyectas una **Emanación de 10 pies** centrada en ti que otorga los siguientes efectos:
 
-### Aura del Resentimiento
-*Rasgo de la Senda de los Órgilos de nivel 6*
-Las almas condenadas de los Campos de Tártaro claman a través de ti, envolviéndote en una presencia cargada de odio, culpa y desesperación.
+- Tú y las criaturas amistosas dentro de la Emanación tenéis **Ventaja** en todas las pruebas de **Carisma (Intimidación)**.
+- Cuando una criatura hostil que puedas ver comience su turno dentro de la Emanación, debe superar una tirada de salvación de Sabiduría (CD = `8 + tu Bonificador por Competencia + tu modificador de Constitución`) o sufrir el estado de **Asustado** de ti hasta el comienzo de su siguiente turno. Si supera la salvación, queda inmune a este efecto hasta el final de tu Furia actual.
 
-Mientras estés bajo los efectos de tu **Furia**, tú y las criaturas amistosas a 10 pies o menos de ti tenéis ventaja en las pruebas de **Carisma (Intimidación)**.
+## Carga de los Condenados
+_Rasgo de nivel 10 de la Senda de los Órgilos_
 
-Además, cuando una criatura hostil que puedas ver comience su turno a 10 pies o menos de ti, debe superar una tirada de salvación de Sabiduría contra una CD igual a **8 + tu bonificador por competencia + tu modificador de Constitución**. Si falla, queda **Amedrentada** de ti hasta el comienzo de su siguiente turno.
+Mientras estés en **Furia**, puedes usar tu Acción una vez por descanso corto o largo para desatar la furia acumulada de los condenados y lanzarte como una fuerza imparable:
 
-Una vez que una criatura haya superado esta tirada de salvación, será inmune a este efecto hasta el final de tu Furia actual.
+- Te desplazas hasta **30 pies** en línea recta sin provocar ataques de oportunidad, pudiendo atravesar los espacios ocupados por criaturas de tamaño **Grande o inferior** (aunque no puedes terminar tu movimiento en el espacio de otra criatura).
+- Cada criatura cuyo espacio atravieses debe realizar una tirada de salvación de Fuerza (CD = `8 + tu Bonificador por Competencia + tu modificador de Fuerza`); si falla, recibe **3d8 de daño necrótico** y sufre el estado de **Derribado** (si tiene éxito, recibe la mitad del daño y no queda Derribada).
+- Al finalizar este movimiento, puedes realizar un ataque con arma cuerpo a cuerpo como **Acción Adicional** contra una criatura dentro de tu alcance.
 
-### Carga de los Condenados
-*Rasgo de la Senda de los Órgilos de nivel 10*
-Mientras estás bajo los efectos de tu **Furia**, puedes usar tu acción para liberar la furia acumulada de las almas atrapadas en los Campos de Tártaro y lanzarte contra tus enemigos como una fuerza imparable.
+## Ira Imperecedera
+_Rasgo de nivel 14 de la Senda de los Órgilos_
 
-Te desplazas hasta 30 pies en línea recta. Este movimiento no provoca ataques de oportunidad y puedes moverte a través de los espacios de criaturas de tamaño Grande o menor durante él. No puedes terminar este movimiento en el espacio de otra criatura.
+Las legiones del Tártaro se aferran a tu espíritu, volviéndote casi imposible de abatir mientras combates:
 
-Cada criatura cuyo espacio atravieses durante este movimiento debe realizar una tirada de salvación de Fuerza. La CD es igual a **8 + tu bonificador por competencia + tu modificador de Fuerza**. Si falla la salvación, recibe **3d8 de daño necrótico** y queda **derribada**. Si tiene éxito, recibe la mitad del daño y no queda derribada.
-
-Al finalizar este movimiento, puedes realizar un ataque con arma cuerpo a cuerpo contra una criatura situada a tu alcance como acción adicional.
-
-Una vez que utilices este rasgo, no podrás volver a hacerlo hasta que termines un descanso corto o largo.
-
-### Ira Imperecedera
-Rasgo de la Senda de los Órgilos de nivel 14
-Las almas condenadas de los Campos de Tártaro se aferran a tu espíritu y se niegan a permitir que abandones el mundo de los vivos.
-
-Mientras estés bajo los efectos de tu Furia, tienes resistencia a todo el daño excepto al daño psíquico.
-
-Además, cuando seas reducido a 0 puntos de golpe mientras estás en Furia, puedes realizar una tirada de salvación de Constitución. La CD es igual a 8 + tu bonificador por competencia + tu modificador de Constitución. Si tienes éxito, en lugar de caer a 0 puntos de golpe, quedas con 1 punto de golpe.
-
-Una vez que utilices este rasgo con éxito, no podrás volver a hacerlo hasta que completes un descanso largo.
-
-*Desde \<<https://www.5esrd.com/database/classoption/path-of-the-wrathful/>\>*
-**5E RPG: Infernal Adventures**
-
+- **Resistencia infernal.** Mientras estés en **Furia**, tienes **resistencia a todo tipo de daño** excepto el daño psíquico.
+- **Venganza de los condenados.** Siempre que actives tu rasgo de clase **Furia Implacable** (_Relentless Rage_) al caer a 0 Puntos de Golpe, cada criatura hostil situada a **15 pies** o menos de ti recibe **daño necrótico igual a tu nivel de Bárbaro + tu modificador de Constitución**, y tú recuperas una cantidad adicional de Puntos de Golpe igual al daño necrótico infligido a una de esas criaturas (a tu elección).

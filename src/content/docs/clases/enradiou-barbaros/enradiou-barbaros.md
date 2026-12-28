@@ -15,7 +15,6 @@ _«Canto a la Tierra, madre de todas las cosas, cuna de firme fundamento, la má
 
 </figure>
 
-
 Los enradiou o enraizados son guerreros que reciben su fuerza directamente de la tierra. Esta conexión con la tierra les otorga una fuerza y una resistencia sobrehumanas en la batalla.
 
 Su principal característica es su conexión con la tierra, que les proporcionaba una fuerza inmensa y una resistencia casi infinita. Pueden desatar esta energía en forma de su famosa Furia o rabia.
@@ -28,12 +27,5 @@ A nivel 3 debes escoger una senda, que determinará la naturaleza de tu furia.
 
 La furia arde en el corazón de todos los enraizados, cual horno que los mueve a alcanzar la grandeza. Sin embargo, diferentes enraizados tienen varias teorías en lo que al origen de su furia respecta. Para algunos, se trata de una reserva interna en la que el dolor, la pena y la ira se entremezclan, forjando una ira dura como el acero. Otros la entienden como una bendición espiritual; un regalo de un tótem animal.
 
-### Sendas
-
-- [Sendas básicas](./sendas-b%C3%A1sicas/)
-- [Senda de Ekatos](./senda-de-ekatos/)
-- [Senda del Héroe](./senda-del-h%C3%A9roe/)
-- [Senda del Hemititán](./senda-del-hemititan/)
-
 ---
-Los Enradiou se corresponden con la clase de Bárbaro del PHB. Este cambio se debe a que bárbaro es una condición social
+_Los Enradiou se corresponden con la clase de Bárbaro del PHB. Este cambio se debe a que bárbaro es una condición social (para más detalles, consultad la sección de **Bárbaros** en **Campaña**)_

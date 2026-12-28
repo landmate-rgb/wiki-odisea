@@ -1,6 +1,6 @@
 ---
 title: Senda del Héroe
-updated: 2026-08-22T22:43:03
+updated: 2026-12-28T00:26:00
 created: 2024-09-22T21:02:49
 sidebar:
   order: 4.0
@@ -12,18 +12,32 @@ sidebar:
 
 </figure>
 
-El camino del héroe es un viaje a la leyenda, en el que el enraizado busca la fama y la gloria a través de hazañas de gran audacia y fuerza hercúlea. Tus hazañas y tu reputación despiertan coraje en los corazones de tus compañeros y de aquellos a quienes defiendes.
+El camino del héroe es un viaje hacia la leyenda, en el que el enradiou busca la gloria y el _kleos_ a través de hazañas de audacia y fuerza hercúlea. Tus proezas y tu reputación despiertan el coraje en los corazones de tus compañeros y de aquellos a quienes defiendes en Thylea.
 
-## Presencia heroica
-A partir de cuando eliges esta senda a nivel 3, tu presencia imponente envalentona a tus aliados. Cuando entres en furia, elige hasta seis criaturas aliadas a menos de 30 pies de ti (incluyéndote a ti mismo) para ganar puntos de vida temporales iguales a tu bonificación de competencia + tu modificador de Fuerza.
+## Presencia Heroica
+_Rasgo de nivel 3 de la Senda del Héroe_
 
-Además, puedes añadir tu modificador de Fuerza en lugar de tu modificador de Carisma a las tiradas de Intimidación, Interpretación y Persuasión.
+Tu porte imponente envalentona a tus aliados y cautiva a quienes te rodean:
 
-## Resolución inquebrantable
-A partir de nivel 6, tu poder se vuelve insuperable. Tienes resistencia a todo el daño mientras mantengas puntos de vida temporales gracias a tus habilidades de la Senda del Héroe.
+- **Fervor del campeón.** Cuando entras en **Furia**, eliges hasta a seis criaturas amistosas visibles a 30 pies o menos (incluyéndote a ti mismo); cada una obtiene una cantidad de **Puntos de Golpe Temporales** igual a tu Bonificador por Competencia + tu modificador de Fuerza (mínimo 1).
+- **Porte magnético.** Puedes usar tu modificador de **Fuerza** en lugar de Carisma para todas tus pruebas de **Carisma (Interpretación)**, **Carisma (Intimidación)** y **Carisma (Persuasión)**, estés o no en Furia.
 
-## Relato alentador
-Al nivel 10 habrás logrado muchas grandes victorias y proezas de fuerza. Puedes pasar 10 minutos contando una historia sobre tus hazañas. Cuando lo hagas, elige hasta doce criaturas amistosas (incluyéndote a ti mismo) que puedan oírte y entenderte. Cada criatura se vuelve inmune al miedo durante una hora. No puedes volver a usar esta habilidad hasta que termines un descanso largo.
+## Resolución Inquebrantable
+_Rasgo de nivel 6 de la Senda del Héroe_
+
+Tu temple legendario te permite soportar castigos que derribarían a cualquier mortal. Mientras estés en **Furia** y conserves al menos 1 Punto de Golpe Temporal otorgado por un rasgo de esta senda, tienes **resistencia a todo tipo de daño** excepto el daño psíquico.
+
+## Relato Alentador
+_Rasgo de nivel 10 de la Senda del Héroe_
+
+A estas alturas has acumulado suficientes victorias y proezas como para inspirar a ejércitos enteros. Puedes dedicar **10 minutos** a narrar una historia sobre tus hazañas ante un máximo de doce criaturas amistosas (incluyéndote a ti mismo) que puedan oírte y comprenderte.
+
+Al finalizar el relato, cada criatura elegida se vuelve **inmune al estado de Asustado** durante **1 hora** y obtiene **Puntos de Golpe Temporales** iguales a tu nivel de Bárbaro. Una vez usado este rasgo, no puedes volver a emplearlo hasta que completes un descanso largo.
 
 ## Avatar de la Fuerza
-En el nivel 14 te conviertes en un paradigma de fuerza mortal. Cuando ganas puntos de vida temporales con tus habilidades de la Senda del Héroe, los puntos de vida temporales se duplican. Cualquier criatura que reciba puntos de vida temporales gracias a tus habilidades de la Senda del Héroe, mientras tenga alguno, recibirá ventaja en tiradas de ataque contra cualquier criatura hostil que se encuentre a menos de 5 pies de ti.
+_Rasgo de nivel 14 de la Senda del Héroe_
+
+Te conviertes en el paradigma de la fuerza heroica:
+
+- **Vigor desbordante.** Siempre que obtengas Puntos de Golpe Temporales mediante cualquier rasgo de la Senda del Héroe, la cantidad que recibes **se duplica**.
+- **Faro en la batalla.** Mientras un aliado conserve al menos 1 Punto de Golpe Temporal otorgado por tus rasgos de la Senda del Héroe, disfruta de **Ventaja** en todas sus tiradas de ataque contra cualquier criatura hostil situada a 5 pies o menos de ti.

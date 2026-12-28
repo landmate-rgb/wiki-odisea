@@ -1,39 +1,62 @@
 ---
-title: 'Dominio: Profecía'
-updated: 2026-12-19T00:25:13
+title: 'Dominio: Manteia (Profecía)'
+updated: 2026-12-28T00:40:00
 created: 2024-10-06T12:02:05
+sidebar:
+  order: 4.0
 ---
 
-![image1](../../resources/48a772a6ec1b48a2bddbcaa8313d0c90.webp)
-El dominio de la profecía se enfoca en predecir el peligro y prevenir resultados dañinos. Los clérigos de este dominio también son conocidos como "oráculos". Los oráculos prestan especial atención a los sueños, los pensamientos intuitivos y las visiones alucinatorias. Se cree ampliamente que son capaces de predecir el futuro, aunque sus visiones a menudo se malinterpretan.
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-Viven según la frase: "conócete a ti mismo". Los oráculos a menudo llevan consigo variedades especiales de incienso y agua bendita. El agua bendita puede hervirse para producir vapores, que el oráculo inhala para entrar en un estado de trance. Durante tal trance, el oráculo se retuerce y gime mientras experimentan destellos de perspicacia divina. A menudo emplean escribas para escribir sus palabras, de modo que puedan ser recordadas más tarde.
+![Profetisa sentada para emitir su aviso](../../resources/48a772a6ec1b48a2bddbcaa8313d0c90.webp)
+</figure>
 
-## Prophecy Domain Spells
+El **Dominio de la Manteia** se centra en vislumbrar el peligro antes de que ocurra y evitar desenlaces funestos. Conocidos en toda Thylea como oráculos, estos sacerdotes prestan especial atención a los sueños, los presagios y los trances visionarios inducidos por el humo de inciensos sagrados y vapores de agua bendita.
 
-| Nivel de clérigo | Conjuros preparados                           |
-|------------------|-----------------------------------------------|
-| 3                | detect magic, identify, augury, locate object |
-| 3                | beacon of hope, clairvoyance                  |
-| 5                | death ward, divination                        |
-| 9                | dream, scrying                                |
+Guiados por la máxima _«conócete a ti mismo»_, suelen contar con escribas que registran sus palabras crípticas mientras atraviesan el velo del tiempo para advertir a héroes y gobernantes.
 
-## Blessing of Foresight
-Starting at 3rd level, you use your divination spells to protect your allies from future events. Whenever you cast a divination spell of 1st level or higher, choose one creature you can see. That creature gains temporary hit points equal to your Wisdom modifier + your cleric level.
+## Conjuros del Dominio de la Manteia
+_Rasgo de nivel 3 del Dominio de la Manteia_
 
-## Channel Divinity: Prophetic Trance
-Starting at 3rd level, you can use your Channel Divinity to enter a prophetic trance. As an action, you inhale hallucinatory vapors and enter a trance-like state for 10 minutes. Roll two d20s and record the numbers rolled. You can replace any attack roll, saving throw, or ability check made by you or a creature that you can see with one of these prophecy rolls. You must choose to do so before the roll is made. Each prophecy roll can be used only once. You lose the prophecy rolls when your trance ends.
+Tu vínculo con las visiones del porvenir asegura que siempre tengas listos ciertos conjuros. Al alcanzar cada nivel de Clérigo indicado en la tabla, tienes siempre preparados esos conjuros (cuentan como conjuros de Clérigo para ti y no ocupan espacio en tu límite diario de conjuros preparados):
 
-## Visions of Danger
-Starting at 6th level, you experience flashes of foresight that reveal to you when your allies will be harmed, allowing you to react with uncanny speed. When you ready a spell that restores hit points, it does not require or break concentration. Additionally, when one of your allies takes damage or fails a saving throw, you may use your reaction to move up to your speed and cast a beneficial spell that only targets your imperiled ally.
+| Nivel de Clérigo | Conjuros |
+| :---: | :--- |
+| **3** | _Augurio_ (_Augury_), _Detectar magia_ (_Detect Magic_), _Identificar_ (_Identify_), _Localizar objeto_ (_Locate Object_) |
+| **5** | _Clarividencia_ (_Clairvoyance_), _Faro de esperanza_ (_Beacon of Hope_) |
+| **7** | _Adivinación_ (_Divination_), _Custodia contra la muerte_ (_Death Ward_) |
+| **9** | _Ensueño_ (_Dream_), _Escudriñar_ (_Scrying_) |
 
-The casting time of the spell must be a reaction, action, or bonus action. You may use this feature twice, and you regain any expended uses when you finish a short or long rest.
+## Bendición de la Previsión
+_Rasgo de nivel 3 del Dominio de la Manteia_
 
-## Healing Vapors
-Starting at 8th level, your healing spells are accompanied by a mist of restorative vapors. Whenever you use a spell of 1st level or higher to restore hit points to a creature, the creature regains additional hit points equal to your Wisdom modifier.
+Empleas tu magia adivinatoria para proteger a tus compañeros frente a amenazas inminentes. Siempre que lances un conjuro de Adivinación de nivel 1 o superior utilizando un espacio de conjuro, eliges una criatura visible a **60 pies** o menos (incluyéndote a ti mismo); esa criatura obtiene una cantidad de **Puntos de Golpe Temporales** igual a tu nivel de Clérigo + tu modificador de Sabiduría (mínimo 1).
 
-Additionally, when you cast a spell of 1st level or higher that restores hit points, you may choose to add the effect of fog cloud at the location of one of your targets. You must complete a long rest before you can create another fog cloud with this feature.
+## Canalizar Divinidad: Trance Profético
+_Rasgo de nivel 3 del Dominio de la Manteia_
 
-## Perfect Foresight
-Starting at 17th level, your prophetic powers are nearly infallible. When you enter a prophetic trance with Channel Divinity, you may choose to replace the result of either d20 prophecy roll with any number between 1 and 19 of your choice. Additionally, while you are in the trance, you gain darkvision out to a range of 60 feet, and you can see invisible creatures and objectives within 10 feet of you that are within line of sight.
+Como Acción Mágica, gastas un uso de tu **Canalizar Divinidad** para inhalar vapores visionarios y entrar en un trance profético durante **10 minutos**. Tira **dos d20** y anota los resultados obtenidos.
 
+Mientras dure el trance, siempre que tú o una criatura visible a **60 pies** o menos vayáis a realizar una prueba de D20 (tirada de ataque, prueba de característica o tirada de salvación), puedes sustituir el lanzamiento del d20 por uno de los números anotados (sin coste de acción, declarando el cambio antes de que se lance el dado). Cada resultado anotado solo puede usarse una vez, y cualquier dado no utilizado se pierde cuando finaliza el trance.
+
+## Visiones de Peligro
+_Rasgo de nivel 6 del Dominio de la Manteia_
+
+Experimentas destellos de clarividencia que te revelan cuándo van a ser heridos tus compañeros, permitiéndote intervenir con rapidez sobrenatural:
+
+- **Preparación serena.** Cuando uses la acción de **Preparar** (_Ready_) para preparar un conjuro que restaure Puntos de Golpe, mantenerlo preparado no requiere ni interrumpe tu Concentración.
+- **Intervención presagiada.** Cuando un aliado visible a **30 pies** o menos reciba daño o falle una tirada de salvación, puedes gastar tu Reacción para moverte hasta tu Velocidad hacia él y lanzar un conjuro beneficioso (cuyo tiempo de lanzamiento sea una Acción, Acción Adicional o Reacción) que tenga como único objetivo a ese aliado en peligro. Puedes emplear esta reacción dos veces y recuperas todos los usos gastados al finalizar un descanso corto o largo.
+
+## Vapores Curativos
+_Rasgo de nivel 6 del Dominio de la Manteia_
+
+Tus conjuros de sanación van acompañados de una bruma de vapores restauradores. Siempre que lances un conjuro de nivel 1 o superior para restaurar Puntos de Golpe a una criatura, esta recupera una cantidad adicional de Puntos de Golpe igual a tu modificador de Sabiduría (mínimo 1).
+
+Además, una vez por descanso largo, cuando lances un conjuro de nivel 1 o superior que restaure Puntos de Golpe, puedes hacer que aparezca el efecto del conjuro _Nube de oscurecimiento_ (_Fog Cloud_) centrado en la ubicación de uno de los objetivos curados.
+
+## Previsión Perfecta
+_Rasgo de nivel 17 del Dominio de la Manteia_
+
+Tu dominio sobre los presagios alcanza una claridad casi infalible. Cuando entres en tu _Trance Profético_ mediante **Canalizar Divinidad**, puedes sustituir el resultado de uno de los dos d20 proféticos por **cualquier número entre 1 y 19** de tu elección.
+
+Además, mientras permanezcas en trance, obtienes **Visión en la oscuridad** con un alcance de **60 pies** y percibes automáticamente a cualquier criatura u objeto **Invisible** que se encuentre a **10 pies** o menos de ti dentro de tu línea de visión.

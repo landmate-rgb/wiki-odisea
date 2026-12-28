@@ -94,3 +94,9 @@ Estilos de Lucha (Nivel 1) diseñadas para campañas ambientadas en la Edad del 
 
 - **Prerrequisito:** Rasgo de clase Estilo de lucha.
 - **Beneficio:** Tienes ventaja en las tiradas de salvación contra el agotamiento provocado por el calor extremo (anulando la desventaja de llevar armadura de bronce). Además, mientras tengas al menos 1 nivel de agotamiento, ganas **+2 a las tiradas de daño** con ataques cuerpo a cuerpo.
+
+<div style="display: flex; justify-content: center;">
+
+![Falange de hoplitas griegos avanzando en formación con lanzas y escudos](../resources/8963871c97ceba160b80e552cdd9ffae.webp)
+
+</div>

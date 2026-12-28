@@ -1,132 +1,77 @@
 ---
 title: Moirópolos (Intérprete de los hilos del destino)
-updated: 2026-12-18T02:02:38
+updated: 2026-12-27T23:57:00
 created: 2026-12-17T02:15:20
+sidebar:
+  order: 5.0
 ---
 
-Moirópolos (Intérprete de los hilos del destino)
-jueves, 17 de diciembre de 2026
-2:15
-![image1](../../resources/d8aba40be715463d8c7a79551a2a800f.webp)
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Mujer manipulando hilos de energía](../../resources/d8aba40be715463d8c7a79551a2a800f.webp)
+</figure>
+
 En Thylea, algunos mortales reciben el don de contemplar los hilos invisibles con los que las Moiras tejen el destino. Estos individuos aprenden a reconocer las oportunidades que otros no perciben, a interpretar los presagios y, finalmente, a intervenir en el curso de los acontecimientos.
 
-Los Moirópolos (conocidos por el pueblo llano como las Manos del Destino) son agentes de esa voluntad misteriosa. Algunos sirven conscientemente a las Moiras, mientras que otros consideran sus dones una bendición o una maldición. Sus capacidades les permiten descubrir secretos ocultos, aprovechar oportunidades aparentemente imposibles y proteger a quienes todavía tienen un papel que desempeñar en el gran tapiz del destino.
+Los **Moirópolos** (conocidos por el pueblo llano como las Manos del Destino) son agentes de esa voluntad misteriosa. Algunos sirven conscientemente a las Moiras, mientras que otros consideran sus dones una bendición o una maldición. Sus capacidades les permiten descubrir secretos ocultos, aprovechar oportunidades aparentemente imposibles y proteger a quienes todavía tienen un papel que desempeñar en el gran tapiz del destino.
 
-Cuando eliges este arquetipo a nivel 3, tu conexión con las Moiras te permite canalizar una parte de su poder divino para lanzar conjuros.
+## Lanzamiento de conjuros
+_Rasgo de nivel 3 del Moirópolos_
 
-Trucos. Aprendes el truco luz y otros dos trucos de tu elección de la lista de conjuros de clérigo. Aprendes otro truco de clérigo de tu elección cuando alcanzas el nivel 10 de esta clase.
+Tu vínculo con las Moiras te otorga la capacidad de canalizar magia divina.
 
-Espacios de conjuro. La tabla de Lanzamiento de Conjuros de la Mano del Destino muestra cuántos espacios de conjuro tienes para lanzar tus conjuros de nivel 1 y superiores. Para lanzar uno de estos conjuros, debes gastar un espacio de conjuro de nivel igual o superior al del conjuro. Recuperas todos los espacios de conjuro gastados cuando terminas un descanso largo.
+- **Trucos.** Aprendes dos trucos a tu elección de la lista de conjuros de Clérigo (además del truco _Luz_ otorgado por _Luz del Destino_). Aprendes un truco adicional de Clérigo a nivel 10.
+- **Espacios de conjuro.** La tabla de lanzamiento de conjuros del Moirópolos muestra cuántos espacios tienes para lanzar tus conjuros de nivel 1 o superior. Recuperas todos los espacios gastados al terminar un descanso largo.
+- **Conjuros preparados de nivel 1+.** Preparas una lista de conjuros de nivel 1 o superior disponibles para lanzar con este rasgo. Para empezar, elige tres conjuros de nivel 1 de la lista de Clérigo. El número de conjuros preparados aumenta a medida que subes de nivel en esta clase, como indica la tabla. Siempre que subas un nivel de Pícaro, puedes reemplazar uno de tus conjuros preparados por otro conjuro de Clérigo de un nivel para el que tengas espacios.
+- **Aptitud mágica.** Tu aptitud mágica para estos conjuros es **Sabiduría** (CD de salvación = 8 + tu Bonificador por Competencia + tu modificador de Sabiduría).
 
-Conjuros conocidos de nivel 1 y superiores. Conoces tres conjuros de clérigo de nivel 1 de tu elección, dos de los cuales deben pertenecer a las escuelas de abjuración, adivinación o encantamiento.
-
-La columna Conjuros Conocidos de la tabla de Lanzamiento de Conjuros muestra cuándo aprendes más conjuros de clérigo de nivel 1 o superiores. Cada uno de estos conjuros debe pertenecer a las escuelas de abjuración, adivinación o encantamiento y ser de un nivel para el que tengas espacios de conjuro.
-
-Los conjuros que aprendes a los niveles 8, 14 y 20 pueden pertenecer a cualquier escuela de magia, pero deben elegirse de la lista de conjuros de clérigo.
-
-Siempre que ganas un nivel en esta clase, puedes sustituir uno de los conjuros de clérigo que conoces por otro conjuro de la lista de clérigo. El nuevo conjuro debe ser de un nivel para el que tengas espacios de conjuro y pertenecer a las escuelas de abjuración, adivinación o encantamiento, salvo que estés sustituyendo uno de los conjuros que aprendiste a los niveles 3, 8, 14 o 20 de cualquier escuela de magia.
-
-Característica para lanzar conjuros. La Sabiduría es tu característica para lanzar tus conjuros de clérigo, pues tu magia procede de tu conexión con las Moiras. Utilizas tu Sabiduría siempre que un conjuro haga referencia a tu característica para lanzar conjuros. Además, utilizas tu modificador por Sabiduría para determinar la CD de las tiradas de salvación contra los conjuros de clérigo que lanzas y cuando realizas una tirada de ataque con uno de ellos.
-
-CD de salvación de conjuros = 8 + tu bonificador por competencia + tu modificador por Sabiduría.
-
-Modificador de ataque de conjuros = tu bonificador por competencia + tu modificador por Sabiduría.
-
-Lanzamiento de Conjuros de la Mano del Destino
-NivelTrucos conocidosConjuros conocidosNivel 1Nivel 2Nivel 3Nivel 4
-3332———
-4343———
-5343———
-6343———
-73542——
-83642——
-93642——
-104743——
-114843——
-124843——
-1349432—
-14410432—
-15410432—
-16411433—
-17411433—
-18411433—
-194124331
-204134331
+| Nivel de Pícaro | Conjuros preparados | Nivel 1 | Nivel 2 | Nivel 3 | Nivel 4 |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 3 | 3 | 2 | — | — | — |
+| 4 | 4 | 3 | — | — | — |
+| 5–6 | 4 | 3 | — | — | — |
+| 7 | 5 | 4 | 2 | — | — |
+| 8–9 | 6 | 4 | 2 | — | — |
+| 10 | 7 | 4 | 3 | — | — |
+| 11–12 | 8 | 4 | 3 | — | — |
+| 13 | 9 | 4 | 3 | 2 | — |
+| 14–15 | 10 | 4 | 3 | 2 | — |
+| 16–18 | 11 | 4 | 3 | 3 | — |
+| 19 | 12 | 4 | 3 | 3 | 1 |
+| 20 | 13 | 4 | 3 | 3 | 1 |
 
 ## Luz del Destino
-*Rasgo de nivel 3 del Moirópolos*
+_Rasgo de nivel 3 del Moirópolos_
 
-A partir del nivel 3, las Moiras te permiten percibir y revelar los tenues hilos luminosos que conectan a las criaturas con su destino. Obtienes los siguientes beneficios.
+Las Moiras te permiten percibir y revelar los tenues hilos luminosos que conectan a las criaturas con su destino. Obtienes los siguientes beneficios:
 
-**Luz Velada**. Puedes lanzar el truco luz utilizando una acción adicional en lugar de una acción. Cuando lo lanzas de esta forma, puedes hacer que la luz producida por el conjuro solamente resulte visible para ti y para un número de criaturas de tu elección igual a tu modificador por Sabiduría + tu bonificador por competencia (mínimo una criatura).
-
-Para las criaturas elegidas, la luz ilumina normalmente. Para las demás criaturas, no produce iluminación visible.
-
-Puedes poner fin a este efecto como acción adicional.
-
-**Marca del Destino.** Como acción adicional, puedes señalar a una criatura que puedas ver a 30 pies o menos de ti con una tenue luz sobrenatural que solo tú puedes percibir.
-
-El objetivo debe realizar una tirada de salvación de Destreza contra la CD de salvación de tus conjuros. Si falla, queda marcado hasta el final de tu siguiente turno.
-
-Mientras permanezca marcado, no necesitas tener ventaja en la tirada de ataque para aplicarle tu Ataque Furtivo, siempre que no tengas desventaja en dicha tirada y cumplas los demás requisitos de ese rasgo.
-
-Puedes utilizar Marca del Destino un número de veces igual a tu modificador por Sabiduría (mínimo una vez). Recuperas todos los usos gastados cuando terminas un descanso largo.
+- **Luz Velada.** Aprendes el truco _Luz_ (_Light_) y puedes lanzarlo usando una Acción Adicional en lugar de una Acción. Cuando lo lanzas así, puedes hacer que la luz producida solo sea visible para ti y para un número de criaturas de tu elección igual a tu modificador de Sabiduría + tu Bonificador por Competencia (mínimo 1). Para ellas ilumina con normalidad; para las demás, no produce luz visible. Puedes extinguirla como Acción Adicional.
+- **Marca del Destino.** Como Acción Adicional, señalas a una criatura visible a 30 pies o menos con una tenue luz sobrenatural que solo tú percibes. El objetivo debe superar una tirada de salvación de Destreza contra tu CD de salvación de conjuros o quedar marcado hasta el final de tu siguiente turno. Mientras esté marcado, no necesitas Ventaja en la tirada de ataque para aplicarle tu **Ataque Furtivo**, siempre que no tengas Desventaja y cumplas los demás requisitos. Puedes usar este rasgo tantas veces como tu modificador de Sabiduría (mínimo 1) por descanso largo.
 
 ## Golpes Radiantes
-*Rasgo de nivel 3 del Moirópolos*
+_Rasgo de nivel 3 del Moirópolos_
 
-A partir del nivel 3, las Moiras guían tus ataques para que alcancen a tus enemigos con el resplandor de un destino inevitable.
-
-Cuando infliges el daño adicional de tu Ataque Furtivo, puedes hacer que dicho daño sea radiante en lugar de su tipo habitual.
+Las Moiras guían tus ataques para que alcancen a tus enemigos con el resplandor de un destino inevitable. Siempre que inflijas daño con tu **Ataque Furtivo**, puedes hacer que todo el daño adicional sea **radiante** en lugar de su tipo habitual.
 
 ## Golpes Radiantes mejorados
-*Rasgo de nivel 9 del Moirópolos*
+_Rasgo de nivel 9 del Moirópolos_
 
-A partir del nivel 9, aprendes a canalizar tu poder divino para potenciar tus ataques.
-
-Cuando impactas a una criatura con un ataque y le infliges el daño adicional de tu Ataque Furtivo, puedes gastar un espacio de conjuro para infligirle daño radiante adicional. Este daño es de 1d6 por cada nivel del espacio de conjuro gastado.
-
-No necesitas emplear ninguna acción para utilizar esta capacidad.
+Cuando impactas a una criatura con un ataque y le infliges daño de **Ataque Furtivo**, puedes gastar un espacio de conjuro (sin coste de acción) para causarle **1d6 de daño radiante adicional** por cada nivel del espacio gastado.
 
 ## Perspicacia Divina
-*Rasgo de nivel 9 del Moirópolos*
+_Rasgo de nivel 9 del Moirópolos_
 
-A partir del nivel 9, tu conexión con las Moiras te permite vislumbrar los hilos del destino y contemplar fragmentos del pasado o de los acontecimientos que todavía están por llegar.
-
-Como acción, puedes concentrar tu percepción en una criatura u objeto que puedas ver a 30 pies o menos de ti y formular una pregunta sobre un acontecimiento pasado relacionado con él o sobre una posible consecuencia futura de sus circunstancias actuales.
-
-El DM te proporciona una breve visión relacionada con tu pregunta. La visión puede ser simbólica o incompleta y no garantiza que los acontecimientos futuros se produzcan exactamente como aparecen.
-
-Las visiones revelan posibilidades y acontecimientos vinculados al destino del objetivo, pero no permiten conocer hechos que las Moiras no puedan revelar ni descubrir automáticamente cualquier secreto.
-
-Si no existe información relevante que revelar, el DM te lo comunica y no consumes un uso de esta capacidad.
-
-Una vez utilizada esta capacidad, no puedes volver a utilizarla hasta que termines un descanso largo.
+Como Acción una vez por descanso largo, concentras tu percepción en una criatura u objeto visible a 30 pies o menos y formulas una pregunta sobre un suceso pasado vinculado a él o sobre una posible consecuencia futura de su situación actual. El Director de Juego te ofrece una breve visión simbólica o fragmentaria relacionada con la pregunta (sin garantizar que el futuro vaya a ocurrir exactamente así ni revelar secretos vedados por las Moiras). Si no hay información relevante que mostrar, el Director te lo indica y no consumes el uso.
 
 ## Bendición del Destino
-*Rasgo de nivel 13 del Moirópolos*
+_Rasgo de nivel 13 del Moirópolos_
 
-A partir del nivel 13, puedes invocar la protección de las Moiras para desviar los peligros que amenazan a quienes todavía tienen un papel que cumplir en el destino.
+Como Acción Adicional una vez por descanso largo, eliges una criatura voluntaria visible a 30 pies o menos (puedes elegirte a ti mismo) para envolverla durante 1 minuto en una tenue luz sobrenatural visible solo para ambos. Mientras dure el efecto (o hasta que quedes Incapacitado):
 
-Como acción adicional, eliges a una criatura voluntaria que puedas ver a 30 pies o menos de ti. Puedes elegirte a ti mismo. Durante 1 minuto, el objetivo queda envuelto en una tenue luz sobrenatural visible únicamente para ti y para él.
-
-Mientras dure la bendición, los ataques de oportunidad contra el objetivo se realizan con desventaja.
-
-Además, cuando una criatura que puedas ver realiza una tirada de ataque contra el objetivo bendecido, puedes utilizar tu reacción para imponer desventaja en dicha tirada. Debes hacerlo antes de conocer el resultado.
-
-La bendición termina anticipadamente si quedas incapacitado.
-
-Una vez utilizada esta capacidad, no puedes volver a utilizarla hasta que termines un descanso largo.
+- Los ataques de oportunidad contra el objetivo bendecido se realizan con Desventaja.
+- Cuando una criatura que puedas ver a 60 pies o menos realice una tirada de ataque contra el objetivo bendecido, puedes gastar tu Reacción antes de conocer el resultado para imponer Desventaja en dicha tirada.
 
 ## Dones Mayores
-*Rasgo de nivel 17 del Moirópolos*
+_Rasgo de nivel 17 del Moirópolos_
 
-A partir del nivel 17, tu comprensión de los hilos del destino te permite intervenir brevemente en el curso de los acontecimientos y alterar resultados que parecían inevitables.
-
-Cuando tú o una criatura que puedas ver a 30 pies o menos de ti realiza una tirada de ataque, una prueba de característica o una tirada de salvación, puedes utilizar tu reacción para obligarla a repetir el d20.
-
-Puedes utilizar esta capacidad después de ver la tirada, pero antes de conocer su resultado.
-
-Eliges cuál de los dos resultados se utiliza.
-
-Puedes utilizar esta capacidad dos veces. Recuperas todos los usos gastados cuando terminas un descanso largo.
+Cuando tú o una criatura visible a 30 pies o menos realicéis una prueba de D20 (ataque, prueba de característica o tirada de salvación), puedes gastar tu Reacción tras ver el número del dado —pero antes de conocer si tiene éxito o falla— para obligar a repetir el d20 y elegir cuál de los dos resultados se aplica. Puedes usar este rasgo dos veces y recuperas todos los usos al terminar un descanso largo.

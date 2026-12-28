@@ -19,12 +19,5 @@ Ya lo hayan pronunciado ante el altar de un dios y con un sacerdote como testigo
 
 Cuando llegas al nivel 3, tomas un juramento sagrado, por ejemplo el juramento de devoción, que te vincula como paladín para siempre. Hasta este momento has estado en una etapa preparatoria, consagrado a la senda, pero todavía no has tomado el juramento. El juramento sagrado te concede rasgos en el nivel 3 y de nuevo en los niveles 7, 15 y 20. 
 
+---
 _Desde \< <https://www.enciclopediadnd.es/reglas/clases/paladin/#juramento>\>_
-
-### Juramentos
-
-- [Juramentos básicos](./juramentos-basicos/)
-- Juramento de Gloria
-- Juramento del Señor Dragón
-- [Juramento de Juicio](./juramento-de-juicio/)
-

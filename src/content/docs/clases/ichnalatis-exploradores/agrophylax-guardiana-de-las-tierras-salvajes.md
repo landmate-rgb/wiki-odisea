@@ -1,11 +1,12 @@
 ---
 title: Agrophýlax (Guardiana de las tierras salvajes)
-updated: 2026-11-05T15:50:24
+updated: 2026-12-28T00:35:00
 created: 2024-09-22T18:38:29
 sidebar:
   order: 3.0
-
 ---
+
+_«Observa el sendero, escucha el viento y vigila a tus compañeras. La bestia siempre puede regresar; una vida perdida jamás.» — Proverbio de las Agrophýlakes_
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
@@ -13,53 +14,46 @@ sidebar:
 
 </figure>
 
-_«Observa el sendero, escucha el viento y vigila a tus compañeras. La bestia siempre puede regresar; una vida perdida jamás.» — Proverbio de las Agrophýlakes_
+Las **Agrophýlakes** son las guardianas de las tierras salvajes de la isla de Temis y las fronteras indómitas de Thylea. Patrullan bosques, colinas y costas vigilando contra monstruos e invasores, transmitiendo sus secretos de maestra a discípula.
 
-Las Agrophýlakes son las guardianas de las tierras salvajes de la nación amazona. Patrullan los bosques, colinas y costas de su isla, vigilando las fronteras contra monstruos, invasores y cualquier amenaza que pueda poner en peligro a su pueblo. Allí donde otras guerreras defienden murallas o marchan a la guerra, las Agrophýlakes permanecen en la naturaleza, aprendiendo a leer cada huella, cada sendero y cada cambio en el viento.
-
-La tradición se transmite de maestra a discípula. Cuando una Agrophýlax considera que una aspirante posee la disciplina, la paciencia y el instinto necesarios, la toma como pupila y le enseña los secretos de la caza, la vigilancia y la protección. Aunque casi todas las aprendices son amazonas, en raras ocasiones una forastera, o incluso un hombre, puede ser aceptado en esta antigua tradición. Tales excepciones son vistas con recelo por muchas amazonas, pero el vínculo entre maestra y discípulo es sagrado y pocas se atreverían a cuestionarlo abiertamente.
-
-Las Agrophýlakes destacan por su percepción sobrenatural y su precisión letal. Observan el campo de batalla con la misma atención que dedican a los senderos de la caza, anticipándose a los movimientos de sus enemigos y protegiendo a sus compañeros antes de que el peligro llegue a alcanzarlos. Para ellas, la mayor de las victorias no es abatir a la presa, sino asegurarse de que quienes están bajo su custodia regresen sanos y salvos al hogar.
+Dotadas de una percepción agudísima y una puntería letal, leen el campo de batalla como un sendero de caza para interceptar cualquier amenaza antes de que alcance a quienes están bajo su custodia.
 
 ## Magia de las Agrophýlakes
-Desde el nivel 3, aprendes conjuros adicionales al alcanzar determinados niveles de explorador, tal y como se muestra en la tabla de Conjuros de las Agrophýlakes. Estos conjuros cuentan como conjuros de explorador para ti, pero no cuentan para el número de conjuros que conoces.
+_Rasgo de nivel 3 de la Agrophýlax_
 
-|**Nivel de Explorador**|**Conjuros**|
-|:---------------------:|------------|
-|**3º**|_Guiding Bolt_|
-|**5º**|_Warding Bond_|
-|**9º**|_Haste_|
-|**13º**|_Death Ward_|
-|**17º**|_Telepathic Bond_|
+Tu vínculo con los senderos salvajes y la protección de tus compañeras te otorga acceso constante a ciertos conjuros. Al alcanzar cada nivel de Explorador indicado en la tabla, tienes siempre preparados esos conjuros (cuentan como conjuros de Explorador para ti y no ocupan espacio en tu límite diario de conjuros preparados):
+
+| Nivel de Explorador | Conjuros |
+| :---: | :--- |
+| **3** | _Saeta guía_ (_Guiding Bolt_) |
+| **5** | _Vínculo protector_ (_Warding Bond_) |
+| **9** | _Acelerar_ (_Haste_) |
+| **13** | _Custodia contra la muerte_ (_Death Ward_) |
+| **17** | _Vínculo telepático de Rary_ (_Rary's Telepathic Bond_) |
 
 ## Ojo Vigilante
-_Rasgo de nivel 3 de la Agrophylax_
+_Rasgo de nivel 3 de la Agrophýlax_
 
-Al alcanzar el nivel 3, tus sentidos han sido entrenados para detectar el peligro antes de que alcance a aquellos bajo tu protección.
+Tus sentidos están adiestrados para detectar el peligro antes de que golpee a los tuyos. Cuando una criatura visible (situada dentro del alcance de tu arma) ataque a un aliado que se encuentre a **30 pies** o menos de ti, puedes gastar tu Reacción para realizar un ataque con arma contra el agresor tras conocerse su tirada de ataque pero antes de resolverse el daño. Si tu ataque reduce al agresor a 0 Puntos de Golpe, su ataque queda anulado.
 
-Cuando una criatura que puedas ver dentro del alcance de tu arma ataque a uno de tus aliados, puedes usar tu reacción para realizar un ataque contra ella después de que se efectúe la tirada de ataque, pero antes de que se resuelva el daño.
+Puedes utilizar este rasgo tantas veces como tu modificador de Sabiduría (mínimo 1), recuperando todos los usos gastados al finalizar un descanso largo.
 
 ## Hostigar a la Presa
-_Rasgo de nivel 7 de la Agrophylax_
+_Rasgo de nivel 7 de la Agrophýlax_
 
-Has aprendido a controlar los movimientos de tus enemigos mediante ataques precisos y oportunos.
-
-A nivel 7, cuando infliges daño a una criatura con un ataque armado, la siguiente tirada de ataque de oportunidad que realice antes del comienzo de tu siguiente turno se realiza con desventaja.
+Controlas los desplazamientos del enemigo mediante disparos y estocadas precisas. Siempre que inflijas daño a una criatura con un ataque con arma, la siguiente tirada de ataque de oportunidad que realice esa criatura antes del comienzo de tu siguiente turno se efectúa con **Desventaja**.
 
 ## Golpe de la Cazadora
-_Rasgo de nivel 11 de la Agrophylax_
+_Rasgo de nivel 11 de la Agrophýlax_
 
-Puedes concentrar toda tu destreza en un único ataque dirigido a los puntos más vulnerables de tu enemigo.
+Concentras toda tu destreza en un disparo o estocada quirúrgica dirigida a las articulaciones o puntos vulnerables del enemigo. Una vez por turno, cuando realices la acción de **Atacar**, puedes declarar que uno de tus ataques es un Golpe de la Cazadora:
 
-Cuando alcances el nivel 11, como acción, puedes realizar un ataque armado con ventaja. Si impactas, el objetivo tiene desventaja en la siguiente tirada de ataque que realice antes del comienzo de tu siguiente turno.
+- Obtienes **Ventaja** en la tirada de ataque de ese golpe.
+- Si impactas, infliges **1d8 de daño adicional** del mismo tipo que el del arma, y el objetivo sufre **Desventaja** en la siguiente tirada de ataque que realice antes del comienzo de tu siguiente turno.
 
 ## Flecha Intercesora
-_Rasgo de nivel 15 de la Agrophylax_
+_Rasgo de nivel 15 de la Agrophýlax_
 
-Ninguna amenaza escapa a tu vigilancia. Incluso los ataques más devastadores pueden ser frustrados por una flecha disparada en el instante preciso.
+Ninguna amenaza escapa a tu vigilancia, e incluso las descargas más devastadoras pueden desviarse con un disparo en el instante exacto. Cuando una criatura visible (situada dentro del alcance de tu arma) te obligue a realizar una tirada de salvación de Destreza, puedes gastar tu Reacción para efectuar de inmediato un ataque con arma contra ella.
 
-A partir de nivel 15, cuando una criatura que puedas ver te obligue a realizar una tirada de salvación de Destreza, puedes usar tu reacción para efectuar inmediatamente un ataque armado contra ella.
-
-Si el ataque impacta, además de sus efectos normales, tú y todas las demás criaturas afectadas por ese mismo efecto superáis automáticamente la tirada de salvación de Destreza.
-
-Puedes realizar este ataque especial incluso si ya has usado tu reacción durante el asalto actual.
+Si el ataque impacta, además de infligir su daño habitual, tú y todas las demás criaturas afectadas por ese mismo efecto **superáis automáticamente** la tirada de salvación de Destreza. Una vez por descanso corto o largo, puedes ejecutar este ataque especial incluso si ya habías gastado tu Reacción durante el asalto actual (máximo una Reacción por turno).

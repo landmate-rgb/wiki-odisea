@@ -1,10 +1,10 @@
-﻿---
-title: "Armas"
+---
+title: Armas
 sidebar:
-  order: 5
+  order: 5.0
 ---
 
-El bronce es el metal habitual para fabricar armas en Thylea. Aunque permite obtener filos eficaces, es más quebradizo que el hierro y el acero, por lo que las hojas excepcionalmente largas son poco prácticas. Las espadas suelen ser relativamente cortas, mientras que las lanzas dominan el combate organizado y la guerra entre ciudades y pueblos.
+ El bronce es el metal habitual para fabricar armas en Thylea. Aunque permite obtener filos eficaces, es más quebradizo que el hierro y el acero, por lo que las hojas excepcionalmente largas son poco prácticas. Las espadas suelen ser relativamente cortas, mientras que las lanzas dominan el combate organizado y la guerra entre ciudades y pueblos.
 
 Las armas de hierro o acero son excepcionales y suelen proceder de reliquias antiguas o de los tesoros de los Señores de los Dragones.
 
@@ -35,6 +35,7 @@ Las armas bendecidas por los Cinco Dioses o fabricadas con metal estelar ignoran
 | Arma | Coste | Daño | Peso | Propiedades |
 | --- | --- | --- | --- | --- |
 | **Cuerpo a cuerpo** |     |     |     |     |
+| Látigo | 2 dr | 1d46  cortante | 3 lb | Sutileza, alcance, Maestría: ralentizar |
 | Xifos | 15 dr | 1d6 perforante o cortante | 2 lb | Sutileza, ligera |
 | Kopis | 25 dr | 1d8 cortante | 3 lb | Versátil (1d10) |
 | Triaina (tridente) | 5 dr | 1d6 perforante | 4 lb | Arrojadiza (20/60), versátil (1d8) |
@@ -69,6 +70,9 @@ Algunas armas requieren una puntuación mínima de Fuerza para poder utilizarse 
 Un combatiente que empuñe un dory y porte un áspis puede utilizar la lanza con una sola mano y causar 1d8 puntos de daño, en lugar de su daño habitual de 1d6, siempre que tenga al menos un aliado consciente a 5 pies de distancia que también porte un áspis.
 
 Si no se cumple esta condición, el dory conserva sus propiedades habituales: 1d6 de daño a una mano y 1d8 a dos manos.
+
+### Maestría: Ralentizar (_Slow_)
+ Si tienes el rasgo de clase que desbloquea esta maestría, al impactar a una criatura e infligirle daño, reduces su velocidad en **10 pies** hasta el inicio de tu siguiente turno. Este efecto no se acumula si la criatura recibe más impactos con armas que tengan esta misma propiedad.
 
 ### Consideraciones sobre el armamento
 

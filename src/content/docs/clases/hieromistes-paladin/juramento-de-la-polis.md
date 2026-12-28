@@ -1,6 +1,6 @@
 ---
 title: Juramento de la Polis
-updated: 2026-09-26T23:56:07
+updated: 2026-12-28T00:30:00
 created: 2025-02-01T14:00:56
 sidebar:
   order: 4.0
@@ -11,59 +11,60 @@ sidebar:
 
 </figure>
 
-Los paladines que hacen el Juramento de la Polis son devotos guardianes de sus ciudades. Creen que el camino hacia una ciudad próspera y duradera radica en el delicado equilibrio de la fuerza y la diplomacia, la guerra y la democracia. Firmes defensores de su polis, están preparados para hacer frente a cualquier amenaza, ya provenga de más allá de las murallas de la ciudad o del corazón de su gente.
+Los paladines que prestan el **Juramento de la Polis** son devotos guardianes de sus ciudades y comunidades. Creen que la prosperidad duradera nace del equilibrio entre la fuerza de las armas, la ley cívica y la diplomacia. Conocidos como Guardianes de la Puerta, entienden que la verdadera fortaleza de una ciudad no reside en sus murallas de piedra, sino en la unidad y el bienestar de sus ciudadanos.
 
-Aquellos que siguen el Juramento de la Polis son conocidos como Guardianes de la Puerta. Entienden que la verdadera fuerza de la ciudad no reside en sus murallas ni en sus armas, sino en la unidad y el bienestar de sus ciudadanos. Estos paladines se esfuerzan por predicar con el ejemplo, encarnando las virtudes del sacrificio y el deber cívico. Un camino hacia una polis armoniosa y próspera requiere paciencia, comprensión y la voluntad de tomar decisiones difíciles por el bien común.
+### Principios del Juramento
+- **El Muro de los Mortales.** La polis no son sus piedras, sino sus ciudadanos; mi escudo protegerá a los indefensos ante la tiranía de los Titanes y las bestias salvajes.
+- **La Lanza de la Ley.** El orden y la justicia nos separan de la barbarie; defenderé las leyes justas y la herencia de los Cinco Dioses frente a la anarquía.
+- **Unidad ante el Destino.** Fomentaré la concordia entre todos los pueblos de Thylea —humanos, elfos y razas nativas por igual—, pues solo unidos prevaleceremos.
+- **El Sacrificio del Guardián.** Si la ciudad debe resistir, seré la primera piedra de la muralla y el último en retirarme.
 
-# Principios de la Polis
-Los principios del Juramento de la Polis sirven de guía para estos paladines, asegurando que permanezcan fieles a su deber sagrado.
+## Conjuros del Juramento
+_Rasgo de nivel 3 del Juramento de la Polis_
 
-- **El Muro de los Mortales:** La polis no son sus piedras, sino sus ciudadanos. Mi escudo protegerá a los indefensos ante la tiranía de los Titanes y las bestias que acechan en la naturaleza salvaje.
-- **La Lanza de la Ley:** El orden y la justicia son el verdadero fuego que nos separa de la barbarie. Defenderé las leyes justas de las ciudades y la herencia de los Cinco Dioses frente a la anarquía.
-- **Unidad ante el Destino:** Una polis dividida cae ante el veredicto de las moiras. Fomentaré la concordia entre los pueblos de Thylea (humanos, elfos y nativos por igual), pues solo unidos romperemos las cadenas del destino.
-- **El Sacrificio del Guardián:** Si la ciudad debe resistir, yo seré la primera piedra de la muralla y el último en retirarse. Mi vida pertenece al bien común y a la prosperidad del mañana.
+La magia cívica de tu juramento asegura que siempre tengas listos ciertos conjuros. Al alcanzar cada nivel de Paladín indicado en la tabla, tienes siempre preparados esos conjuros (no cuentan para tu límite diario de conjuros preparados):
 
-# Hechizos de juramento
-Obtienes hechizos de juramento en los niveles de paladín indicados en la tabla de hechizos de juramento de Polis.
+| Nivel de Paladín | Conjuros |
+| :---: | :--- |
+| **3** | _Escudo_ (_Shield_), _Heroísmo_ (_Heroism_) |
+| **5** | _Rugido provocador_ (_Taunting Roar_), _Zona de verdad_ (_Zone of Truth_) |
+| **9** | _Espíritus guardianes_ (_Spirit Guardians_), _Faro de esperanza_ (_Beacon of Hope_) |
+| **13** | _Compulsión_ (_Compulsion_), _Guardián de la fe_ (_Guardian of Faith_) |
+| **17** | _Muro de fuerza_ (_Wall of Force_), _Vínculo telepático de Rary_ (_Rary's Telepathic Bond_) |
 
-|**Nivel de Paladín**|**Conjuros**|
-|:--------------------:|---------------------------------------|
-|**3º**|_Heroism_, _Shield_|
-|**5º**|_Taunting Roar_, _Zone of Truth_|
-|**9º**|_Beacon of Hope_, _Spirit Guardians_|
-|**13º**|_Guardian of Faith_, _Compulsion_|
-|**17º**|_Wall of Force_, _Telepathic Bond_|
+## Canalizar Divinidad
+_Rasgo de nivel 3 del Juramento de la Polis_
 
-# Canalizar la divinidad
-Cuando haces este juramento en el nivel 3, obtienes las siguientes dos opciones de Canalización de Divinidad.
+Obtienes las siguientes dos opciones de **Canalizar Divinidad**:
 
-**Estandarte de la Polis.** Como acción, puede designar una esfera de 15 pies de radio alrededor de un punto que pueda ver a menos de 60 pies de ti como un fuerte, que dura 10 minutos o hasta que se aleje más de 500 pies de él. Tú y las criaturas de tu elección obtendréis los siguientes beneficios mientras estáis en vuestro fuerte:
+- **Estandarte de la Polis.** Como Acción, gastas un uso de tu Canalizar Divinidad para consagrar como bastión una esfera de **15 pies** de radio centrada en un punto visible a **60 pies** o menos, la cual dura **10 minutos** (o hasta que te alejes más de 500 pies de ella). Mientras permanezcan dentro del área, tú y las criaturas que elijas obtenéis estos beneficios:
+  - Ventaja en las pruebas de **Carisma (Intimidación)** y **Carisma (Persuasión)**.
+  - Ventaja en las tiradas de Iniciativa e inmunidad a la Desventaja por sorpresa.
+  - Al final de cada uno de sus turnos, cada criatura elegida obtiene una cantidad de **Puntos de Golpe Temporales** igual a tu modificador de Carisma (mínimo 1).
+- **Defensa de la Sabiduría.** Una vez por turno, cuando impactas a una criatura con un ataque con arma, puedes gastar un uso de tu Canalizar Divinidad (sin requerir acción) para analizar sus defensas. El objetivo debe superar una tirada de salvación de Carisma contra tu CD de salvación de conjuros o revelarte un número de los siguientes atributos a tu elección igual a tu modificador de Carisma (mínimo 1):
+  - Competencias en tiradas de salvación.
+  - Vulnerabilidades de daño.
+  - Resistencias al daño.
+  - Inmunidades al daño.
+  - Inmunidades a estados.
 
-- La criatura tiene ventaja en las pruebas de Carisma (Intimidación) y Carisma (Persuasión).
-- La criatura no puede ser sorprendida.
-- Al final de su turno, una criatura gana puntos de golpe temporales iguales a tu modificador de Carisma (mínimo de 1).
+## Aura de Muralla
+_Rasgo de nivel 7 del Juramento de la Polis_
 
-**Defensa de la sabiduría.** Una vez por turno, cuando golpeas a una criatura con un ataque armado, puedes intentar identificar sus defensas (no se requiere acción). La criatura debe hacer una tirada de salvación de Carisma contra tu CD de salvación de hechizo. En una salvación fallida, aprendes una cantidad de los siguientes detalles sobre la criatura igual a tu modificador de Carisma (mínimo de 1).
+Proyectas una **Emanación de 10 pies** centrada en ti (activa mientras no sufras el estado de **Incapacitado**) que fomenta la defensa mutua en formación. Siempre que tú o un aliado dentro de la Emanación recibáis el impacto de un ataque, tú (si no eres el objetivo) y cada aliado distinto del objetivo situado dentro de la Emanación podéis gastar vuestra Reacción para reforzar su guardia; el objetivo obtiene un bonificador de **+1 a la CA** contra ese ataque por cada criatura que haya gastado su Reacción de este modo (lo que puede provocar que el ataque falle).
 
-- Sus competencias en tiradas de salvación
-- Sus vulnerabilidades de daño
-- Sus resistencias al daño
-- Sus inmunidades al daño
-- Su condición, inmunidades
+Al alcanzar el **nivel 18** de Paladín, el alcance de esta Emanación aumenta a **30 pies**.
 
-# Aura de muralla
-A partir del 7º nivel, puedes crear un aura defensiva de protección mutua. Siempre que tú o una criatura aliada a menos de 10 pies de ti sean golpeados por un ataque, tú y cada una de las demás criaturas aliadas dentro del aura pueden usar una reacción para reforzar las defensas de la criatura. La criatura obtiene una bonificación de +1 a la CA contra el ataque desencadenante por cada criatura que use su reacción de esta manera.
+## Arquitecto de la Unidad
+_Rasgo de nivel 15 del Juramento de la Polis_
 
-En el nivel 18, el alcance de esta aura aumenta a 30 pies.
+Diriges los movimientos de tus compañeros con precisión táctica. Como Acción Adicional, ordenas desplazarse a un aliado que pueda oírte a **60 pies** o menos; ese aliado puede gastar su Reacción para moverse hasta su Velocidad sin provocar ataques de oportunidad.
 
-# Arquitecto de la unidad
-A partir del nivel 15, has aprendido a liderar a tu gente en tiempos de necesidad. Como acción adicional, puedes dirigir a una criatura aliada para que se mueva si está a menos de 60 pies de ti y puede oírte. Puedes usar su reacción para moverse hasta su velocidad sin provocar ataques de oportunidad. Puedes usar esta función un número de veces igual a tu modificador de Carisma (mínimo de una vez), y recuperas todos los usos gastados cuando termines un largo descanso o uses tu Divinidad de canal.
+Puedes usar este rasgo tantas veces como tu modificador de Carisma (mínimo 1), recuperando todos los usos gastados al terminar un descanso largo o cada vez que utilices tu **Canalizar Divinidad**.
 
-# Alma de la Polis
-En el nivel 20, te has conectado con tu ciudad a nivel espiritual, lo que te permite saltar en su defensa cuando sea necesario. Como acción, tú y hasta ocho criaturas dispuestas a menos de 30 pies de ti se teletransportan a un lugar de tu elección dentro de la ciudad que has jurado defender. Cuando llegues, tú y cada criatura a menos de 30 pies de ti tendrán su velocidad duplicada, y los ataques realizados contra ti y cada criatura afectada tendrán desventaja durante el próximo minuto.
+## Alma de la Polis
+_Rasgo de nivel 20 del Juramento de la Polis_
 
-Una vez que use esta función, no podrá volver a usarla hasta que termine un descanso prolongado.
+Tu espíritu está ligado de forma indisoluble a la ciudad que juraste proteger. Como Acción una vez por descanso largo (o gastando un espacio de conjuro de nivel 5 para reactivarlo), tú y hasta ocho criaturas voluntarias situadas a **30 pies** o menos os teletransportáis instantáneamente desde cualquier punto del mismo plano de existencia hasta un lugar conocido dentro de la polis bajo tu custodia.
 
----
-
-_Del suplemento Wrath of Olympus._
+Al llegar, tú y todas las criaturas teletransportadas duplicáis vuestra **Velocidad**, y todas las tiradas de ataque realizadas contra cualquiera de vosotros tienen **Desventaja** durante **1 minuto**.

@@ -1,61 +1,52 @@
 ---
 title: "Esclavitud"
-updated: 2026-10-09T22:14:02
+updated: 2026-12-28T01:29:00
 created: 2023-10-03T21:21:13
 sidebar: 
   order: 6
-
 ---
 
-Thylea practica la esclavitud por deudas: un ciudadano incapaz de pagar una deuda es sometido a su acreedor, sin importar su rango o estatus social. Un porcentaje elevado son campesinos que alquilan tierras arrendadas a grandes propietarios terratenientes, y que son incapaces de pagar sus arrendamientos. En ocasiones, una persona libre pero en situación de pobreza puede ofrecerse como esclavo para mejorar su situación, es una situación que suele verse en las ciudades. En ocasiones, una familia pobre vende a alguno de sus hijos, como esclavos domésticos o aprendices de artesanos.
+Thylea practica principalmente la **esclavitud por deudas**: un ciudadano incapaz de saldar una deuda queda sometido a su acreedor, sin importar su rango o estatus social. Un porcentaje elevado son campesinos que arriendan tierras a grandes propietarios y no logran pagar sus rentas. En ocasiones, una persona libre en situación de extrema pobreza se ofrece voluntariamente como esclava para asegurar su sustento, algo habitual en las grandes ciudades; del mismo modo, una familia sin recursos puede vender a alguno de sus hijos como sirviente doméstico o aprendiz de artesano.
 
-Las cárceles apenas existen en Thylea, la mayor parte de las penas conllevan una sanción económica, y de no poder satisfacerse, la persona acabará como esclavo para la parte afectada, o para el estado, que decidirá si enviarlo a una obra pública (como obras, minas o canteras) o venderlo en el mercado.
+Las cárceles apenas existen en Thylea. La mayoría de los delitos conllevan una sanción económica y, de no poder satisfacerse, el condenado pasa a ser esclavo de la parte afectada o de la polis, que decide si enviarlo a obras públicas (caminos, minas o canteras) o venderlo en el mercado.
 
-En caso de conflicto, los prisioneros son considerados esclavos, para pagar el coste de la guerra. pueden ser liberados como otros esclavos mediante el pago de un rescate.
+En caso de conflicto bélico, los prisioneros son reducidos a la esclavitud para sufragar el coste de la guerra, aunque pueden recuperar su libertad mediante el pago de un rescate. En épocas pasadas, algunas tribus bárbaras vendían cautivos a las ciudades civilizadas a cambio de bienes manufacturados, pero este comercio prácticamente ha desaparecido en la actualidad. Asimismo, los padres que no pueden mantener a un hijo recién nacido pueden venderlo o abandonarlo, en cuyo caso puede ser recogido y criado para ser vendido más adelante.
 
-En épocas antiguas, algunas tribus bárbaras vendían esclavos a las ciudades y pueblos civilizados a cambio de bienes manufacturados. Estos intercambios han desaparecido en la práctica hoy en día.
-
-Otra posibilidad son los niños, pues los padres que no pueden (o no quieren mantener a uno de sus hijos) pueden optar por venderlos como esclavos. En el caso de que un niño sea abandonado, pueden ser recogidos y criados para ser vendidos como esclavos.
-
-La esclavitud no es hereditaria, si un esclavo tiene esposa e hijos, estos se consideran personas libres
-
-La condición de los esclavos varía mucho según su estatus: un esclavo minero tiene condiciones de trabajo particularmente penosas, mientras que el esclavo de ciudad goza de una relativa independencia. Puede vivir y trabajar solo, mediante el pago de una renta a su amo.
+La esclavitud **no es hereditaria**: si un esclavo contrae matrimonio o tiene descendencia, su pareja y sus hijos son considerados personas libres. La condición diaria varía enormemente según su destino: mientras un esclavo minero soporta condiciones brutales, un esclavo urbano goza a menudo de relativa autonomía, pudiendo vivir y trabajar por cuenta propia a cambio de entregar una renta periódica a su amo.
 
 ![image1](../resources/677bfac1add34580acbf38c96c6563ef.webp)
 
 ## Juramento de servicio
-Es muy habitual que se solicite por parte de los compradores que el esclavo formalice un juramento de servicio, pero no puede pedirse que se extiendan las obligaciones más allá de lo obligado por las condiciones de venta. En algunos casos, los acreedores pueden aceptar un juramento de servicio en lugar de formalizar la esclavitud de una persona, circunstancia que suele darse entre personas de alta alcurnia.
+Es muy habitual que los compradores exijan al esclavo formalizar un **juramento de servicio**, aunque la ley prohíbe imponer obligaciones que excedan lo estipulado en las condiciones de venta. Entre personas de alta alcurnia, los acreedores suelen aceptar un juramento de servicio temporal en lugar de formalizar la esclavitud plena.
 
-Si la esclavitud deriva de una cuestión judicial, o de una guerra, deberá obtenerse siempre la autorización del magistrado al cargo de los esclavos.
+Cuando la servidumbre deriva de una sentencia judicial o de un conflicto armado, debe contar siempre con la autorización expresa del magistrado encargado de los esclavos.
 
 ## Abolición y emancipación
-La esclavitud como método de compensación de deudas o de castigo penal está ampliamente aceptado por la sociedad, aunque hay un movimiento constante para su abolición. No obstante, los propios seguidores de estas ideas saben de las implicaciones que tendía como sociedad, por lo que en general lo que buscan es humanizar el sistema, para reducir los abusos.
+Aunque la esclavitud como compensación de deudas o pena judicial está ampliamente aceptada en Thylea, existe un movimiento constante que aboga por su abolición. Conscientes del profundo impacto económico y social que tendría su supresión inmediata, la mayoría de sus partidarios centran sus esfuerzos en humanizar el sistema y castigar los abusos de los amos.
 
-En cuanto a la emancipación, la forma más común de conseguirla es cumpliendo con el tiempo establecido en su pena, ya sea por imposición de un magistrado, o por un acuerdo previo con el acreedor. En cualquier caso, los magistrados de la población tienen registros de la duración del periodo de servicio de cada esclavo, y estos pueden solicitar su liberación al cumplirse los plazos
+Existen tres vías principales para alcanzar la emancipación:
 
-Otra forma común es mediante el pago a su amo una cantidad determinada, que puede ser arbitrada por un magistrado en caso de disputa. Por norma general, esta cantidad se corresponde con su deuda inicial. Muchos esclavos lo consiguen, especialmente en las ciudades, ya que pueden realizar trabajos adicionales por los que reciben una pequeña paga. Esta cantidad también puede ser satisfecha por cualquier persona en nombre del esclavo.
-
-Los esclavos también pueden obtener su libertad por realizar actos de coraje o al cumplir con una determinada tarea o misión.
+- **Cumplimiento del plazo.** Tras completar el tiempo fijado en la condena judicial o en el contrato con el acreedor. Los magistrados de cada polis llevan registros detallados de la duración de cada servicio, y el esclavo tiene derecho a reclamar su libertad en cuanto vence el plazo.
+- **Compra de la libertad.** Abonando al amo una suma equivalente a la deuda original (cantidad que puede arbitrar un magistrado en caso de disputa). Muchos esclavos urbanos logran reunir este dinero mediante trabajos extra fuera de sus obligaciones, y cualquier tercero puede pagar el rescate en su nombre.
+- **Mérito o gracia.** Por realizar actos extraordinarios de valor, cumplir una misión encomiable o recibir la manumisión voluntaria de su amo.
 
 ## Industria
-La principal actividad en la que se los utiliza es la agricultura, fundamental en la economía de Thylea. Algunos pequeños propietarios podían tener uno o dos esclavos propios, ya que cuando la explotación supera en tamaño lo que pueda manejar una familia, se recurre a la adquisición de esclavos.
+La agricultura —pilar fundamental de la economía de Thylea— concentra la mayor parte del trabajo esclavo. Cuando una finca supera la capacidad de trabajo de una sola familia, los propietarios recurren a la adquisición de uno o varios esclavos. También se emplean en talleres artesanales (como herrerías, fábricas de escudos o cererías) en cuanto la producción excede el ámbito familiar.
 
-En las minas y canteras, la situación es diferente. Por norma general acaban en ellas los esclavos que no encuentran comprador, o que se resisten a trabajar en otras funciones, y son propiedad de las ciudades. Su libertad debe ser siempre aprobada por un magistrado.
-
-También son utilizados en la artesanía. Del mismo modo que sucede en la agricultura, se recurre a ellos en cuanto la actividad supera a la familia. Ejemplos de esto son los talleres de fabricación de escudos, de velas, etc.
+En las minas y canteras la situación es mucho más dura: allí son enviados los esclavos propiedad de las ciudades que no encuentran comprador o que se resisten a obedecer, y su liberación requiere siempre la aprobación directa de un magistrado.
 
 ## Domésticos
-Los esclavos también se utilizan en las casas. El criado tiene como labor sustituir al dueño de la casa en su trabajo y acompañarlo en los trayectos y viajes. En tiempos de guerra, sirve de escudero para el hoplita.​ La mujer esclava, por su parte, se ocupa de las tareas domésticas, en especial de la elaboración del pan y de la fabricación de tejidos. Solo las familias más pobres carecen de esclavo doméstico.​
+En los hogares acomodados, el criado acompaña a su amo en sus viajes y lo asiste en sus negocios, actuando además como escudero del hoplita en tiempos de guerra. La esclava doméstica se encarga del mantenimiento de la casa, la elaboración del pan y el hilado de tejidos; solo las familias más humildes carecen de servicio doméstico.
 
-Un caso especial de esclavitud es la servidumbre de carácter sexual. Normalmente sólo se la pueden permitir personas de amplia riqueza, aunque algunos burdeles recurren a la esclavitud para formar su plantilla. Algunos templos también tienen esclavos como prostitutas sagradas, cobrando una tasa nominal por servicio (2 sp).
+Un caso particular es la servidumbre sexual, reservada habitualmente a ciudadanos muy acaudalados o a determinados burdeles. Algunos templos mantienen también esclavos consagrados a la prostitución sagrada, cobrando una tasa simbólica por servicio (alrededor de **2 dracmas**).
 
 ## Venta y coste de un esclavo
-La venta o transmisión de un esclavo está siempre sujeta a la supervisión de un magistrado. Normalmente las operaciones son de compra y venta a través del mercado de la población (si lo tiene), pero pueden realizarse ventas privadas. En estos casos la transacción debe registrarse ante un magistrado, que tendrá que anotar el nuevo propietario y el periodo restante de esclavitud
+Toda compraventa o transferencia de un esclavo está sujeta a la supervisión de un magistrado. Aunque lo habitual es acudir al mercado público de la polis, se permiten transacciones privadas siempre que se inscriban ante el magistrado correspondiente para registrar al nuevo propietario y el tiempo restante de servidumbre.
 
-Un esclavo doméstico vendido en el mercado libre puede costar de 200 gp a 1000 gp, según la edad, salud, género y habilidades. Esclavos únicos o especialmente talentosos pueden costar incluso más. Un amo puede otorgar un pequeño estipendio adicional a sus esclavos, generalmente a los que tiene en mayor estima, para que lo gasten como quieran.
+Un esclavo doméstico adquirido en el mercado libre suele costar entre **200 y 250 dracmas** (20–250 pp), según su edad, salud, oficio y habilidades; los artesanos especializados, escribas o gladiadores excepcionales pueden alcanzar precios aún mayores. Muchos amos conceden un pequeño estipendio personal (_peculio_) a los criados que tienen en mayor estima para que dispongan de él libremente.
 
 ## Mytros
-En Mytros se practica una forma de esclavitud única con los minotauros, que son apreciados como luchadores en la arena. Los Señores Dragón al organizar el sistema judicial, prohibieron la posesión de minotauros al tratarse de una cuestión méramente racista. Pero eso no ha impedido que empresarios sin escrúpulos encontraran un manera de saltarse esta prohibición: la orden de Sydon otorga ahora cartas de derechos que permiten al maestro de esclavos vender Juramentos de servicio formalizados por minotauros. La Reina Vallus busca acabar con esta práctica, pues está fuera del orden jurídico normal, y sobre todo, es una forma de minar su poder en la ciudad.
+En **Mytros** existe una situación singular respecto a los **minotauros**, muy codiciados como combatientes en la arena. Cuando los **Señores de los Dragones** establecieron el código legal de la ciudad, prohibieron la esclavitud de minotauros al considerarla una práctica meramente discriminatoria. Sin embargo, mercaderes sin escrúpulos hallaron un resquicio legal: la **Orden de Sydon** expide cartas de derechos que permiten a los traficantes comerciar con _juramentos de servicio_ firmados por minotauros. La **Reina Vallus** lucha por erradicar esta práctica, pues vulnera el espíritu de las leyes de los Señores de los Dragones y erosiona su autoridad en la polis.
 
-## Themis
-En la sociedad amazona, todo el que no sea una amazona es un esclavo. En Themis los esclavos son casi exclusivamente varones, una condición que se hereda. Puede haber mujeres esclavas, pero siempre como compensación por daños causados o una deuda, ya que para otros crímenes el castigo es el exilio.
+## Temis
+En la sociedad amazona de **Temis**, todo aquel que no sea una amazona es considerado esclavo. Por ello, los esclavos de Temis son casi exclusivamente varones, cuya condición se transmite de forma hereditaria. Excepcionalmente puede haber mujeres reducidas a servidumbre como compensación por daños graves o deudas impagadas, ya que para el resto de los delitos las amazonas aplican la pena del destierro.
