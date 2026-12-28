@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Mercancías especiales y bienes comerciales"
 sidebar:
   order: 9

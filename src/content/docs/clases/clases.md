@@ -3,7 +3,6 @@ title: "Las clases de personaje"
 sidebar: 
   order: 1.0
 ---
-## Las clases de personaje
 
 En un mundo de héroes legendarios, dioses caprichosos y destinos marcados por las profecías, cada aventurero debe encontrar su lugar entre los mortales y las potencias que gobiernan el cosmos. Los guerreros buscan la gloria en el campo de batalla, los sacerdotes invocan el favor de los dioses y quienes dominan las artes sobrenaturales se adentran en misterios que muchos preferirían dejar olvidados.
 
