@@ -62,7 +62,7 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'clases', collapsed: true } }],
 				},
 				{
-					label: 'Rasgos',
+					label: 'Dotes y Estilos',
 					collapsed: true,
 					items: [{ autogenerate: { directory: 'rasgos', collapsed: true } }],
 				},
