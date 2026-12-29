@@ -1,15 +1,18 @@
 ---
-title: "Realismo descarnado"
+title: Era de Bronce
 updated: 2026-12-28T01:30:00
 sidebar:
   order: 5.0
 ---
+Tilea no es el típico reino medieval de fantasía heroica donde los aventureros descansan cómodamente en posadas fortificadas, compran armaduras de acero en cualquier herrería o exploran mazmorras iluminadas por visión mágica innata. Esta es una tierra de la **Edad de Bronce mítica**, un mundo joven, indómito y gobernado por los caprichos de dioses y titanes, donde la civilización apenas se aferra a unas pocas polis costeras rodeadas de mares traicioneros y tierras salvajes.
+
+Para que las reglas de **D&D 5e (2024)** reflejen el tono épico y exigente de una auténtica odisea clásica —donde cada travesía, cada herida y cada moneda cuentan—, esta campaña introduce varios ajustes fundamentales en el ritmo de descanso, la percepción en la oscuridad y la economía cotidiana.
+
+## Realismo descarnado
 
 En la Edad de Bronce mítica, los viajes entre islas son largos, los mares son traicioneros y el favor de los dioses es tan voluble como el viento. Las grandes gestas de los héroes no se deciden en una sola jornada frenética, sino a lo largo de semanas de travesía, asedios, penurias y sacrificios bajo el sol implacable del océano.
 
 Para reflejar el peso real del desgaste físico y espiritual en esta odisea, nuestra campaña utiliza la regla opcional de **Realismo descarnado**. Aquí, dormir una noche bajo las estrellas o en la cubierta de un trirreme apenas basta para vendar las heridas y recuperar el aliento; sanar el cuerpo y restaurar el poder divino o arcano exige encontrar puerto seguro, acogerse a la ley sagrada de la hospitalidad (_xenia_) y dedicar días enteros al reposo y a las ofrendas.
-
-## Reglas básicas
 
 - **Descanso corto:** Aumenta de 1 hora a **8 horas** (normalmente una noche completa de sueño).
 - **Descanso largo:** Aumenta de 8 horas a **7 días** de tiempo entre aventuras seguro y de baja actividad en un santuario o puerto seguro (como una polis, una aldea amiga o una fortaleza).
@@ -34,6 +37,20 @@ Durante esas 4 horas diarias de vigilia consciente, el elfo puede montar guardia
 ### Objetos, conjuros y rasgos de recuperación diaria
 - **Recarga «al amanecer» o «una vez al día».** Los objetos mágicos, rasgos de clase, rasgos de especie y demás aptitudes que recuperen sus usos o cargas «al amanecer» o «una vez al día» solo se recargan al finalizar un **descanso largo** (es decir, una vez cada 7 días de reposo seguro). Esta regla no afecta a los objetos cuya recarga dependa de un mecanismo específico distinto al paso del tiempo (como absorber energía elemental o cumplir un ritual determinado).
 - **Duración de los conjuros.** La duración de los conjuros no se modifica: un conjuro con duración de 8 o 24 horas sigue expirando al cumplirse ese plazo normal, por lo que no permanece activo durante toda la semana de un descanso largo.
+
+## Reglas de ambientación y entorno
+
+Más allá de la recuperación física y mágica, la supervivencia en una campaña ambientada en la Edad de Bronce mítica exige tener en cuenta dos factores constantes que condicionan cada expedición, al margen de los ciclos de descanso:
+
+### Economía de la Edad de Bronce
+
+A diferencia del estándar medieval de D&D, la economía cotidiana de Tilea se rige por el **patrón plata**, reflejando las realidades comerciales de la Edad de Bronce:
+
+- **La dracma como moneda de referencia.** Los bienes diarios, las armas de bronce, las armaduras y los servicios habituales se tasan en **dracmas de plata (`dr`)** y **óbolos de bronce (`ob`)** en lugar de oro.
+- **El oro y los ritos sagrados.** Las **estáteras de oro (`es`)** se reservan para grandes fortunas, tributos y componentes materiales de conjuros.
+- **Equipo inicial.** Al crear un personaje de nivel 1, la riqueza inicial y los paquetes de equipo se ajustan a esta escala para que los héroes comiencen con recursos austeros.
+
+Consulta el capítulo de [Moneda, comercio y regateo](/wiki-odisea/equipamiento/moneda-comercio-y-regateo/) para ver las equivalencias exactas, las reglas de trueque y las tablas de precios detalladas.
 
 ### La oscuridad y la visión
 Ninguno de los linajes jugables de Thylea posee **Visión en la oscuridad** ni visión en penumbra: todos los mortales dependen de una fuente de luz para percibir su entorno con claridad.
