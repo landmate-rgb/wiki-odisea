@@ -22,7 +22,7 @@ En combate, los aedos de la Danza se mueven como héroes de las viejas leyendas.
 *Desde \<<https://5point5.fandom.com/wiki/College_of_Dance>\>*
 
 ## Colegio del Encanto (Glamour)
-Los aedos del **Colegio del Encanto** son herederos de los misterios de las Musas y de los antiguos espíritus feéricos que habitan los lugares más remotos de Thylea. Sus canciones y poemas están impregnados de una belleza sobrenatural capaz de cautivar incluso a los corazones más endurecidos, mientras que bajo esa apariencia seductora laten emociones profundas y temores ancestrales.
+Los aedos del **Colegio del Encanto** son herederos de los misterios de las Musas y de los antiguos espíritus feéricos que habitan los lugares más remotos de Tilea. Sus canciones y poemas están impregnados de una belleza sobrenatural capaz de cautivar incluso a los corazones más endurecidos, mientras que bajo esa apariencia seductora laten emociones profundas y temores ancestrales.
 
 Las actuaciones de estos aedos despiertan recuerdos de una edad dorada perdida, evocan anhelos olvidados y hacen aflorar sentimientos que muchos creían enterrados para siempre. Su arte puede inspirar amor, admiración o esperanza, pero también inquietud y respeto, recordando a los mortales que la belleza más perfecta suele esconder un poder insondable.
 
@@ -31,7 +31,7 @@ Los maestros de este colegio aprenden a envolver su presencia en un aura casi di
 *Desde \<<https://5point5.fandom.com/wiki/College_of_Glamour>\>*
 
 # Colegio del Saber
-Los aedos del **Colegio del Saber** dedican sus vidas a la búsqueda del conocimiento en todas sus formas. Recorren templos, bibliotecas, ruinas de la Edad Mítica y santuarios olvidados en busca de poemas perdidos, secretos arcanos y relatos que arrojen luz sobre el pasado de Thylea. Creen que toda historia encierra una enseñanza y que incluso la leyenda más humilde puede contener una verdad valiosa.
+Los aedos del **Colegio del Saber** dedican sus vidas a la búsqueda del conocimiento en todas sus formas. Recorren templos, bibliotecas, ruinas de la Edad Mítica y santuarios olvidados en busca de poemas perdidos, secretos arcanos y relatos que arrojen luz sobre el pasado de Tilea. Creen que toda historia encierra una enseñanza y que incluso la leyenda más humilde puede contener una verdad valiosa.
 
 Los miembros de este colegio intercambian conocimientos en ágoras, academias filosóficas y cortes de sabios, donde debaten sobre historia, magia, teología y política. Son eruditos respetados, pero también observadores críticos que emplean su ingenio para descubrir engaños, revelar corrupciones y cuestionar a quienes abusan de su autoridad.
 
@@ -40,7 +40,7 @@ Su dominio de las palabras va más allá de la poesía y la música. Gracias a s
 *Desde \<<https://5point5.fandom.com/wiki/College_of_Lore>\>*
 
 # Colegio del Valor
-Los aedos del **Colegio del Valor** son los herederos de la tradición épica de Thylea. Su misión es preservar la memoria de los grandes héroes y asegurarse de que sus nombres no sean olvidados por el paso de las generaciones. Allí donde se libra una batalla memorable, se derrota a un monstruo legendario o se realiza una hazaña digna de gloria, es probable que un aedo de este colegio esté presente para convertirla en canción.
+Los aedos del **Colegio del Valor** son los herederos de la tradición épica de Tilea. Su misión es preservar la memoria de los grandes héroes y asegurarse de que sus nombres no sean olvidados por el paso de las generaciones. Allí donde se libra una batalla memorable, se derrota a un monstruo legendario o se realiza una hazaña digna de gloria, es probable que un aedo de este colegio esté presente para convertirla en canción.
 
 Estos narradores recorren ciudades, templos y puertos relatando las gestas de campeones antiguos y modernos. Sus epopeyas inspiran a guerreros, marineros y aventureros a buscar su propio lugar en la historia, recordándoles que la verdadera inmortalidad se alcanza mediante actos dignos de ser recordados.
 

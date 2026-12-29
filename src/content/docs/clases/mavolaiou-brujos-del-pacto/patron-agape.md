@@ -16,7 +16,7 @@ _«El amor desafía al tiempo, a la distancia e incluso a la muerte. Allí donde
 
 Tu patrón no es un dios, un titán ni una criatura de otro mundo. Es el espíritu de alguien que te amó de forma tan profunda que ni siquiera la muerte pudo romper el vínculo que compartíais.
 
-En Thylea, las almas de los difuntos emprenden el viaje hacia el reino de los muertos. Algunas quedan atrapadas por el odio, la venganza o los remordimientos, regresando como sombras corrompidas. Otras, mucho más raras, permanecen por una razón diferente: el amor.
+En Tilea, las almas de los difuntos emprenden el viaje hacia el reino de los muertos. Algunas quedan atrapadas por el odio, la venganza o los remordimientos, regresando como sombras corrompidas. Otras, mucho más raras, permanecen por una razón diferente: el amor.
 
 Quizás tu patrón sea un padre que murió para salvarte, un amante perdido durante la Guerra de los Titanes, un camarada caído o un héroe de tu linaje. Sea quien sea, continúa a tu lado, guiándote desde el otro lado del velo y protegiéndote cuando más lo necesitas.
 

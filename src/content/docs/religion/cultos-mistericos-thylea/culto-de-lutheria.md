@@ -10,7 +10,7 @@ _Titana de la Noche, los Sueños, los Secretos y la Muerte_
 
 **Información General**
 
-**Nombre Completo:** Lutheria, Reina de las Sombras, Señora de los Sueños Profundos, Guardiana de los Secretos Enterrados.
+**Nombre Completo:** Luteria, Reina de las Sombras, Señora de los Sueños Profundos, Guardiana de los Secretos Enterrados.
 
 **Tipo de Poder:** Titana.
 
@@ -46,12 +46,12 @@ _Titana de la Noche, los Sueños, los Secretos y la Muerte_
 ## Mito y Teología
 
 **La Naturaleza de la Titana**
-Los Cinco Dioses enseñan cómo vivir. Lutheria enseña cómo aceptar lo inevitable. Sus iniciados afirman que todo mortal vive prisionero de ilusiones:
+Los Cinco Dioses enseñan cómo vivir. Luteria enseña cómo aceptar lo inevitable. Sus iniciados afirman que todo mortal vive prisionero de ilusiones:
 - la ilusión de la inmortalidad;
 - la ilusión del control;
 - la ilusión de la verdad absoluta.
   
-Lutheria invita a contemplar aquello que otros temen mirar.
+Luteria invita a contemplar aquello que otros temen mirar.
 - La muerte.
 - La pérdida.
 - El deseo.
@@ -60,7 +60,7 @@ Lutheria invita a contemplar aquello que otros temen mirar.
 Sus Misterios enseñan que sólo quien acepta estas verdades puede alcanzar auténtica libertad.
 
 **Enseñanzas Fundamentales**
-Los Misterios de Lutheria enseñan:
+Los Misterios de Luteria enseñan:
 1.  Toda vida termina.
 2.  Todo secreto sale finalmente a la luz.
 3.  La verdad suele encontrarse en lugares incómodos.
@@ -69,7 +69,7 @@ Los Misterios de Lutheria enseñan:
 
 **Organización del Culto**
 **Sacerdocio**
-Los servidores de Lutheria suelen ser:
+Los servidores de Luteria suelen ser:
 - intérpretes de sueños;
 - guardianes de tumbas;
 - profetas;
@@ -81,7 +81,7 @@ Los servidores de Lutheria suelen ser:
 A diferencia de otros cultos, la autoridad suele derivar de las revelaciones recibidas más que de una jerarquía formal.
 
 **Lugares Sagrados**
-Los santuarios de Lutheria suelen encontrarse en:
+Los santuarios de Luteria suelen encontrarse en:
 - catacumbas;
 - criptas;
 - jardines funerarios;
@@ -98,7 +98,7 @@ Los santuarios de Lutheria suelen encontrarse en:
 - trances visionarios.
 
 **Mandamientos del Culto**
-Un devoto de Lutheria debe:
+Un devoto de Luteria debe:
 1.  Aceptar la inevitabilidad de la muerte.
 2.  Escuchar los mensajes de los sueños.
 3.  No temer las verdades incómodas.
@@ -106,7 +106,7 @@ Un devoto de Lutheria debe:
 5.  Buscar el conocimiento oculto.
 
 **Tabúes**
-Un devoto de Lutheria nunca debe:
+Un devoto de Luteria nunca debe:
 1.  Negar deliberadamente una verdad conocida.
 2.  Profanar tumbas por codicia.
 3.  Impedir un entierro adecuado.
@@ -164,7 +164,7 @@ Durante la visión se enfrenta a:
 Al despertar debe compartir públicamente una de las revelaciones obtenidas.
 Aquellos que se niegan a hacerlo fracasan en la iniciación.
 
-**Milagros de Lutheria**
+**Milagros de Luteria**
 El iniciado escoge uno de los siguientes.
 
 **Milagro de Poder**
@@ -178,7 +178,7 @@ Además, una vez por descanso largo puedes lanzar **Detectar Magia** sin gastar 
 **Milagro de Protección**
 
 **Serenidad ante la Muerte**
-Lutheria te enseña a contemplar el final sin temor.
+Luteria te enseña a contemplar el final sin temor.
 Obtienes:
 - ventaja en las tiradas de salvación contra Miedo.
 Además, una vez por descanso largo, cuando seas reducido a 0 puntos de golpe, puedes permanecer con 1 punto de golpe en su lugar.
@@ -195,22 +195,22 @@ Puedes cambiar esta habilidad cada día.
 **Rango III: Elegido**
 
 **Piedad 25+**
-Los Elegidos de Lutheria son figuras inquietantes incluso para sus aliados.
+Los Elegidos de Luteria son figuras inquietantes incluso para sus aliados.
 Han contemplado verdades que la mayoría de los mortales jamás conocerán.
 Ejemplos de gestas dignas de este rango:
 - resolver un gran misterio ancestral;
 - derrotar una poderosa entidad no muerta;
-- revelar una conspiración que amenaza Thylea;
+- revelar una conspiración que amenaza Tilea;
 - restaurar un lugar donde el velo entre vida y muerte ha sido roto.
 
 **Bendición del Elegido**
 
 **Heraldo del Velo**
-Lutheria reconoce tu comprensión de los misterios últimos.
+Luteria reconoce tu comprensión de los misterios últimos.
 Obtienes:
 - +1 a Sabiduría o Carisma (máximo 20).
 - Resistencia al daño necrótico.
-Además, una vez por descanso largo puedes invocar el Velo de Lutheria durante 1 minuto.
+Además, una vez por descanso largo puedes invocar el Velo de Luteria durante 1 minuto.
 Mientras permanezca activo:
 - tienes visión en la oscuridad hasta 36 m (o aumentas su alcance en 18 m);
 - tienes ventaja en tiradas de Perspicacia e Investigación;
@@ -218,7 +218,7 @@ Mientras permanezca activo:
 - puedes comunicarte telepáticamente con una criatura visible a 18 m.
 
 **Favores del Culto**
-Los iniciados de Lutheria pueden solicitar:
+Los iniciados de Luteria pueden solicitar:
 - interpretación de presagios;
 - acceso a registros funerarios;
 - ayuda para contactar con espíritus;
@@ -233,18 +233,18 @@ Los Elegidos suelen ser consultados por gobernantes y héroes cuando enfrentan p
 - Espíritus ancestrales.
 
 **Rivales**
-- Vallus.
+- Valus.
 La rivalidad no nace del odio, sino de la diferente forma de alcanzar la verdad:
-- Vallus busca comprender.
-- Lutheria busca revelar.
+- Valus busca comprender.
+- Luteria busca revelar.
 
 **Enemigos Tradicionales**
-- Mytros.
-- Determinadas facciones del culto de Thylea.
+- Mitros.
+- Determinadas facciones del culto de Tilea.
 Especialmente aquellas que niegan los aspectos más oscuros de la existencia.
 
 **Oráculos y Presagios**
-Lutheria se comunica mediante:
+Luteria se comunica mediante:
 - sueños vívidos;
 - cuervos;
 - espejos;

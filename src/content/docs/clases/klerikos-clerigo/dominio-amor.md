@@ -12,7 +12,7 @@ sidebar:
 
 </figure>
 
-El amor es una de las fuerzas más poderosas e impredecibles que gobiernan el destino de los mortales en Thylea. Capaz tanto de reconciliar enemigos y sellar juramentos sagrados como de despertar pasiones devastadoras y celos que derriban reinos, este dominio es venerado por sacerdotes que actúan como consejeros, mediadores, custodios de uniones y maestros del corazón humano.
+El amor es una de las fuerzas más poderosas e impredecibles que gobiernan el destino de los mortales en Tilea. Capaz tanto de reconciliar enemigos y sellar juramentos sagrados como de despertar pasiones devastadoras y celos que derriban reinos, este dominio es venerado por sacerdotes que actúan como consejeros, mediadores, custodios de uniones y maestros del corazón humano.
 
 ## Conjuros del Dominio del Eros
 _Rasgo de nivel 3 del Dominio del Amor_

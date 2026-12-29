@@ -11,7 +11,7 @@ sidebar:
 ![Mujer manipulando hilos de energía](../../resources/d8aba40be715463d8c7a79551a2a800f.webp)
 </figure>
 
-En Thylea, algunos mortales reciben el don de contemplar los hilos invisibles con los que las Moiras tejen el destino. Estos individuos aprenden a reconocer las oportunidades que otros no perciben, a interpretar los presagios y, finalmente, a intervenir en el curso de los acontecimientos.
+En Tilea, algunos mortales reciben el don de contemplar los hilos invisibles con los que las Moiras tejen el destino. Estos individuos aprenden a reconocer las oportunidades que otros no perciben, a interpretar los presagios y, finalmente, a intervenir en el curso de los acontecimientos.
 
 Los **Moirópolos** (conocidos por el pueblo llano como las Manos del Destino) son agentes de esa voluntad misteriosa. Algunos sirven conscientemente a las Moiras, mientras que otros consideran sus dones una bendición o una maldición. Sus capacidades les permiten descubrir secretos ocultos, aprovechar oportunidades aparentemente imposibles y proteger a quienes todavía tienen un papel que desempeñar en el gran tapiz del destino.
 

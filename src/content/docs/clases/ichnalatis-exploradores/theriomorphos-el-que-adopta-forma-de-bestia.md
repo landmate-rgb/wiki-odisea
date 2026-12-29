@@ -6,7 +6,7 @@ sidebar:
   order: 5.0
 ---
 
-_«El lobo conoce el bosque mejor que cualquier rey. El águila contempla más horizontes que cualquier filósofo. Quien aprenda a caminar con ambos comprenderá los secretos de Thylea.» — Taleia la Cambiante, compañera de los primeros Señores de los Dragones_
+_«El lobo conoce el bosque mejor que cualquier rey. El águila contempla más horizontes que cualquier filósofo. Quien aprenda a caminar con ambos comprenderá los secretos de Tilea.» — Taleia la Cambiante, compañera de los primeros Señores de los Dragones_
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
@@ -14,14 +14,14 @@ _«El lobo conoce el bosque mejor que cualquier rey. El águila contempla más h
 
 </figure>
 
-Los **Theriomorphoi** recorren una senda primordial nacida en la Edad de los Titanes. Bendecidos por **Thylea, la Gran Madre**, o instruidos por las ninfas del Bosque Viejo y los sabios centauros, han aprendido a adoptar las formas de las bestias de la tierra, el mar y el cielo para proteger el equilibrio natural del continente.
+Los **Theriomorphoi** recorren una senda primordial nacida en la Edad de los Titanes. Bendecidos por **Tilea, la Gran Madre**, o instruidos por las ninfas del Bosque Viejo y los sabios centauros, han aprendido a adoptar las formas de las bestias de la tierra, el mar y el cielo para proteger el equilibrio natural del continente.
 
 # Rasgos del Theriomorphos
 
 ## Metamorfosis Sagrada
 _Rasgo de nivel 3 del Theriomorphos_
 
-La bendición primordial te permite adoptar las formas de las criaturas de Thylea. Como Acción Adicional, te transformas durante **1 hora** en una forma de Bestia que hayas aprendido (para aprender una nueva forma, debes pasar al menos 1 minuto observando o tocando una Bestia amistosa o indiferente cuyo Valor de Desafío no supere el máximo de tu tabla):
+La bendición primordial te permite adoptar las formas de las criaturas de Tilea. Como Acción Adicional, te transformas durante **1 hora** en una forma de Bestia que hayas aprendido (para aprender una nueva forma, debes pasar al menos 1 minuto observando o tocando una Bestia amistosa o indiferente cuyo Valor de Desafío no supere el máximo de tu tabla):
 
 | Nivel de Explorador | VD Máximo | Restricciones |
 | :---: | :---: | :--- |
@@ -42,7 +42,7 @@ Puedes usar este rasgo una vez por descanso corto o largo, y también puedes rea
 ## Magia Primordial
 _Rasgo de nivel 3 del Theriomorphos_
 
-La magia ancestral de Thylea fluye por tu sangre. Aprendes un **truco de Druida** a tu elección (como _Arte druídica_ o _Guía_), y tienes siempre preparados los conjuros indicados en la tabla al alcanzar los niveles correspondientes (cuentan como conjuros de Explorador para ti y no ocupan espacio en tu límite diario de conjuros preparados):
+La magia ancestral de Tilea fluye por tu sangre. Aprendes un **truco de Druida** a tu elección (como _Arte druídica_ o _Guía_), y tienes siempre preparados los conjuros indicados en la tabla al alcanzar los niveles correspondientes (cuentan como conjuros de Explorador para ti y no ocupan espacio en tu límite diario de conjuros preparados):
 
 | Nivel de Explorador | Conjuros |
 | :---: | :--- |
@@ -63,7 +63,7 @@ Los espíritus de las bestias te reconocen como uno de los suyos y te otorgan es
 ## Formas Exaltadas
 _Rasgo de nivel 11 del Theriomorphos_
 
-La fuerza de las leyendas heroicas de Thylea impregna tus formas animales. Mientras estés transformado mediante _Metamorfosis Sagrada_:
+La fuerza de las leyendas heroicas de Tilea impregna tus formas animales. Mientras estés transformado mediante _Metamorfosis Sagrada_:
 
 - Sumas tu modificador de **Sabiduría** (mínimo +1) a las tiradas de ataque y daño de tus ataques naturales.
 - Una vez por turno, cuando impactes con un ataque natural, infliges **daño adicional** (de fuerza o del mismo tipo que el del ataque) igual a tu **Bonificador por Competencia**.

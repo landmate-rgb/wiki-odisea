@@ -11,7 +11,7 @@ sidebar:
 ![mujer ejerciendo de anfritiona](../../resources/27986f29553b4219a401de324bcc2260.webp)
 </figure>
 
-La _xenia_ (hospitalidad) es una de las leyes más antiguas y sagradas de Thylea. Ofrecer alimento, refugio y protección a un viajero constituye un deber inviolable que vincula tanto al anfitrión como al huésped ante la mirada de los dioses.
+La _xenia_ (hospitalidad) es una de las leyes más antiguas y sagradas de Tilea. Ofrecer alimento, refugio y protección a un viajero constituye un deber inviolable que vincula tanto al anfitrión como al huésped ante la mirada de los dioses.
 
 Los clérigos del **Dominio de Xenia** protegen los hogares, bendicen las mesas y amparan a los viajeros, pero también actúan como implacables ejecutores del castigo divino contra quienes traicionan la hospitalidad recibida o derraman sangre bajo un techo sagrado.
 

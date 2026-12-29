@@ -11,7 +11,7 @@ sidebar:
 
 </figure>
 
-Los alsófilakes del **Círculo de las Metamorfosis** conocen los secretos más profundos de la transformación de los seres vivos. Para ellos, la forma de una criatura no es una condición inmutable, sino una manifestación transitoria de su naturaleza, susceptible de ser alterada mediante los poderes primordiales que gobiernan Thylea.
+Los alsófilakes del **Círculo de las Metamorfosis** conocen los secretos más profundos de la transformación de los seres vivos. Para ellos, la forma de una criatura no es una condición inmutable, sino una manifestación transitoria de su naturaleza, susceptible de ser alterada mediante los poderes primordiales que gobiernan Tilea.
 
 Capaces tanto de otorgar a sus compañeros la agilidad o ferocidad de las bestias como de castigar a sus enemigos imponiéndoles formas animales, habitan bosques ancestrales, valles inaccesibles e islas envueltas en brumas, inspirando veneración y temor a partes iguales en las polis.
 

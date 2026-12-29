@@ -13,9 +13,9 @@ sidebar:
 
 Los druidas del **Círculo de la Abundancia** veneran la fuerza generadora de la naturaleza, aquella que hace germinar las semillas, madurar los frutos y traer nuevas vidas al mundo. Para ellos, la fertilidad de la tierra y la prosperidad de sus habitantes forman parte de un mismo orden sagrado, sostenido por los ciclos eternos de nacimiento, crecimiento, muerte y renovación.
 
-Muy respetados en las comunidades agrícolas y pastoriles de Thylea, ejercen como guardianes de los campos, protectores de los rebaños, herbolarios y consejeros. Sus bendiciones favorecen las cosechas, alivian las enfermedades y aseguran la continuidad de la vida, mientras que su cólera puede manifestarse en forma de espinos, plagas y tierras estériles.
+Muy respetados en las comunidades agrícolas y pastoriles de Tilea, ejercen como guardianes de los campos, protectores de los rebaños, herbolarios y consejeros. Sus bendiciones favorecen las cosechas, alivian las enfermedades y aseguran la continuidad de la vida, mientras que su cólera puede manifestarse en forma de espinos, plagas y tierras estériles.
 
-En Thylea, la mayoría de los miembros de este círculo veneran a **Thylea, la Gran Madre**, considerándola la fuente primordial de toda fertilidad y vida sobre el continente, y presiden antiguos cultos mistéricos que celebran la muerte y el renacimiento de la vegetación durante cada cambio de estación.
+En Tilea, la mayoría de los miembros de este círculo veneran a **Tilea, la Gran Madre**, considerándola la fuente primordial de toda fertilidad y vida sobre el continente, y presiden antiguos cultos mistéricos que celebran la muerte y el renacimiento de la vegetación durante cada cambio de estación.
 
 ## Conjuros del Círculo
 _Rasgo de nivel 3 del Círculo de la Abundancia_

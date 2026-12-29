@@ -12,7 +12,7 @@ sidebar:
 
 </figure>
 
-Los paladines que prestan este juramento siguen el ejemplo de Minos, Radamantis y Éaco, los legendarios jueces de los muertos en Thylea. Elegidos para custodiar la _diké_ —la justicia divina que sostiene el orden del cosmos—, actúan como jueces, magistrados y ejecutores de los veredictos sagrados.
+Los paladines que prestan este juramento siguen el ejemplo de Minos, Radamantis y Éaco, los legendarios jueces de los muertos en Tilea. Elegidos para custodiar la _diké_ —la justicia divina que sostiene el orden del cosmos—, actúan como jueces, magistrados y ejecutores de los veredictos sagrados.
 
 Para ellos, la verdadera autoridad nace de discernir la verdad antes de condenar, pero una vez pronunciado un veredicto justo, lo ejecutan con la rapidez e inevitabilidad del rayo celestial.
 

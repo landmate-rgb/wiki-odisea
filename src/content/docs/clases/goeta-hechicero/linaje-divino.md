@@ -10,15 +10,15 @@ sidebar:
 
 </figure>
 
-Tu magia brota de la sangre divina que corre por tus venas. En Tilea, los Cinco Dioses —Mitros, Pitor, Valus, Volkan y Kira— caminaron entre los mortales y fundaron las grandes estirpes nobles de las polis. Como descendiente lejano de estas deidades, canalizas el eco de su poder primordial para alterar el tejido mismo de la magia.
+Tu magia brota de la sangre divina que corre por tus venas. En Tilea, los Cinco Dioses —Mitros, Pitor, Valus, Volkán y Kira— caminaron entre los mortales y fundaron las grandes estirpes nobles de las polis. Como descendiente lejano de estas deidades, canalizas el eco de su poder primordial para alterar el tejido mismo de la magia.
 
 #### Nivel 3: Ancestro Divino
 
-Elige el dominio cósmico asociado a tu ancestro divino en la siguiente tabla: **Orden** (Mitros o Valus), **Heroísmo** (Pitor o Volkan), **Pasión** (Kira) o **Sombras** (cultos antiguos o deidades olvidadas).
+Elige el dominio cósmico asociado a tu ancestro divino en la siguiente tabla: **Orden** (Mitros o Valus), **Heroísmo** (Pitor o Volkán), **Pasión** (Kira) o **Sombras** (cultos antiguos o deidades olvidadas).
 
 Aprendes los conjuros adicionales que se indican en la tabla cuando alcanzas los niveles de hechicero correspondientes. Estos conjuros siempre están preparados para ti y no cuentan para el número máximo de conjuros que puedes preparar. Además, puedes lanzar cada uno de estos conjuros una vez sin gastar un espacio de conjuro y recuperas la capacidad de hacerlo al terminar un descanso corto o largo.
 
-|**Nivel de Goeta**|**Orden (Mitros / Valus)**|**Heroísmo (Pitor / Volkan)**|**Pasión (Kira)**|**Sombras (Deidades Antiguas)**|
+|**Nivel de Goeta**|**Orden (Mitros / Valus)**|**Heroísmo (Pitor / Volkán)**|**Pasión (Kira)**|**Sombras (Deidades Antiguas)**|
 |:----------------:|--------------------------|-----------------------------|-----------------|--------------------------------|
 |**3.º**|_Auxilio_ (_Aid_), _Bendición_ (_Bless_), _Orden imperiosa_ (_Command_), _Saeta guía_ (_Guiding Bolt_)|_Palabra de curación_ (_Healing Word_), _Restablecimiento menor_ (_Lesser Restoration_), _Calentar metal_ (_Heat Metal_), _Arma mágica_ (_Magic Weapon_)|_Hechizar persona_ (_Charm Person_), _Disfrazarse_ (_Disguise Self_), _Corona de locura_ (_Crown of Madness_), _Risa horrible de Tasha_ (_Tasha's Hideous Laughter_)|_Rayo nauseabundo_ (_Ray of Sickness_), _Rayo de bruja_ (_Witch Bolt_), _Ceguera/sordera_ (_Blindness/Deafness_), _Oscuridad_ (_Darkness_)|
 |**5.º**|_Disipar magia_ (_Dispel Magic_), _Ralentizar_ (_Slow_)|_Palabra de curación en masa_ (_Mass Healing Word_), _Revivir_ (_Revivify_)|_Patrón hipnótico_ (_Hypnotic Pattern_), _Fingir muerte_ (_Feign Death_)|_Animar muertos_ (_Animate Dead_), _Toque vampírico_ (_Vampiric Touch_)|

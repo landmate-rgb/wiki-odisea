@@ -14,7 +14,7 @@ _«Observa el sendero, escucha el viento y vigila a tus compañeras. La bestia s
 
 </figure>
 
-Las **Agrophýlakes** son las guardianas de las tierras salvajes de la isla de Temis y las fronteras indómitas de Thylea. Patrullan bosques, colinas y costas vigilando contra monstruos e invasores, transmitiendo sus secretos de maestra a discípula.
+Las **Agrophýlakes** son las guardianas de las tierras salvajes de la isla de Temis y las fronteras indómitas de Tilea. Patrullan bosques, colinas y costas vigilando contra monstruos e invasores, transmitiendo sus secretos de maestra a discípula.
 
 Dotadas de una percepción agudísima y una puntería letal, leen el campo de batalla como un sendero de caza para interceptar cualquier amenaza antes de que alcance a quienes están bajo su custodia.
 

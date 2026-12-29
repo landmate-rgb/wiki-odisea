@@ -13,7 +13,7 @@ sidebar:
 
 _«He visto a hombres desafiar a titanes y sobrevivir. He visto a héroes desafiar a los dioses y prosperar. Pero nada inspira más terror que un órgilo en plena furia, pues no lucha solo: tras él marchan los condenados del Tártaro.» — Aetos el Errante, cronista de las Guerras del Juramento_
 
-Los bárbaros que siguen la **Senda de los Órgilos** establecen un vínculo con las almas condenadas a los Campos de Tártaro, la región más sombría del Inframundo de Thylea, más allá de los dominios de Lutheria. Allí sufren quienes en vida se dejaron arrastrar por la ira, la crueldad y la violencia desenfrenada.
+Los bárbaros que siguen la **Senda de los Órgilos** establecen un vínculo con las almas condenadas a los Campos de Tártaro, la región más sombría del Inframundo de Tilea, más allá de los dominios de Luteria. Allí sufren quienes en vida se dejaron arrastrar por la ira, la crueldad y la violencia desenfrenada.
 
 Lejos de rehuir a estos espectros atormentados, los órgilos canalizan su furia interminable. Cuando entran en cólera, los lamentos de los condenados resuenan en su espíritu y sombras espectrales se aferran a sus armas, transformando el resentimiento eterno de los muertos en un arma devastadora contra los enemigos de los vivos.
 

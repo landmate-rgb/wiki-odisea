@@ -6,7 +6,7 @@ sidebar:
   order: 3.0
 ---
 
-_«Quien sólo ha visto un mar en calma no es marinero; quien ha visto la ira de Sydon y aún navega es un Argonauta.» — Capitán Phokos de Mytros_
+_«Quien sólo ha visto un mar en calma no es marinero; quien ha visto la ira de Sidón y aún navega es un Argonauta.» — Capitán Phokos de Mytros_
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
@@ -14,9 +14,9 @@ _«Quien sólo ha visto un mar en calma no es marinero; quien ha visto la ira de
 
 </figure>
 
-El mar es una de las regiones más peligrosas de Thylea. Sus aguas albergan monstruos ancestrales, depredadores gigantescos y horrores olvidados que acechan bajo las olas. Quienes se ganan la vida navegando por el Mar Olvidado deben aprender rápidamente a combatir o perecer.
+El mar es una de las regiones más peligrosas de Tilea. Sus aguas albergan monstruos ancestrales, depredadores gigantescos y horrores olvidados que acechan bajo las olas. Quienes se ganan la vida navegando por el Mar Olvidado deben aprender rápidamente a combatir o perecer.
 
-Los **Argonautas** son mucho más que simples marineros. Son guerreros experimentados que han aprendido a luchar tanto sobre la cubierta de una nave como bajo las aguas. Han sobrevivido a tormentas, naufragios y enfrentamientos contra algunas de las criaturas más temibles de Thylea, desarrollando habilidades que les permiten enfrentarse a amenazas que otros considerarían imposibles.
+Los **Argonautas** son mucho más que simples marineros. Son guerreros experimentados que han aprendido a luchar tanto sobre la cubierta de una nave como bajo las aguas. Han sobrevivido a tormentas, naufragios y enfrentamientos contra algunas de las criaturas más temibles de Tilea, desarrollando habilidades que les permiten enfrentarse a amenazas que otros considerarían imposibles.
 
 Muchos Argonautas comenzaron su carrera como miembros de la tripulación de trirremes, cazadores de monstruos o guardias embarcados. Tras años de aventuras y peligros, se han convertido en combatientes legendarios, capaces de desafiar a los terrores del mar y vivir para relatar sus hazañas.
 
@@ -38,12 +38,12 @@ Tu cuerpo está adaptado al combate sobre las olas y bajo ellas:
 ## Vínculo con el mar
 _Rasgo de nivel 7 del Argonauta_
 
-La magia de las mareas de Thylea impregna tu ser. Puedes **respirar tanto aire como agua**, y tu **Velocidad de nado** pasa a ser igual al doble de tu Velocidad terrestre. Además, ni tú ni una embarcación que pilotes podéis perderos por medios no mágicos.
+La magia de las mareas de Tilea impregna tu ser. Puedes **respirar tanto aire como agua**, y tu **Velocidad de nado** pasa a ser igual al doble de tu Velocidad terrestre. Además, ni tú ni una embarcación que pilotes podéis perderos por medios no mágicos.
 
 ## Temple ante la tempestad
 _Rasgo de nivel 10 del Argonauta_
 
-Años desafiando las galernas de Sydon han endurecido tu cuerpo frente a la furia del cielo y el mar. Obtienes **resistencia al daño de frío, relámpago y trueno**, y tienes Ventaja en las tiradas de salvación para evitar o poner fin al estado de **Derribado**.
+Años desafiando las galernas de Sidón han endurecido tu cuerpo frente a la furia del cielo y el mar. Obtienes **resistencia al daño de frío, relámpago y trueno**, y tienes Ventaja en las tiradas de salvación para evitar o poner fin al estado de **Derribado**.
 
 ## Presencia del capitán
 _Rasgo de nivel 15 del Argonauta_

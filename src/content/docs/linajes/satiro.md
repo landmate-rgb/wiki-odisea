@@ -10,7 +10,7 @@ created: 2023-10-03T21:18:47
 
 </figure>
 
-Los sátiros son una especie de criaturas feéricas profundamente vinculadas a **La Gran Hylea** y a los santuarios silvestres de Thylea. A diferencia de los centauros, no mantienen una hostilidad abierta hacia las polis colonizadoras y suelen verse en aldeas, puertos y en la gran ciudad de Mytros, atraídos por el vino, los festines y, por encima de todo, la música. Sin embargo, los ciudadanos suelen mirarlos con recelo debido a las innumerables historias sobre sátiros que seducen o corrompen tanto a jóvenes como a ancianos.
+Los sátiros son una especie de criaturas feéricas profundamente vinculadas a **La Gran Hylea** y a los santuarios silvestres de Tilea. A diferencia de los centauros, no mantienen una hostilidad abierta hacia las polis colonizadoras y suelen verse en aldeas, puertos y en la gran ciudad de Mitros, atraídos por el vino, los festines y, por encima de todo, la música. Sin embargo, los ciudadanos suelen mirarlos con recelo debido a las innumerables historias sobre sátiros que seducen o corrompen tanto a jóvenes como a ancianos.
 
 ## Hombres Cabra
 Los sátiros poseen el tren inferior de una cabra y el torso de un elfo, coronado por un par de cuernos caprinos que varían desde pequeños pitones hasta grandes astas curvadas. Su cabello y el vello de su cuerpo pueden ser castaños, negros, rubios, rojizos, grises o blancos, y su tez abarca desde tonos oscuros hasta una palidez marcada.
@@ -19,7 +19,7 @@ Los sátiros poseen el tren inferior de una cabra y el torso de un elfo, coronad
 Sintonizados con sus emociones hasta un extremo que desconcierta a otros mortales, los sátiros desean experimentar cada sensación —alegría, furia, melancolía o deseo— y rehúyen únicamente el aburrimiento. Veneran la danza, el vino y los placeres sensuales, y son capaces de recorrer medio continente solo para escuchar una canción desconocida, un instrumento nuevo o un poema épico.
 
 ## Nombres de Sátiros
-Los sátiros eligen nombres inspirados en las antiguas leyendas de Thylea y en los espíritus primordiales de **La Gran Hylea**.
+Los sátiros eligen nombres inspirados en las antiguas leyendas de Tilea y en los espíritus primordiales de **La Gran Hylea**.
 
 - **Nombres masculinos:** Adrastos, Brontes, Castor, Céfalo, Eolo, Glaucus, Helios, Kreios, Lico, Melanthios, Okeanos, Proteo, Yaco.
 - **Nombres femeninos:** Acantha, Armonía, Astraea, Briseida, Clio, Erato, Febe, Fedra, Ianthe, Jocasta, Melete, Selene, Tetis.

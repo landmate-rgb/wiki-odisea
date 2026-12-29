@@ -5,7 +5,7 @@ sidebar:
   order: 4.0
 ---
 
-En Thylea, la relación entre los mortales y las divinidades no se limita a la veneración pública ni al cumplimiento de los ritos cívicos. Quienes han sido iniciados en los **misterios sagrados** establecen un vínculo más profundo con las potencias divinas, un lazo que exige devoción, observancia y fidelidad a las enseñanzas de su culto.
+En Tilea, la relación entre los mortales y las divinidades no se limita a la veneración pública ni al cumplimiento de los ritos cívicos. Quienes han sido iniciados en los **misterios sagrados** establecen un vínculo más profundo con las potencias divinas, un lazo que exige devoción, observancia y fidelidad a las enseñanzas de su culto.
 
 Cada personaje iniciado en un culto mistérico posee una **puntuación de Piedad** (que comienza habitualmente en **1** al ser iniciado), la cual mide la intensidad de su vínculo espiritual con los misterios en los que ha sido admitido y el grado en que sus actos honran los preceptos de su tradición religiosa.
 

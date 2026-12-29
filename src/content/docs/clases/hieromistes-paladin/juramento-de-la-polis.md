@@ -16,7 +16,7 @@ Los paladines que prestan el **Juramento de la Polis** son devotos guardianes de
 ### Principios del Juramento
 - **El Muro de los Mortales.** La polis no son sus piedras, sino sus ciudadanos; mi escudo protegerá a los indefensos ante la tiranía de los Titanes y las bestias salvajes.
 - **La Lanza de la Ley.** El orden y la justicia nos separan de la barbarie; defenderé las leyes justas y la herencia de los Cinco Dioses frente a la anarquía.
-- **Unidad ante el Destino.** Fomentaré la concordia entre todos los pueblos de Thylea —humanos, elfos y razas nativas por igual—, pues solo unidos prevaleceremos.
+- **Unidad ante el Destino.** Fomentaré la concordia entre todos los pueblos de Tilea —humanos, elfos y razas nativas por igual—, pues solo unidos prevaleceremos.
 - **El Sacrificio del Guardián.** Si la ciudad debe resistir, seré la primera piedra de la muralla y el último en retirarme.
 
 ## Conjuros del Juramento

@@ -14,7 +14,7 @@ _«De la sangre derramada de Kentimane nacieron horrores innumerables. Ninguno m
 
 </figure>
 
-Has sellado un pacto con Escila, la terrorífica hija de Kentimane, el Primordial del océano. Desde una guarida oculta en las profundidades de Thylea, esta monstruosa criatura contempla el mundo a través de los ojos de sus servidores y extiende su influencia allí donde las aguas son oscuras y traicioneras.
+Has sellado un pacto con Escila, la terrorífica hija de Kentimane, el Primordial del océano. Desde una guarida oculta en las profundidades de Tilea, esta monstruosa criatura contempla el mundo a través de los ojos de sus servidores y extiende su influencia allí donde las aguas son oscuras y traicioneras.
 
 Los brujos de Escila actúan como sus exploradores, espías y heraldos. Recorren costas olvidadas, observan los movimientos de héroes y tiranos, y descubren secretos que ni siquiera los dioses conocen. A cambio de su servicio, Escila les concede una pequeña parte de su naturaleza depredadora y del poder ancestral heredado de Kentimane.
 

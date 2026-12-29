@@ -6,7 +6,7 @@ sidebar:
   order: 2.5
 ---
 
-Los nombres de los pueblos de Thylea siguen una tradición de inspiración helénica. El nombre propio, la ascendencia y el linaje forman parte de la identidad de cada individuo. Para sus habitantes, un nombre no es una simple forma de identificación: recuerda sus orígenes, honra a sus antepasados y, en ocasiones, anuncia el destino que le espera.
+Los nombres de los pueblos de Tilea siguen una tradición de inspiración helénica. El nombre propio, la ascendencia y el linaje forman parte de la identidad de cada individuo. Para sus habitantes, un nombre no es una simple forma de identificación: recuerda sus orígenes, honra a sus antepasados y, en ocasiones, anuncia el destino que le espera.
 
 ## El nombre de nacimiento
 
@@ -28,7 +28,7 @@ Ejemplos: Kyra, Timandra, Callianeira, Asteria, Thaleia, Helena, Damara, Valliss
 
 ## La descendencia
 
-En Thylea, la ascendencia forma parte de la identidad de una persona. Es habitual mencionar a los progenitores al presentarse, especialmente entre nobles y ciudadanos de cierta posición.
+En Tilea, la ascendencia forma parte de la identidad de una persona. Es habitual mencionar a los progenitores al presentarse, especialmente entre nobles y ciudadanos de cierta posición.
 
 El nombre de descendencia puede incorporarse al nombre propio mediante una terminación que identifica al descendiente:
 
@@ -110,4 +110,4 @@ No es necesario utilizar siempre todos los elementos. La forma de presentarse de
 
 - **En una presentación heroica:** «Soy Theron Nestorides, del Linaje de Aetor, llamado Rompetormentas, vencedor del León de Arkelon».
 
-Los nombres pueden variar entre pueblos y familias. Estas pautas son una referencia para crear nombres coherentes con las tradiciones de Thylea, no reglas estrictas que deban cumplirse en todos los casos.
+Los nombres pueden variar entre pueblos y familias. Estas pautas son una referencia para crear nombres coherentes con las tradiciones de Tilea, no reglas estrictas que deban cumplirse en todos los casos.

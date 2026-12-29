@@ -10,9 +10,9 @@ created: 2023-10-03T21:19:33
 
 </figure>
 
-En un mundo donde dioses, titanes y mortales entrelazan sus destinos, la unión entre la sangre élfica y la humana forma parte del paisaje cotidiano de Thylea. Los **hemixotika** son recibidos con naturalidad tanto en las polis humanas como entre los clanes *xotiká*, por lo que rara vez forman comunidades aisladas y prefieren integrarse allá donde encuentran mayores oportunidades.
+En un mundo donde dioses, titanes y mortales entrelazan sus destinos, la unión entre la sangre élfica y la humana forma parte del paisaje cotidiano de Tilea. Los **hemixotika** son recibidos con naturalidad tanto en las polis humanas como entre los clanes *xotiká*, por lo que rara vez forman comunidades aisladas y prefieren integrarse allá donde encuentran mayores oportunidades.
 
-Según las tragedias y epopeyas que aún se representan en los anfiteatros de Thylea, el primer semielfo nació del romance prohibido entre la mítica reina élfica **Oreya** y un cazador mortal, un legado que inspira a muchos hemixotika a caminar con soltura entre dos mundos.
+Según las tragedias y epopeyas que aún se representan en los anfiteatros de Tilea, el primer semielfo nació del romance prohibido entre la mítica reina élfica **Oreya** y un cazador mortal, un legado que inspira a muchos hemixotika a caminar con soltura entre dos mundos.
 
 ## Rasgos de Especie
 

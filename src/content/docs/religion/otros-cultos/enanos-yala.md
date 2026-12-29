@@ -19,11 +19,11 @@ sidebar:
 ## La Leyenda de Yala
 Las tradiciones de los enanos de campo cuentan que, en los albores de la historia, cuando todos los clanes habitaban aún las profundidades de Kor Erebos, una joven artesana llamada Yala contempló las fértiles colinas que rodeaban la montaña sagrada y vislumbró un futuro distinto para su pueblo.
 
-Mientras los demás admiraban el fuego, el metal y la piedra de las profundidades, Yala descubrió que también existía belleza en las viñas, en los olivares y en las ciudades que algún día se alzarían bajo el cielo de Thylea.
+Mientras los demás admiraban el fuego, el metal y la piedra de las profundidades, Yala descubrió que también existía belleza en las viñas, en los olivares y en las ciudades que algún día se alzarían bajo el cielo de Tilea.
 
 Durante años recorrió el continente, estudiando los secretos de la agricultura, la arquitectura y la construcción. Cuando regresó a Kor Erebos reunió a aquellos que compartían su visión y los condujo fuera de la montaña para fundar nuevas comunidades entre las colinas y los valles fértiles.
 
-Para los enanos de campo, Yala es la mayor heroína de su pueblo. Para muchos enanos de volcán, fue una visionaria cuya sabiduría rayó peligrosamente la imprudencia. Sin embargo, incluso sus detractores admiten que sin ella gran parte de la riqueza y prosperidad de Thylea jamás habría existido.
+Para los enanos de campo, Yala es la mayor heroína de su pueblo. Para muchos enanos de volcán, fue una visionaria cuya sabiduría rayó peligrosamente la imprudencia. Sin embargo, incluso sus detractores admiten que sin ella gran parte de la riqueza y prosperidad de Tilea jamás habría existido.
 
 ## Filosofía del Culto
 Las enseñanzas atribuidas a Yala se resumen en tres virtudes fundamentales.
@@ -40,7 +40,7 @@ La naturaleza no debe ser sometida, sino comprendida. Un muro debe seguir la for
 ### Los Sacerdotes de Yala
 Los sacerdotes de Yala son conocidos como **Constructores Sagrados**, **Guardianes de la Primera Piedra** o simplemente **Maestros del Camino de Yala**.
 
-A diferencia de otros sacerdocios de Thylea, rara vez se aíslan en templos monumentales. Es más frecuente encontrarlos supervisando la construcción de puentes, bendiciendo viñedos, diseñando acueductos o mediando en disputas entre familias y comunidades.
+A diferencia de otros sacerdocios de Tilea, rara vez se aíslan en templos monumentales. Es más frecuente encontrarlos supervisando la construcción de puentes, bendiciendo viñedos, diseñando acueductos o mediando en disputas entre familias y comunidades.
 
 Sus templos suelen consistir en patios abiertos rodeados de olivos, fuentes públicas o edificios comunales construidos según las proporciones tradicionales enseñadas por la heroína.
 
@@ -54,7 +54,7 @@ Sin embargo, sus sacerdotes obran milagros. Sus plegarias curan heridas. Sus ben
 Algunos creen que la fuerza de la devoción colectiva de innumerables generaciones ha convertido sus enseñanzas en una fuente de poder espiritual.
 Otros sostienen que los espíritus de los ancestros responden a las plegarias pronunciadas en su nombre.
 
-Algunos filósofos afirman que Yala descubrió secretos olvidados sobre la propia Thylea y enseñó a sus seguidores a canalizar esa energía. Los sacerdotes más humildes suelen responder simplemente: «No conocemos el origen de los dones. Sólo sabemos que Yala nos mostró el camino para encontrarlos.»
+Algunos filósofos afirman que Yala descubrió secretos olvidados sobre la propia Tilea y enseñó a sus seguidores a canalizar esa energía. Los sacerdotes más humildes suelen responder simplemente: «No conocemos el origen de los dones. Sólo sabemos que Yala nos mostró el camino para encontrarlos.»
 
 La Iglesia de Yala no considera necesario resolver el misterio. Para sus fieles, la verdad de una enseñanza se demuestra por los frutos que produce.
 

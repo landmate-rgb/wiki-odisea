@@ -12,7 +12,7 @@ sidebar:
     
 </figure>
 
-Los alsófilakes del **Círculo de la Hierosía** custodian los ritos más antiguos de Thylea, nacidos cuando los mortales todavía no habían levantado sus primeras ciudades y los dioses caminaban libremente por el mundo. Para estos guardianes de la tradición, la naturaleza constituye la manifestación visible de un orden sagrado regido por leyes inmutables de nacimiento, sacrificio y renovación.
+Los alsófilakes del **Círculo de la Hierosía** custodian los ritos más antiguos de Tilea, nacidos cuando los mortales todavía no habían levantado sus primeras ciudades y los dioses caminaban libremente por el mundo. Para estos guardianes de la tradición, la naturaleza constituye la manifestación visible de un orden sagrado regido por leyes inmutables de nacimiento, sacrificio y renovación.
 
 Conocidos como Guardianes de los Ritos Antiguos, presiden piras sacrificiales en solsticios y equinoccios, interpretan los astros, consagran recintos sagrados (_témenos_) y emplean ramas de laurel purificadas para canalizar las bendiciones de las potencias primordiales.
 

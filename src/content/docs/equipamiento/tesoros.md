@@ -1,10 +1,10 @@
-﻿---
+---
 title: "Tesoros"
 sidebar:
   order: 11
 ---
 
-En Thylea, los tesoros no suelen consistir únicamente en monedas. Joyas, objetos de metal precioso, cerámicas decoradas, armas, armaduras, obras artesanales y mercancías exóticas pueden tener tanto o más valor que un cofre lleno de dinero.
+En Tilea, los tesoros no suelen consistir únicamente en monedas. Joyas, objetos de metal precioso, cerámicas decoradas, armas, armaduras, obras artesanales y mercancías exóticas pueden tener tanto o más valor que un cofre lleno de dinero.
 
 Los tesoros pueden proceder de tumbas antiguas, santuarios, palacios, naufragios, ciudades abandonadas o botines de guerra. Su valor depende de los materiales, la calidad de fabricación, su conservación y, en ocasiones, de su historia o procedencia.
 
@@ -97,7 +97,7 @@ Los mapas antiguos pueden señalar tesoros ocultos, rutas marítimas poco conoci
 
 ### Mercancías raras
 
-Algunos productos comunes en otras regiones pueden ser extraordinariamente valiosos en Thylea. El estaño, el vidrio, las especias, los perfumes, los aceites aromáticos, los tintes exóticos y el marfil son ejemplos de mercancías cuyo precio puede aumentar por su escasez o procedencia.
+Algunos productos comunes en otras regiones pueden ser extraordinariamente valiosos en Tilea. El estaño, el vidrio, las especias, los perfumes, los aceites aromáticos, los tintes exóticos y el marfil son ejemplos de mercancías cuyo precio puede aumentar por su escasez o procedencia.
 
 Para determinar su valor se pueden utilizar como referencia los precios del capítulo 9. La distancia, la disponibilidad y la demanda local pueden modificar el precio de venta.
 

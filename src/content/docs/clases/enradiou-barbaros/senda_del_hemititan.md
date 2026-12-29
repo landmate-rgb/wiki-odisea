@@ -14,7 +14,7 @@ sidebar:
 
 Algunas personas nacen con una fuerza aparentemente imposible, exhibiendo una musculatura colosal incluso antes de aprender a hablar o caminar. Quienes portan este don —considerado por muchos una bendición de los antiguos titanes y temido por otros— saben que la verdadera medida de un héroe reside en su poder físico para aplastar a los monstruos y proteger a los suyos.
 
-Saboreas cada oportunidad de demostrar tu fuerza sobrehumana tanto en el campo de batalla como en las competiciones atléticas de Thylea, ejecutando proezas titánicas que dejan a tus adversarios abrumados.
+Saboreas cada oportunidad de demostrar tu fuerza sobrehumana tanto en el campo de batalla como en las competiciones atléticas de Tilea, ejecutando proezas titánicas que dejan a tus adversarios abrumados.
 
 ## Luchador Precoz
 _Rasgo de nivel 3 de la Senda del Hemititán_
@@ -30,7 +30,7 @@ _Rasgo de nivel 6 de la Senda del Hemititán_
 
 Canalizas tu fuerza descomunal para tensar los arcos más pesados y lanzar proyectiles devastadores:
 
-- **Tensión titánica.** Puedes usar tu modificador de **Fuerza** en lugar de Destreza para cumplir los requisitos de propiedad _Pesada_, así como para las tiradas de ataque y daño con **arcos** (incluido el _Arco compuesto de cuerno_ de Thylea). Mientras estés en **Furia**, añades tu bonificador de daño de Furia a las tiradas de daño realizadas con arcos (además de con armas cuerpo a cuerpo y arrojadizas).
+- **Tensión titánica.** Puedes usar tu modificador de **Fuerza** en lugar de Destreza para cumplir los requisitos de propiedad _Pesada_, así como para las tiradas de ataque y daño con **arcos** (incluido el _Arco compuesto de cuerno_ de Tilea). Mientras estés en **Furia**, añades tu bonificador de daño de Furia a las tiradas de daño realizadas con arcos (además de con armas cuerpo a cuerpo y arrojadizas).
 - **Disparo atronador.** Cuando realizas un ataque con un arma a distancia o arrojadiza, puedes imbuir el proyectil con el efecto del conjuro _Ola atronadora_ (_Thunderwave_) a nivel 1, centrado en el punto o criatura donde impacte (CD = `8 + tu Bonificador por Competencia + tu modificador de Fuerza`). Una vez usado este efecto, no puedes volver a emplearlo hasta que completes un descanso corto o largo.
 
 ## Ira Divina

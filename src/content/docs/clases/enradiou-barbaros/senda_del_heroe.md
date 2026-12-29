@@ -12,7 +12,7 @@ sidebar:
 
 </figure>
 
-El camino del héroe es un viaje hacia la leyenda, en el que el enradiou busca la gloria y el _kleos_ a través de hazañas de audacia y fuerza hercúlea. Tus proezas y tu reputación despiertan el coraje en los corazones de tus compañeros y de aquellos a quienes defiendes en Thylea.
+El camino del héroe es un viaje hacia la leyenda, en el que el enradiou busca la gloria y el _kleos_ a través de hazañas de audacia y fuerza hercúlea. Tus proezas y tu reputación despiertan el coraje en los corazones de tus compañeros y de aquellos a quienes defiendes en Tilea.
 
 ## Presencia Heroica
 _Rasgo de nivel 3 de la Senda del Héroe_

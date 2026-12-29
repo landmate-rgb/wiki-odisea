@@ -10,7 +10,7 @@ created: 2023-10-03T21:16:19
 
 </figure>
 
-Hace más de mil años, una tribu humana llegó a las colinas del sur de la península de Aresia y fundó la ciudad de Minos. Al encontrar la tierra demasiado dura para labrarla, domesticaron un magnífico toro capaz de arar sin descanso y acabaron venerándolo como dios de la cosecha. Enfurecido por su insolencia, el titán Sydon los maldijo transformándolos en seres con cabeza de toro y atándolos a arados que excavaron un profundo desfiladero laberíntico. Con los siglos, los minotauros aceptaron su existencia como voluntad de las Moiras, forjando comunidades agrícolas y pesqueras o buscando gloria como guerreros.
+Hace más de mil años, una tribu humana llegó a las colinas del sur de la península de Aresia y fundó la ciudad de Minos. Al encontrar la tierra demasiado dura para labrarla, domesticaron un magnífico toro capaz de arar sin descanso y acabaron venerándolo como dios de la cosecha. Enfurecido por su insolencia, el titán Sidón los maldijo transformándolos en seres con cabeza de toro y atándolos a arados que excavaron un profundo desfiladero laberíntico. Con los siglos, los minotauros aceptaron su existencia como voluntad de las Moiras, forjando comunidades agrícolas y pesqueras o buscando gloria como guerreros.
 
 ## Toros Guerreros
 Los minotauros poseen una fuerza descomunal, pues la maldición infunde en sus músculos el vigor incansable de un toro incluso en reposo. En el fragor de la batalla resultan temibles, aunque en ocasiones pierden el control de sus emociones y se dejan arrastrar por la cólera.

@@ -53,11 +53,11 @@ A diferencia del estándar medieval de D&D, la economía cotidiana de Tilea se r
 Consulta el capítulo de [Moneda, comercio y regateo](/wiki-odisea/equipamiento/moneda-comercio-y-regateo/) para ver las equivalencias exactas, las reglas de trueque y las tablas de precios detalladas.
 
 ### La oscuridad y la visión
-Ninguno de los linajes jugables de Thylea posee **Visión en la oscuridad** ni visión en penumbra: todos los mortales dependen de una fuente de luz para percibir su entorno con claridad.
+Ninguno de los linajes jugables de Tilea posee **Visión en la oscuridad** ni visión en penumbra: todos los mortales dependen de una fuente de luz para percibir su entorno con claridad.
 
 La oscuridad pertenece a los monstruos. En ella acechan criaturas que los mortales apenas conocen, se ocultan peligros invisibles y cualquier ruido puede anunciar una emboscada. Incluso la llama de una antorcha ofrece una protección limitada frente a lo que aguarda más allá de su halo de luz. En el modo **Realismo descarnado**, la oscuridad y la luz tenue se resuelven aplicando estrictamente las reglas oficiales de iluminación y visibilidad.
 
-**En Thylea, aventurarse en la oscuridad sin luz no es una incomodidad menor: es un riesgo que todo viajero debe temer.**
+**En Tilea, aventurarse en la oscuridad sin luz no es una incomodidad menor: es un riesgo que todo viajero debe temer.**
 
 <div style="display: flex; justify-content: center;">
 

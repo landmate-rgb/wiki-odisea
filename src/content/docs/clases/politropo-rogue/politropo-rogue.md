@@ -19,9 +19,9 @@ En una tierra marcada por las profecías, los dioses caprichosos y los monstruos
 Ninguna compañía de héroes puede prescindir durante mucho tiempo de un politropo. Allí donde una puerta permanece cerrada, una trampa espera bajo el polvo o un enemigo esconde una oscura conspiración, el politropo suele ser quien descubre la solución.
 
 ## Maestros de la Astucia
-El heroísmo en Thylea no siempre se manifiesta mediante la fuerza o la gloria del combate abierto. Los relatos celebran tanto a los grandes guerreros como a aquellos capaces de vencer mediante la inteligencia y la previsión. Odiseo engañó a los cíclopes, burló a monstruos y reyes, y sobrevivió a la ira de dioses y titanes gracias a su ingenio. Los politropos siguen esa tradición.
+El heroísmo en Tilea no siempre se manifiesta mediante la fuerza o la gloria del combate abierto. Los relatos celebran tanto a los grandes guerreros como a aquellos capaces de vencer mediante la inteligencia y la previsión. Odiseo engañó a los cíclopes, burló a monstruos y reyes, y sobrevivió a la ira de dioses y titanes gracias a su ingenio. Los politropos siguen esa tradición.
 
-Muchos aprenden su oficio en los puertos de Mytros, entre comerciantes y navegantes. Otros se forman como exploradores de los centauros, agentes de las reinas amazónicas o saqueadores de ruinas de la antigua era de los Titanes. Algunos sirven a los templos, recuperando reliquias sagradas o descubriendo secretos que jamás debieron salir a la luz.
+Muchos aprenden su oficio en los puertos de Mitros, entre comerciantes y navegantes. Otros se forman como exploradores de los centauros, agentes de las reinas amazónicas o saqueadores de ruinas de la antigua era de los Titanes. Algunos sirven a los templos, recuperando reliquias sagradas o descubriendo secretos que jamás debieron salir a la luz.
 
 Sea cual sea su origen, todos comparten una misma virtud: la capacidad de adaptarse a cualquier situación.
 

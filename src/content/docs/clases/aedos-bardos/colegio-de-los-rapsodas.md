@@ -6,21 +6,21 @@ sidebar:
   order: 6.0
 ---
 
-_«Las espadas se rompen, los reinos se hunden y los nombres de los reyes son olvidados. Pero mientras un solo rapsoda recuerde la verdad de una hazaña, ningún héroe desaparece realmente.» **— Aesop de Mytros, poeta de la Corte de los Reyes-Dioses**_
+_«Las espadas se rompen, los reinos se hunden y los nombres de los reyes son olvidados. Pero mientras un solo rapsoda recuerde la verdad de una hazaña, ningún héroe desaparece realmente.» **— Aesop de Mitros, poeta de la Corte de los Reyes-Dioses**_
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![image1](../../resources/33feda991c3d433189da857f0b89d6b2.webp)
 </figure>
 
-Los bardos del **Colegio de los Rapsodas** son los guardianes de la memoria de Thylea. Desde los días de la Guerra de los Titanes, sus voces han conservado las gestas de héroes, reyes y semidioses mucho después de que sus cuerpos se convirtieran en polvo.
+Los bardos del **Colegio de los Rapsodas** son los guardianes de la memoria de Tilea. Desde los días de la Guerra de los Titanes, sus voces han conservado las gestas de héroes, reyes y semidioses mucho después de que sus cuerpos se convirtieran en polvo.
 
-Formados en la Academia de Mytros y templados en los caminos junto a los elegidos de los dioses, entienden que la gloria es efímera, pero una epopeya bien cantada desafía al tiempo, a la muerte y al olvido.
+Formados en la Academia de Mitros y templados en los caminos junto a los elegidos de los dioses, entienden que la gloria es efímera, pero una epopeya bien cantada desafía al tiempo, a la muerte y al olvido.
 
 ## Memorias de los Héroes
 _Rasgo de nivel 3 del Colegio de los Rapsodas_
 
-Has aprendido a transformar las grandes gestas en inspiración tangible para tus compañeros. Al terminar un descanso largo, evocas una hazaña heroica que hayas presenciado recientemente o un pasaje célebre de las epopeyas de Thylea, eligiendo uno de los siguientes beneficios. Hasta que completes tu siguiente descanso largo, toda criatura que reciba uno de tus dados de **Inspiración Bárdica** disfruta de dicho beneficio mientras conserve el dado:
+Has aprendido a transformar las grandes gestas en inspiración tangible para tus compañeros. Al terminar un descanso largo, evocas una hazaña heroica que hayas presenciado recientemente o un pasaje célebre de las epopeyas de Tilea, eligiendo uno de los siguientes beneficios. Hasta que completes tu siguiente descanso largo, toda criatura que reciba uno de tus dados de **Inspiración Bárdica** disfruta de dicho beneficio mientras conserve el dado:
 
 - **Valor.** La criatura tiene Ventaja en las tiradas de salvación para evitar o poner fin al estado de **Asustado**.
 - **Astucia.** Una vez antes de que expire el dado de Inspiración Bárdica, la criatura puede otorgarse Ventaja en una prueba de característica de su elección (debe declararlo antes de lanzar el d20).

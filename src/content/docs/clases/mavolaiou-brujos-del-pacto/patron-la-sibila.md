@@ -66,6 +66,6 @@ Vislumbras el desenlace inevitable de un enemigo. Como Acción Adicional, señal
 - Una vez por turno, cuando falle una salvación contra uno de tus conjuros o rasgos de Brujo, recibe daño psíquico extra igual a tu modificador de Carisma.
 
 ## Patrones de la Sibila
-Las Sibilas adoptan muchas formas. Algunas son profetisas inmortales que habitan santuarios olvidados. Otras son espíritus vinculados a antiguos templos o ecos de videntes legendarias que contemplaron el destino de Thylea en los albores de la Primera Guerra. Incluso se rumorea que ciertas Sibilas son manifestaciones de la propia voluntad del Destino, encargadas de observar sin intervenir.
+Las Sibilas adoptan muchas formas. Algunas son profetisas inmortales que habitan santuarios olvidados. Otras son espíritus vinculados a antiguos templos o ecos de videntes legendarias que contemplaron el destino de Tilea en los albores de la Primera Guerra. Incluso se rumorea que ciertas Sibilas son manifestaciones de la propia voluntad del Destino, encargadas de observar sin intervenir.
 
 Quienes establecen un pacto con una Sibila descubren pronto una verdad inquietante: conocer el futuro no significa tener el poder de cambiarlo. A veces, solo permite contemplar con claridad la tragedia que se aproxima.

@@ -6,14 +6,14 @@ sidebar:
   order: 1.0
 ---
 
-Las siguientes deidades menores representan ejemplos habituales de las cinco categorías de cultos menores presentes en Thylea. A diferencia de los Cinco Dioses, los Titanes o las Potencias Primordiales, estas entidades poseen una influencia limitada, regional o especializada.
+Las siguientes deidades menores representan ejemplos habituales de las cinco categorías de cultos menores presentes en Tilea. A diferencia de los Cinco Dioses, los Titanes o las Potencias Primordiales, estas entidades poseen una influencia limitada, regional o especializada.
 Muchos estudiosos discrepan sobre si algunas de ellas son verdaderamente divinas, héroes apoteosizados, espíritus ancestrales o manifestaciones sobrenaturales de conceptos y lugares. Para los fieles, tales diferencias rara vez son importantes.
 
 ## Héroes Divinizados
 Los Héroes Divinizados fueron mortales o semidioses cuyas hazañas trascendieron su muerte.
 
 ### Nikara, la Campeona de Estoria
-Patrona de los guerreros, campeones y defensores de la civilización. Tradicionalmente considerada hija de Pythor, aunque sus seguidores sostienen que alcanzó la inmortalidad gracias a sus hazañas durante las Guerras de los Titanes.
+Patrona de los guerreros, campeones y defensores de la civilización. Tradicionalmente considerada hija de Pítor, aunque sus seguidores sostienen que alcanzó la inmortalidad gracias a sus hazañas durante las Guerras de los Titanes.
 
 **Esferas**
 - Victoria
@@ -28,7 +28,7 @@ Patrona de los guerreros, campeones y defensores de la civilización. Tradiciona
 - Estrategas
 
 ### Askelor, el Sanador Errante
-Según la tradición, fue un mortal bendecido por Vallus que dedicó su vida a curar enfermedades y combatir las plagas enviadas por Lutheria. Sus santuarios suelen ser discretos y abundan en regiones aisladas.
+Según la tradición, fue un mortal bendecido por Valus que dedicó su vida a curar enfermedades y combatir las plagas enviadas por Luteria. Sus santuarios suelen ser discretos y abundan en regiones aisladas.
 
 **Esferas**
 - Curación
@@ -42,7 +42,7 @@ Según la tradición, fue un mortal bendecido por Vallus que dedicó su vida a c
 - Sacerdotes sanadores
 
 ### Estor Arkelander
-Fundador de la civilización moderna de Thylea y ejemplo supremo del héroe fundador. Algunas regiones lo veneran como un ancestro heroico más que como un semidiós.
+Fundador de la civilización moderna de Tilea y ejemplo supremo del héroe fundador. Algunas regiones lo veneran como un ancestro heroico más que como un semidiós.
 
 **Esferas**
 - Liderazgo
@@ -60,7 +60,7 @@ Fundador de la civilización moderna de Thylea y ejemplo supremo del héroe fund
 Estas entidades están ligadas a una región concreta y rara vez poseen influencia fuera de ella.
 
 ### Pánoros, Rey de los Bosques Profundos
-Considerado por sátiros y ninfas el primer hijo de la propia Thylea. Gobierna los lugares salvajes donde la influencia de las ciudades apenas existe.
+Considerado por sátiros y ninfas el primer hijo de la propia Tilea. Gobierna los lugares salvajes donde la influencia de las ciudades apenas existe.
 
 **Esferas**
 - Bosques
@@ -69,7 +69,7 @@ Considerado por sátiros y ninfas el primer hijo de la propia Thylea. Gobierna l
 - Fertilidad natural
 
 **Territorio**
-- Bosques antiguos del interior de Thylea.
+- Bosques antiguos del interior de Tilea.
 
 ### Aeolar, Señor de las Islas del Viento
 Un antiguo gigante de las tormentas elevado al rango de espíritu tutelar de las rutas marítimas del norte.
@@ -84,7 +84,7 @@ Un antiguo gigante de las tormentas elevado al rango de espíritu tutelar de las
 - Archipiélagos del norte.
 
 ### Nereida de los Arrecifes Brillantes
-Nombre genérico utilizado para varias ninfas marinas veneradas en las costas y arrecifes de Thylea.
+Nombre genérico utilizado para varias ninfas marinas veneradas en las costas y arrecifes de Tilea.
 
 **Esferas**
 - Aguas costeras

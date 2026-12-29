@@ -6,7 +6,7 @@ sidebar:
   order: 4.0
 ---
 
-_«Los dioses conceden la victoria, pero son las Musas quienes la hacen eterna. El guerrero conquista la gloria con su lanza; el aedo la preserva con su canto.»_ — **Inscripción del Templo de las Musas de Mytros**
+_«Los dioses conceden la victoria, pero son las Musas quienes la hacen eterna. El guerrero conquista la gloria con su lanza; el aedo la preserva con su canto.»_ — **Inscripción del Templo de las Musas de Mitros**
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
@@ -14,7 +14,7 @@ _«Los dioses conceden la victoria, pero son las Musas quienes la hacen eterna. 
 
 </figure>
 
-Los aedos del **Colegio de la Musa** se consideran instrumentos de las Musas, las inspiradoras divinas que conceden a los mortales el don de la poesía, la música y la memoria. Acompañan a campeones, navegantes y profetas por toda Thylea, preservando sus hazañas en versos imperecederos mientras canalizan la armonía del cosmos para proteger y restaurar a sus aliados.
+Los aedos del **Colegio de la Musa** se consideran instrumentos de las Musas, las inspiradoras divinas que conceden a los mortales el don de la poesía, la música y la memoria. Acompañan a campeones, navegantes y profetas por toda Tilea, preservando sus hazañas en versos imperecederos mientras canalizan la armonía del cosmos para proteger y restaurar a sus aliados.
 
 ## Égida de las Musas
 _Rasgo de nivel 3 del Colegio de la Musa_

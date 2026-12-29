@@ -6,9 +6,9 @@ sidebar:
   order: 1.0
 ---
 
-# Conjuros de Thylea
+# Conjuros de Tilea
 
-Estos son conjuros únicos originarios de las tierras de Thylea. Aunque nacieron en estas regiones, con el tiempo algunos de ellos se han extendido más allá de sus fronteras.
+Estos son conjuros únicos originarios de las tierras de Tilea. Aunque nacieron en estas regiones, con el tiempo algunos de ellos se han extendido más allá de sus fronteras.
 
 ---
 

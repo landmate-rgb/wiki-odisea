@@ -6,9 +6,9 @@ sidebar:
   order: 6
 ---
 
-Thylea practica principalmente la **esclavitud por deudas**: un ciudadano incapaz de saldar una deuda queda sometido a su acreedor, sin importar su rango o estatus social. Un porcentaje elevado son campesinos que arriendan tierras a grandes propietarios y no logran pagar sus rentas. En ocasiones, una persona libre en situación de extrema pobreza se ofrece voluntariamente como esclava para asegurar su sustento, algo habitual en las grandes ciudades; del mismo modo, una familia sin recursos puede vender a alguno de sus hijos como sirviente doméstico o aprendiz de artesano.
+Tilea practica principalmente la **esclavitud por deudas**: un ciudadano incapaz de saldar una deuda queda sometido a su acreedor, sin importar su rango o estatus social. Un porcentaje elevado son campesinos que arriendan tierras a grandes propietarios y no logran pagar sus rentas. En ocasiones, una persona libre en situación de extrema pobreza se ofrece voluntariamente como esclava para asegurar su sustento, algo habitual en las grandes ciudades; del mismo modo, una familia sin recursos puede vender a alguno de sus hijos como sirviente doméstico o aprendiz de artesano.
 
-Las cárceles apenas existen en Thylea. La mayoría de los delitos conllevan una sanción económica y, de no poder satisfacerse, el condenado pasa a ser esclavo de la parte afectada o de la polis, que decide si enviarlo a obras públicas (caminos, minas o canteras) o venderlo en el mercado.
+Las cárceles apenas existen en Tilea. La mayoría de los delitos conllevan una sanción económica y, de no poder satisfacerse, el condenado pasa a ser esclavo de la parte afectada o de la polis, que decide si enviarlo a obras públicas (caminos, minas o canteras) o venderlo en el mercado.
 
 En caso de conflicto bélico, los prisioneros son reducidos a la esclavitud para sufragar el coste de la guerra, aunque pueden recuperar su libertad mediante el pago de un rescate. En épocas pasadas, algunas tribus bárbaras vendían cautivos a las ciudades civilizadas a cambio de bienes manufacturados, pero este comercio prácticamente ha desaparecido en la actualidad. Asimismo, los padres que no pueden mantener a un hijo recién nacido pueden venderlo o abandonarlo, en cuyo caso puede ser recogido y criado para ser vendido más adelante.
 
@@ -22,7 +22,7 @@ Es muy habitual que los compradores exijan al esclavo formalizar un **juramento 
 Cuando la servidumbre deriva de una sentencia judicial o de un conflicto armado, debe contar siempre con la autorización expresa del magistrado encargado de los esclavos.
 
 ## Abolición y emancipación
-Aunque la esclavitud como compensación de deudas o pena judicial está ampliamente aceptada en Thylea, existe un movimiento constante que aboga por su abolición. Conscientes del profundo impacto económico y social que tendría su supresión inmediata, la mayoría de sus partidarios centran sus esfuerzos en humanizar el sistema y castigar los abusos de los amos.
+Aunque la esclavitud como compensación de deudas o pena judicial está ampliamente aceptada en Tilea, existe un movimiento constante que aboga por su abolición. Conscientes del profundo impacto económico y social que tendría su supresión inmediata, la mayoría de sus partidarios centran sus esfuerzos en humanizar el sistema y castigar los abusos de los amos.
 
 Existen tres vías principales para alcanzar la emancipación:
 
@@ -31,7 +31,7 @@ Existen tres vías principales para alcanzar la emancipación:
 - **Mérito o gracia.** Por realizar actos extraordinarios de valor, cumplir una misión encomiable o recibir la manumisión voluntaria de su amo.
 
 ## Industria
-La agricultura —pilar fundamental de la economía de Thylea— concentra la mayor parte del trabajo esclavo. Cuando una finca supera la capacidad de trabajo de una sola familia, los propietarios recurren a la adquisición de uno o varios esclavos. También se emplean en talleres artesanales (como herrerías, fábricas de escudos o cererías) en cuanto la producción excede el ámbito familiar.
+La agricultura —pilar fundamental de la economía de Tilea— concentra la mayor parte del trabajo esclavo. Cuando una finca supera la capacidad de trabajo de una sola familia, los propietarios recurren a la adquisición de uno o varios esclavos. También se emplean en talleres artesanales (como herrerías, fábricas de escudos o cererías) en cuanto la producción excede el ámbito familiar.
 
 En las minas y canteras la situación es mucho más dura: allí son enviados los esclavos propiedad de las ciudades que no encuentran comprador o que se resisten a obedecer, y su liberación requiere siempre la aprobación directa de un magistrado.
 
@@ -45,8 +45,8 @@ Toda compraventa o transferencia de un esclavo está sujeta a la supervisión de
 
 Un esclavo doméstico adquirido en el mercado libre suele costar entre **200 y 250 dracmas** (20–250 pp), según su edad, salud, oficio y habilidades; los artesanos especializados, escribas o gladiadores excepcionales pueden alcanzar precios aún mayores. Muchos amos conceden un pequeño estipendio personal (_peculio_) a los criados que tienen en mayor estima para que dispongan de él libremente.
 
-## Mytros
-En **Mytros** existe una situación singular respecto a los **minotauros**, muy codiciados como combatientes en la arena. Cuando los **Señores de los Dragones** establecieron el código legal de la ciudad, prohibieron la esclavitud de minotauros al considerarla una práctica meramente discriminatoria. Sin embargo, mercaderes sin escrúpulos hallaron un resquicio legal: la **Orden de Sydon** expide cartas de derechos que permiten a los traficantes comerciar con _juramentos de servicio_ firmados por minotauros. La **Reina Vallus** lucha por erradicar esta práctica, pues vulnera el espíritu de las leyes de los Señores de los Dragones y erosiona su autoridad en la polis.
+## Mitros
+En **Mitros** existe una situación singular respecto a los **minotauros**, muy codiciados como combatientes en la arena. Cuando los **Señores de los Dragones** establecieron el código legal de la ciudad, prohibieron la esclavitud de minotauros al considerarla una práctica meramente discriminatoria. Sin embargo, mercaderes sin escrúpulos hallaron un resquicio legal: la **Orden de Sidón** expide cartas de derechos que permiten a los traficantes comerciar con _juramentos de servicio_ firmados por minotauros. La **Reina Valus** lucha por erradicar esta práctica, pues vulnera el espíritu de las leyes de los Señores de los Dragones y erosiona su autoridad en la polis.
 
 ## Temis
 En la sociedad amazona de **Temis**, todo aquel que no sea una amazona es considerado esclavo. Por ello, los esclavos de Temis son casi exclusivamente varones, cuya condición se transmite de forma hereditaria. Excepcionalmente puede haber mujeres reducidas a servidumbre como compensación por daños graves o deudas impagadas, ya que para el resto de los delitos las amazonas aplican la pena del destierro.

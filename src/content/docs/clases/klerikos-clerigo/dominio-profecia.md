@@ -11,7 +11,7 @@ sidebar:
 ![Profetisa sentada para emitir su aviso](../../resources/48a772a6ec1b48a2bddbcaa8313d0c90.webp)
 </figure>
 
-El **Dominio de la Manteia** se centra en vislumbrar el peligro antes de que ocurra y evitar desenlaces funestos. Conocidos en toda Thylea como oráculos, estos sacerdotes prestan especial atención a los sueños, los presagios y los trances visionarios inducidos por el humo de inciensos sagrados y vapores de agua bendita.
+El **Dominio de la Manteia** se centra en vislumbrar el peligro antes de que ocurra y evitar desenlaces funestos. Conocidos en toda Tilea como oráculos, estos sacerdotes prestan especial atención a los sueños, los presagios y los trances visionarios inducidos por el humo de inciensos sagrados y vapores de agua bendita.
 
 Guiados por la máxima _«conócete a ti mismo»_, suelen contar con escribas que registran sus palabras crípticas mientras atraviesan el velo del tiempo para advertir a héroes y gobernantes.
 

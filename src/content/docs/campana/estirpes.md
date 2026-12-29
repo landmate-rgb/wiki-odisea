@@ -4,7 +4,7 @@ sidebar:
   order: 2.6
 ---
 
-En Thylea, la identidad de una persona no se define por un apellido moderno ni por el vasallaje a una casa feudal. Como corresponde a una tierra forjada por titanes, dioses y héroes antiguos, la sociedad thyleana organiza su memoria y su prestigio en torno a la sangre, el legado y la hazaña.
+En Tilea, la identidad de una persona no se define por un apellido moderno ni por el vasallaje a una casa feudal. Como corresponde a una tierra forjada por titanes, dioses y héroes antiguos, la sociedad tileana organiza su memoria y su prestigio en torno a la sangre, el legado y la hazaña.
 
 Para comprender quién es quién en las ciudades y las islas, conviene distinguir tres planos que a menudo se confunden fuera de estas costas: el **pueblo** al que se pertenece (humanos, centauros, sátiros, minotauros o los descendientes de los primeros colonos), el **parentesco inmediato** (de quién eres hijo) y la **estirpe**.
 
@@ -16,9 +16,9 @@ Cada estirpe conserva sus propias genealogías, ritos funerarios, símbolos her�
 
 ### El rechazo a las «Casas» y la regla del nombre
 
-En Thylea no se habla de «Casa Drakon» ni de «Casa Estoria». El término _Casa_ suena ajeno, propio de tierras lejanas o de instituciones burocráticas; cuando aparece una denominación colectiva como los _Cuervos Dorados_ o los _Hijos del Delfín_, designa una cofradía, una orden militar o un epíteto poético, nunca una sangre ancestral.
+En Tilea no se habla de «Casa Drakon» ni de «Casa Estoria». El término _Casa_ suena ajeno, propio de tierras lejanas o de instituciones burocráticas; cuando aparece una denominación colectiva como los _Cuervos Dorados_ o los _Hijos del Delfín_, designa una cofradía, una orden militar o un epíteto poético, nunca una sangre ancestral.
 
-Para evitar ambigüedades en el trato cotidiano, la tradición thyleana separa tajantemente los **nombres personales** de los **nombres de estirpe**:
+Para evitar ambigüedades en el trato cotidiano, la tradición tileana separa tajantemente los **nombres personales** de los **nombres de estirpe**:
 
 - **Los nombres de estirpe** son antiguos, breves y ligados a un fundador mítico (_Acastos_, _Drakon_, _Nereon_, _Pythor_, _Damaron_, _Kallias_, _Telamon_). No se utilizan como nombres de pila cotidianos, de modo que nadie confunde al individuo con su sangre.
 
@@ -26,16 +26,16 @@ Para evitar ambigüedades en el trato cotidiano, la tradición thyleana separa t
 
 - **La estirpe** permanece inalterable a través de los siglos.
 
-## La fórmula nominal thyleana
+## La fórmula nominal tileana
 
-Cuando un thyleano se presenta en asamblea, ante un oráculo o antes de un duelo, su nombre completo relata cuatro aspectos de su existencia:
+Cuando un tileano se presenta en asamblea, ante un oráculo o antes de un duelo, su nombre completo relata cuatro aspectos de su existencia:
 
 > **\[Nombre personal] + \[Descendencia] + \[Estirpe] + \[Epíteto]**
 
 
 - **Alexios Therónides, de la Estirpe Drakon, Rompetormentas** — _Alexios_ (el individuo), _hijo de Theron_ (su padre inmediato), _de la sangre de Drakon_ (su estirpe ancestral), _conocido como Rompetormentas_ (su gesta personal).
 
-- **Kyra Therónida, de la Estirpe Drakon, Escudo de Mytros** — Hermana del anterior; comparte la misma sangre y el mismo padre, pero ha labrado su propia fama.
+- **Kyra Therónida, de la Estirpe Drakon, Escudo de Mitros** — Hermana del anterior; comparte la misma sangre y el mismo padre, pero ha labrado su propia fama.
 
 - **Leandros Damonides, de la Estirpe Nereon, Capitán del Mar Olvidado** — Hijo de _Damon_, perteneciente a una vieja sangre de navegantes.
 
@@ -43,21 +43,21 @@ En contextos solemnes o poéticos, la fórmula _«de la Estirpe \[Nombre]»_ sue
 
 ## Las Grandes Estirpes por región
 
-Aunque las estirpes más antiguas tienen ramas repartidas por todo el continente, su prestigio y su poder político suelen concentrarse en torno a las grandes poleis y regiones de Thylea.
+Aunque las estirpes más antiguas tienen ramas repartidas por todo el continente, su prestigio y su poder político suelen concentrarse en torno a las grandes poleis y regiones de Tilea.
 
-### El Reino de Mytros
+### El Reino de Mitros
 
-En el corazón político, religioso y comercial de Thylea residen las estirpes más influyentes del reino, estrechamente ligadas al trono y a los templos de los Cinco Dioses.
+En el corazón político, religioso y comercial de Tilea residen las estirpes más influyentes del reino, estrechamente ligadas al trono y a los templos de los Cinco Dioses.
 
 - **Estirpe Acastos:** Estirpe real que reclama descender directamente de los antiguos Dragonlords. Su símbolo es la **corona solar**, y su prestigio se asienta sobre la realeza, el gobierno y la alta diplomacia.
 
-- **Estirpe Pythor:** Sangre de campeones, generales y estrategas forjados en la guerra. Portan como emblema la **lanza y el rayo**, símbolos de liderazgo militar y gloria en el campo de batalla.
+- **Estirpe Pítor:** Sangre de campeones, generales y estrategas forjados en la guerra. Portan como emblema la **lanza y el rayo**, símbolos de liderazgo militar y gloria en el campo de batalla.
 
 - **Estirpe Asterion:** Estirpe de consejeros reales, astrónomos, sacerdotes y filósofos. Bajo el signo de la **estrella de ocho puntas**, encarnan la sabiduría, la profecía y el saber arcano o sagrado.
 
 ### Estoria
 
-En la más antigua y austera de las ciudades civilizadas de Thylea, la nobleza no se mide por el oro, sino por el servicio cívico, el rigor de la ley y la defensa de las fronteras.
+En la más antigua y austera de las ciudades civilizadas de Tilea, la nobleza no se mide por el oro, sino por el servicio cívico, el rigor de la ley y la defensa de las fronteras.
 
 - **Estirpe Theron:** Tradicionalmente vinculada a los defensores de la ciudad y a la infantería pesada. Su emblema es el **león**, y representan el valor, el honor marcial y la protección del pueblo.
 
@@ -65,9 +65,9 @@ En la más antigua y austera de las ciudades civilizadas de Thylea, la nobleza n
 
 - **Estirpe Kallias:** Mecenas de poetas, escultores, bardos y atletas olímpicos. Su emblema es la **corona de laurel**, asociada a la belleza, la cultura y la fama imperecedera.
 
-### Las costas de Sydon
+### Las costas de Sidón
 
-Los habitantes de las costas orientales y las ciudades portuarias vinculan su origen al dominio del mar y a los tiempos en que el Titán Sydon reinaba sin rival sobre las aguas.
+Los habitantes de las costas orientales y las ciudades portuarias vinculan su origen al dominio del mar y a los tiempos en que el Titán Sidón reinaba sin rival sobre las aguas.
 
 - **Estirpe Nereon:** Antigua estirpe de capitanes, timoneles y sacerdotes marinos. Su símbolo es el **delfín**, emblema de navegación segura, exploración y dominio de las rutas.
 
@@ -83,13 +83,13 @@ En los archipiélagos dispersos más allá de las rutas seguras prosperan estirp
 
 - **Estirpe Drakon:** La más célebre de todas las estirpes heroicas, fundada por un guerrero que combatió junto a los primeros dragones. Su emblema es el **dragón alado**, sinónimo de sangre legendaria y prestigio militar.
 
-- **Estirpe Telamon:** Cazadores de bestias primordiales y aventureros errantes. Su símbolo es la **cabeza de cíclope**, y su renombre proviene de las hazañas épicas contra los monstruos de Thylea.
+- **Estirpe Telamon:** Cazadores de bestias primordiales y aventureros errantes. Su símbolo es la **cabeza de cíclope**, y su renombre proviene de las hazañas épicas contra los monstruos de Tilea.
 
 - **Estirpe Hyperion:** Afirman haber servido directamente como guardia y corte de los antiguos reyes dragón. Bajo el signo del **sol naciente**, cultivan el orgullo por la tradición, la historia y la nobleza ancestral.
 
 ### Los Clanes de las Estepas Centauro
 
-Los centauros de las llanuras no reconocen el concepto humano de estirpe urbana, pues su lealtad pertenece a la manada y a la tierra abierta. No obstante, los escribas de Mytros registran tres grandes **clanes ancestrales** con los que los reinos mantienen pactos o rivalidades:
+Los centauros de las llanuras no reconocen el concepto humano de estirpe urbana, pues su lealtad pertenece a la manada y a la tierra abierta. No obstante, los escribas de Mitros registran tres grandes **clanes ancestrales** con los que los reinos mantienen pactos o rivalidades:
 
 - **Clan Damon:** Jinetes veloces, mensajeros y exploradores de las fronteras.
 

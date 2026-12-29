@@ -1,10 +1,10 @@
-﻿---
+---
 title: "Transporte y embarcaciones"
 sidebar:
   order: 8
 ---
 
-Los carros y las embarcaciones permiten transportar personas, mercancías y suministros a distancias que resultarían difíciles de cubrir a pie o a lomos de un animal. En Thylea, los caminos terrestres son variables y el transporte por mar tiene una importancia fundamental para el comercio, los viajes y la guerra.
+Los carros y las embarcaciones permiten transportar personas, mercancías y suministros a distancias que resultarían difíciles de cubrir a pie o a lomos de un animal. En Tilea, los caminos terrestres son variables y el transporte por mar tiene una importancia fundamental para el comercio, los viajes y la guerra.
 
 Los precios indicados corresponden al vehículo o la embarcación, sin incluir animales de tiro, tripulación, pasajeros ni mercancías, salvo que se indique lo contrario.
 
@@ -44,7 +44,7 @@ Las embarcaciones son esenciales para el comercio y la comunicación entre las c
 
 **Birreme.** Navío de guerra impulsado por dos niveles de remos a cada costado. Más grande y potente que las embarcaciones de una sola fila de remos, está concebido para operaciones militares y para proteger rutas marítimas.
 
-**Trirreme.** Gran navío de guerra y una de las embarcaciones más formidables de las flotas de Thylea. Dispone de tres niveles de remos a cada costado y una tripulación que puede alcanzar las doscientas personas, de las cuales unas ciento cincuenta son remeros. Su proa suele estar reforzada con bronce para embestir a otras naves.
+**Trirreme.** Gran navío de guerra y una de las embarcaciones más formidables de las flotas de Tilea. Dispone de tres niveles de remos a cada costado y una tripulación que puede alcanzar las doscientas personas, de las cuales unas ciento cincuenta son remeros. Su proa suele estar reforzada con bronce para embestir a otras naves.
 
 Por su tamaño y consumo de provisiones, las trirremes no son adecuadas para largas travesías. Normalmente se emplean en operaciones militares y permanecen cerca de puertos donde puedan abastecerse. En ocasiones se utilizan como transportes, reduciendo su tripulación para llevar tropas, caballos o equipo.
 

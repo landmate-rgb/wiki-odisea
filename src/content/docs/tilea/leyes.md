@@ -7,12 +7,12 @@ sidebar:
 
 ---
 
-Hay varios aspectos de Thylea que son diferentes de un mundo de fantasía típico. Se espera que los juramentos sean honrados en la vida del jurador, y los invitados pueden esperar que se les muestre hospitalidad incluso en las casas de sus más feroces enemigos. Cuando estas antiguas leyes de Thylea son desobedecidas, el castigo resultante puede cambiar para siempre la vida de un héroe.
+Hay varios aspectos de Tilea que son diferentes de un mundo de fantasía típico. Se espera que los juramentos sean honrados en la vida del jurador, y los invitados pueden esperar que se les muestre hospitalidad incluso en las casas de sus más feroces enemigos. Cuando estas antiguas leyes de Tilea son desobedecidas, el castigo resultante puede cambiar para siempre la vida de un héroe.
 
-Los juramentos y las maldiciones no son impuestas por ningún titán o dios en particular. Estas son leyes naturales que fueron tejidas en el lienzo de Thylea en el amanecer de los tiempos. Incluso Sydon y Lutheria deben honrar sus juramentos o sufrir terribles consecuencias.
+Los juramentos y las maldiciones no son impuestas por ningún titán o dios en particular. Estas son leyes naturales que fueron tejidas en el lienzo de Tilea en el amanecer de los tiempos. Incluso Sidón y Luteria deben honrar sus juramentos o sufrir terribles consecuencias.
 
 ## Amistad entre Invitados
-La amistad entre invitados es un concepto de gran importancia en las tierras de Thylea. Requiere que todos los anfitriones muestren generosidad y cortesía con los huéspedes que están lejos de casa, sin importar las disputas que puedan dividir a las dos partes. Para que se establezca la amistad entre los invitados, el anfitrión debe invitar a alguien a su casa y proporcionarle comida o bebida.
+La amistad entre invitados es un concepto de gran importancia en las tierras de Tilea. Requiere que todos los anfitriones muestren generosidad y cortesía con los huéspedes que están lejos de casa, sin importar las disputas que puedan dividir a las dos partes. Para que se establezca la amistad entre los invitados, el anfitrión debe invitar a alguien a su casa y proporcionarle comida o bebida.
 
 Se espera que el invitado proporcione un regalo al anfitrión para sellar la amistad, pero el vínculo se establece tan pronto como el invitado haya compartido una comida con el anfitrión. El vínculo de la amistad del invitado termina cuando el invitado se ha ido con la bendición del anfitrión. Después de eso, los dos pueden volver a ser enemigos.
 
@@ -34,7 +34,7 @@ Un juramento de protección requiere que el jurador responda a un llamado de ayu
 
 ### Juramento de Servicio
 
-Un **juramento de protección** es aquel por el cual un individuo poderoso se compromete a acudir en auxilio de otro en un momento de extrema necesidad. En los anales de Thylea, el ejemplo más célebre es el pacto que los primeros Señores de los Dragones sellaron entre sí para defender a los colonos mortales frente a la cólera de los Antiguos Titanes; cuando la Primera Guerra estalló, aquel voto sagrado los obligó a alzar el vuelo y acudir a la batalla sin demora.
+Un **juramento de protección** es aquel por el cual un individuo poderoso se compromete a acudir en auxilio de otro en un momento de extrema necesidad. En los anales de Tilea, el ejemplo más célebre es el pacto que los primeros Señores de los Dragones sellaron entre sí para defender a los colonos mortales frente a la cólera de los Antiguos Titanes; cuando la Primera Guerra estalló, aquel voto sagrado los obligó a alzar el vuelo y acudir a la batalla sin demora.
 
 Este juramento exige a quien lo pronuncia responder a la llamada de auxilio con la mayor celeridad posible. Una vez neutralizada la amenaza, el pacto queda saldado y se extinguen todas las obligaciones. Por el contrario, si el protector ignora la súplica —o permite siquiera que el protegido sufra daño alguno—, será marcado como perjuro y recaerá sobre él la maldición de los traidores.
 

@@ -10,7 +10,7 @@ _Diosa de la Sabiduría, la Estrategia, las Artes y el Conocimiento_
 
 **Información General**
 
-**Nombre Completo:** Vallus, Señora de las Mil Estratagemas, Guardiana de los Secretos, Patrona de los Sabios.
+**Nombre Completo:** Valus, Señora de las Mil Estratagemas, Guardiana de los Secretos, Patrona de los Sabios.
 
 **Tipo de Poder:** Diosa Mayor.
 
@@ -41,18 +41,18 @@ _Diosa de la Sabiduría, la Estrategia, las Artes y el Conocimiento_
 - Academias filosóficas
 - Archivos de las poleis
 - Observatorios
-- Oráculos de Vallus
+- Oráculos de Valus
 
 ## Mito y Teología
 **La Naturaleza de la Diosa**
-Donde Mytros ilumina el camino y Pythor impulsa al héroe a recorrerlo, Vallus enseña cómo llegar al destino.
-Los Misterios de Vallus afirman que la fuerza sin dirección conduce al desastre y que incluso los dioses han triunfado gracias al conocimiento, la previsión y la astucia.
+Donde Mitros ilumina el camino y Pítor impulsa al héroe a recorrerlo, Valus enseña cómo llegar al destino.
+Los Misterios de Valus afirman que la fuerza sin dirección conduce al desastre y que incluso los dioses han triunfado gracias al conocimiento, la previsión y la astucia.
 
 Sus iniciados buscan comprender el mundo, no dominarlo ciegamente.
 El conocimiento es un deber sagrado y la ignorancia voluntaria una forma de impiedad.
 
 **Enseñanzas Fundamentales**
-Los Misterios de Vallus enseñan:
+Los Misterios de Valus enseñan:
 1.  Todo problema tiene una solución para quien sabe buscarla.
 2.  El conocimiento debe preservarse.
 3.  La previsión vale más que la reacción.
@@ -61,7 +61,7 @@ Los Misterios de Vallus enseñan:
 
 ## Organización del Culto
 **Sacerdocio**
-Los servidores de Vallus suelen ser:
+Los servidores de Valus suelen ser:
 - filósofos;
 - magistrados;
 - eruditos;
@@ -73,14 +73,14 @@ Los servidores de Vallus suelen ser:
 Muchos gobernantes buscan sus consejos antes de tomar decisiones importantes.
 
 **Lugares Sagrados**
-Los templos de Vallus suelen albergar:
+Los templos de Valus suelen albergar:
 - bibliotecas;
 - archivos históricos;
 - salas de debate;
 - laboratorios;
 - observatorios astronómicos.
 
-Los templos más prestigiosos reúnen conocimientos procedentes de toda Thylea.
+Los templos más prestigiosos reúnen conocimientos procedentes de toda Tilea.
 
 **Ritos Habituales**
 - debates filosóficos;
@@ -91,7 +91,7 @@ Los templos más prestigiosos reúnen conocimientos procedentes de toda Thylea.
 - consultas oraculares.
 
 **Mandamientos del Culto**
-Un devoto de Vallus debe:
+Un devoto de Valus debe:
 1.  Buscar la verdad.
 2.  Preservar el conocimiento.
 3.  Resolver los conflictos mediante la inteligencia cuando sea posible.
@@ -99,7 +99,7 @@ Un devoto de Vallus debe:
 5.  Pensar antes de actuar.
 
 **Tabúes**
-Un devoto de Vallus nunca debe:
+Un devoto de Valus nunca debe:
 1.  Destruir deliberadamente conocimiento valioso.
 2.  Mentir en asuntos de gran importancia.
 3.  Permitir que la ignorancia prevalezca cuando pueda remediarlo.
@@ -146,12 +146,12 @@ No existe respuesta correcta.
 El objetivo es demostrar sabiduría, humildad y reflexión.
 Si la diosa considera digna la respuesta, el iniciado tiene una visión fugaz de un inmenso mar de estrellas y conocimientos.
 
-**Milagros de Vallus**
+**Milagros de Valus**
 El iniciado escoge uno de los siguientes.
 
 **Milagro de Poder**
 **Visión de la Sabia**
-Vallus ilumina tu mente con breves destellos de comprensión.
+Valus ilumina tu mente con breves destellos de comprensión.
 Obtienes competencia en una habilidad de entre:
 - Investigación
 - Historia
@@ -170,7 +170,7 @@ Debes aceptar el nuevo resultado.
 
 **Milagro de Favor**
 **Palabras de Concordia**
-Vallus bendice tu capacidad para mediar y comprender.
+Valus bendice tu capacidad para mediar y comprender.
 Obtienes competencia en Persuasión o Perspicacia.
 Si ya poseías dicha competencia, obtienes Pericia.
 Además, una vez por descanso largo puedes lanzar **Comprensión Idiomática (Comprehend Languages)** sin gastar espacios de conjuro.
@@ -186,11 +186,11 @@ Ejemplos:
 
 **Bendición del Elegido**
 **Mente de las Mil Estratagemas**
-Vallus te reconoce como uno de sus campeones.
+Valus te reconoce como uno de sus campeones.
 Obtienes:
 - +1 a Inteligencia o Sabiduría (máximo 20).
 - Competencia en una habilidad adicional basada en Inteligencia o Sabiduría.
-Además, una vez por descanso largo puedes invocar la Claridad de Vallus durante 1 minuto.
+Además, una vez por descanso largo puedes invocar la Claridad de Valus durante 1 minuto.
 Mientras esté activa:
 - tienes ventaja en todas las pruebas de Inteligencia y Sabiduría;
 - no puedes ser sorprendido;
@@ -198,30 +198,30 @@ Mientras esté activa:
 - puedes añadir tu bonificador por competencia a una tirada de iniciativa si aún no lo poseías.
 
 **Favores del Culto**
-Los iniciados de Vallus pueden solicitar:
+Los iniciados de Valus pueden solicitar:
 - acceso a bibliotecas restringidas;
 - investigación académica;
 - formación especializada;
 - contactos entre eruditos;
 - traducciones de textos antiguos;
 - asesoramiento legal y diplomático.
-Los Elegidos suelen ser recibidos con respeto por gobernantes y filósofos de toda Thylea.
+Los Elegidos suelen ser recibidos con respeto por gobernantes y filósofos de toda Tilea.
 
 **Relación con Otros Cultos**
 **Aliados**
-- Mytros
-- Volkan
+- Mitros
+- Volkán
 - Muchos cultos heroicos civilizados
 **Rivales**
-- Pythor
-Vallus considera que el valor sin reflexión conduce a errores innecesarios.
+- Pítor
+Valus considera que el valor sin reflexión conduce a errores innecesarios.
 **Enemigos Tradicionales**
-- Lutheria
+- Luteria
 - Cultos dedicados a la ignorancia deliberada
 - Aquellos que destruyen conocimiento
 
 **Oráculos y Presagios**
-Vallus se comunica mediante:
+Valus se comunica mediante:
 - sueños proféticos;
 - lechuzas;
 - fragmentos de textos encontrados en momentos oportunos;

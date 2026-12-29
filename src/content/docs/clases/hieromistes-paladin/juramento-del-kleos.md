@@ -14,7 +14,7 @@ _"Los hombres mueren. Los reinos caen. Incluso las murallas más grandiosas term
 
 </figure>
 
-En toda Thylea existen héroes que luchan por la justicia o la fe, pero unos pocos elegidos persiguen algo aún más antiguo: el _kleos_, la fama inmortal que permite que el nombre de un héroe sobreviva a su muerte. Guiados por el ideal de la _areté_ (la excelencia en cuerpo y espíritu) y venerando a deidades como **Pythor**, **Kyrah** o **Vallus**, desafían a monstruos ancestrales y tiranos para forjar una leyenda eterna.
+En toda Tilea existen héroes que luchan por la justicia o la fe, pero unos pocos elegidos persiguen algo aún más antiguo: el _kleos_, la fama inmortal que permite que el nombre de un héroe sobreviva a su muerte. Guiados por el ideal de la _areté_ (la excelencia en cuerpo y espíritu) y venerando a deidades como **Pítor**, **Kira** o **Valus**, desafían a monstruos ancestrales y tiranos para forjar una leyenda eterna.
 
 ### Principios del Juramento
 - **Los Actos Hablan Más que las Palabras.** Que tu nombre sea recordado por tus hazañas, no por tus promesas.

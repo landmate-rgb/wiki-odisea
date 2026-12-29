@@ -10,16 +10,16 @@ created: 2023-10-03T21:11:31
 
 </figure>
 
-Recorriendo las estepas del norte de Thylea con majestuosidad equina, los centauros son temidos y respetados a partes iguales por los demás pueblos. Sus leyendas afirman que descienden de un poderoso dios de la guerra que pisó el mundo mortal bajo la forma de un semental, un linaje divino del que se sienten profundamente orgullosos y por el que exigen ser tratados con deferencia.
+Recorriendo las estepas del norte de Tilea con majestuosidad equina, los centauros son temidos y respetados a partes iguales por los demás pueblos. Sus leyendas afirman que descienden de un poderoso dios de la guerra que pisó el mundo mortal bajo la forma de un semental, un linaje divino del que se sienten profundamente orgullosos y por el que exigen ser tratados con deferencia.
 
-Físicamente, poseen un torso humanoide unido al cuerpo de un caballo. Su pelaje presenta colores variados —blancos, negros, grises y múltiples tonalidades de marrón, en patrones sólidos, overos o manchados— que armonizan con su cabello y barba. Viven en tribus nómadas con un férreo sentido de la lealtad familiar y del equilibrio ecológico: respetan a los viajeros que no dañan la naturaleza, pero muestran una hostilidad implacable hacia las razas colonizadoras desde las matanzas de la Primera Guerra. La inmensa mayoría venera a **Thylea, la Gran Madre**, unos pocos rinden culto a **Sydon** o **Lutheria**, y ninguno adora jamás a los Cinco Dioses.
+Físicamente, poseen un torso humanoide unido al cuerpo de un caballo. Su pelaje presenta colores variados —blancos, negros, grises y múltiples tonalidades de marrón, en patrones sólidos, overos o manchados— que armonizan con su cabello y barba. Viven en tribus nómadas con un férreo sentido de la lealtad familiar y del equilibrio ecológico: respetan a los viajeros que no dañan la naturaleza, pero muestran una hostilidad implacable hacia las razas colonizadoras desde las matanzas de la Primera Guerra. La inmensa mayoría venera a **Tilea, la Gran Madre**, unos pocos rinden culto a **Sidón** o **Luteria**, y ninguno adora jamás a los Cinco Dioses.
 
 - **Nombres masculinos:** Agrius, Amycus, Asbolus, Bienor, Cyllarus, Dictys, Elatus, Euritión, Éurito, Folo, Hylaeus, Nessus, Perimedes, Quirón, Rhoetus, Thaumas.
 - **Nombres femeninos:** Agaria, Biano, Cylla, Diena, Eura, Heranae, Hylonome, Nara, Nessicana, Ponadata, Rhaelatisis, Rhaena, Seranu.
 
 ## Rasgos de Especie
 
-- **Tipo de criatura:** Feérico (o Humanoide, a elección del Director de Juego según la cosmología de Thylea).
+- **Tipo de criatura:** Feérico (o Humanoide, a elección del Director de Juego según la cosmología de Tilea).
 - **Tamaño:** Mediano (miden alrededor de 2,10 metros de altura y pesan entre 300 y 400 kg).
 - **Velocidad:** 40 pies.
 

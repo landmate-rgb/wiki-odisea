@@ -1,10 +1,10 @@
-﻿---
+---
 title: "Animales, monturas y arneses"
 sidebar:
   order: 7
 ---
 
-Los animales cumplen numerosas funciones en Thylea: proporcionan alimento y materias primas, ayudan en las labores agrícolas, transportan mercancías y sirven como monturas o animales de guerra. Los caballos son especialmente apreciados, mientras que asnos, mulas y bueyes resultan indispensables para el transporte y el trabajo cotidiano.
+Los animales cumplen numerosas funciones en Tilea: proporcionan alimento y materias primas, ayudan en las labores agrícolas, transportan mercancías y sirven como monturas o animales de guerra. Los caballos son especialmente apreciados, mientras que asnos, mulas y bueyes resultan indispensables para el transporte y el trabajo cotidiano.
 
 Los precios indicados corresponden a animales domésticos o criados para su uso habitual. La calidad, el adiestramiento, la edad y el estado de salud pueden modificar considerablemente su valor.
 

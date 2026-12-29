@@ -8,7 +8,7 @@ Desde que eras niño has mostrado un talento prodigioso, dominando sin aparente 
 Por ello has dedicado tu vida a demostrar tu valía y alcanzar una gloria que perdure a través de los siglos. Tu mayor anhelo es convertirte en un **Señor de los Dragones**: hallar un huevo de dragón, eclosionarlo y unir tu nombre al de los héroes legendarios que aún se recuerdan tras cinco siglos. La llamada del **Oráculo** te brinda por fin la oportunidad de cumplir ese destino.
 
 - **Para jugadores que disfrutan de:** Jasón y los Argonautas, Daenerys Targaryen.
-- **Restricciones:** Debes ser nativo de Thylea.
+- **Restricciones:** Debes ser nativo de Tilea.
 - **Gancho de aventura:** El Oráculo promete que la profecía te situará en el camino para convertirte en un Señor de los Dragones.
 
 ## Tareas Heroicas

@@ -11,7 +11,7 @@ _Heroína Divinizada de la Inspiración, la Poesía, la Música y la Memoria de 
 ## Información General
 **Nombre Completo:** 
 
-Kyrah, Cantora de las Eras, Guardiana de las Historias, Voz de la Memoria.
+Kira, Cantora de las Eras, Guardiana de las Historias, Voz de la Memoria.
 
 **Tipo de Poder:** Heroína Divinizada.
 
@@ -47,14 +47,14 @@ Kyrah, Cantora de las Eras, Guardiana de las Historias, Voz de la Memoria.
 ## Mito y Teología
 **La Naturaleza de la Heroína**
 
-Kyrah alcanzó la inmortalidad no mediante conquistas ni imperios, sino mediante el poder de las palabras. Los Misterios enseñan que los héroes mueren dos veces:
+Kira alcanzó la inmortalidad no mediante conquistas ni imperios, sino mediante el poder de las palabras. Los Misterios enseñan que los héroes mueren dos veces:
 - cuando su cuerpo perece;
 - cuando su nombre es olvidado.
 Mientras alguien recuerde una historia, una canción o una hazaña heroica, una parte del héroe sigue viva.
-Los iniciados de Kyrah consideran que preservar la memoria es una forma de vencer a la muerte.
+Los iniciados de Kira consideran que preservar la memoria es una forma de vencer a la muerte.
 
 ## Enseñanzas Fundamentales
-Los Misterios de Kyrah enseñan:
+Los Misterios de Kira enseñan:
 1.  Las historias moldean el mundo.
 2.  La memoria es sagrada.
 3.  La verdad y el arte no son enemigos.
@@ -64,7 +64,7 @@ Los Misterios de Kyrah enseñan:
 ## Organización del Culto
 **Sacerdocio**
 
-Los servidores de Kyrah suelen ser:
+Los servidores de Kira suelen ser:
 - bardos;
 - poetas;
 - cronistas;
@@ -78,7 +78,7 @@ El prestigio se obtiene por la calidad de las obras y la sabiduría transmitida.
 
 ## Lugares Sagrados
 
-Los santuarios de Kyrah suelen encontrarse donde se reúnen las personas. Sus templos incluyen:
+Los santuarios de Kira suelen encontrarse donde se reúnen las personas. Sus templos incluyen:
 - anfiteatros;
 - bibliotecas;
 - jardines de recitales;
@@ -95,7 +95,7 @@ Los santuarios de Kyrah suelen encontrarse donde se reúnen las personas. Sus te
 
 ## Mandamientos del Culto
 
-Un devoto de Kyrah debe:
+Un devoto de Kira debe:
 1.  Preservar la memoria de los héroes.
 2.  Compartir el conocimiento mediante historias.
 3.  Inspirar esperanza cuando sea posible.
@@ -104,7 +104,7 @@ Un devoto de Kyrah debe:
 
 **Tabúes**
 
-Un devoto de Kyrah nunca debe:
+Un devoto de Kira nunca debe:
 1.  Borrar deliberadamente la memoria de un héroe.
 2.  Destruir obras de gran valor cultural.
 3.  Plagiar o atribuirse creaciones ajenas.
@@ -154,9 +154,9 @@ Durante la vigilia debe relatar:
 - una historia verdadera vivida por él,
 - y una historia que desee legar al futuro.
 Al amanecer interpreta una última canción dedicada a los héroes del pasado.
-Si su relato conmueve a la asamblea, Kyrah acepta su juramento.
+Si su relato conmueve a la asamblea, Kira acepta su juramento.
 
-**Milagros de Kyrah**
+**Milagros de Kira**
 El iniciado escoge uno de los siguientes.
 
 **Milagro de Poder**
@@ -168,7 +168,7 @@ Durante los siguientes 10 minutos, dicha criatura puede añadir el dado a una ti
 
 **Milagro de Protección**
 **Canción Reconfortante**
-Las melodías de Kyrah fortalecen los corazones.
+Las melodías de Kira fortalecen los corazones.
 Como acción, una vez por descanso largo:
 - tú y hasta tres criaturas a 9 metros obtenéis puntos de golpe temporales iguales a tu bonificador por competencia + tu modificador de Carisma.
 
@@ -181,7 +181,7 @@ Además, una vez por descanso largo puedes obtener ventaja en una prueba de Cari
 ### Rango III: Elegido
 **Piedad 25+**
 
-Los Elegidos de Kyrah se convierten en figuras cuya propia historia merece ser cantada. Ejemplos:
+Los Elegidos de Kira se convierten en figuras cuya propia historia merece ser cantada. Ejemplos:
 - inspirar a una ciudad durante una crisis;
 - preservar una epopeya olvidada;
 - componer una obra inmortal;
@@ -189,7 +189,7 @@ Los Elegidos de Kyrah se convierten en figuras cuya propia historia merece ser c
 
 **Bendición del Elegido: Voz de las Eras**
 
-Kyrah proclama tu nombre entre los héroes dignos de ser recordados. Obtienes:
+Kira proclama tu nombre entre los héroes dignos de ser recordados. Obtienes:
 - +1 a Carisma o Inteligencia (máximo 20).
 - Competencia en un instrumento musical de tu elección. 
 Además, una vez por descanso largo puedes invocar la Voz de las Eras durante 1 minuto.
@@ -201,7 +201,7 @@ Mientras permanezca activa:
 
 **Favores del Culto**
 
-Los iniciados de Kyrah pueden solicitar:
+Los iniciados de Kira pueden solicitar:
 - alojamiento en casas de recitales;
 - acceso a archivos históricos;
 - ayuda para investigar leyendas;
@@ -213,16 +213,16 @@ Los Elegidos suelen ser recibidos con honor en casi cualquier polis civilizada.
 ## Relación con Otros Cultos
 
 **Aliados**
-- Mytros
-- Vallus
-- Pythor
+- Mitros
+- Valus
+- Pítor
 
-Kyrah mantiene una relación especialmente estrecha con aquellos cultos que celebran a los héroes y preservan la historia.
+Kira mantiene una relación especialmente estrecha con aquellos cultos que celebran a los héroes y preservan la historia.
 
 **Rivales**
-- Lutheria
+- Luteria
 
-No por enemistad abierta, sino porque ambas representan visiones distintas de la memoria. Kyrah preserva los relatos. Lutheria preserva los secretos.
+No por enemistad abierta, sino porque ambas representan visiones distintas de la memoria. Kira preserva los relatos. Luteria preserva los secretos.
 
 **Enemigos Tradicionales**
 - Aquellos que destruyen bibliotecas.
@@ -231,7 +231,7 @@ No por enemistad abierta, sino porque ambas representan visiones distintas de la
 
 **Oráculos y Presagios**
 
-Kyrah se comunica mediante:
+Kira se comunica mediante:
 - canciones escuchadas en sueños;
 - versos recordados repentinamente;
 - aves cantoras;

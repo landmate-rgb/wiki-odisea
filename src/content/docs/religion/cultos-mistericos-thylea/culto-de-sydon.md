@@ -10,7 +10,7 @@ _Titán del Mar, las Tormentas, los Terremotos y la Soberanía Primordial_
 
 **Información General**
 
-**Nombre Completo:** Sydon, Rey de las Tempestades, Señor del Mar Sin Límites, Amo de la Ira Primordial.
+**Nombre Completo:** Sidón, Rey de las Tempestades, Señor del Mar Sin Límites, Amo de la Ira Primordial.
 
 **Tipo de Poder:** Titán.
 
@@ -46,17 +46,17 @@ _Titán del Mar, las Tormentas, los Terremotos y la Soberanía Primordial_
 
 ## Mito y Teología
 **La Naturaleza del Titán**
-Los Misterios de Sydon enseñan una verdad que los sacerdotes de los Cinco Dioses consideran peligrosa: **la civilización es una ilusión pasajera.**
+Los Misterios de Sidón enseñan una verdad que los sacerdotes de los Cinco Dioses consideran peligrosa: **la civilización es una ilusión pasajera.**
 
 - Las murallas caen.
 - Los reinos desaparecen.
 - Las leyes cambian.
 - Pero el mar permanece.
 
-Los iniciados creen que Sydon encarna las fuerzas eternas y auténticas del universo. Para ellos, los dioses civilizadores solamente han construido refinadas jaulas para ocultar la realidad fundamental: el fuerte domina al débil y las tempestades terminan reclamándolo todo. No consideran a Sydon maligno. Lo consideran inevitable.
+Los iniciados creen que Sidón encarna las fuerzas eternas y auténticas del universo. Para ellos, los dioses civilizadores solamente han construido refinadas jaulas para ocultar la realidad fundamental: el fuerte domina al débil y las tempestades terminan reclamándolo todo. No consideran a Sidón maligno. Lo consideran inevitable.
 
 **Enseñanzas Fundamentales**
-Los Misterios de Sydon enseñan:
+Los Misterios de Sidón enseñan:
 1.  El poder es una ley natural.
 2.  La debilidad atrae la destrucción.
 3.  El miedo debe dominarse, no negarse.
@@ -65,7 +65,7 @@ Los Misterios de Sydon enseñan:
 
 ## Organización del Culto
 **Sacerdocio**
-Los servidores de Sydon suelen ser:
+Los servidores de Sidón suelen ser:
 - navegantes;
 - reyes piratas;
 - profetas de tormenta;
@@ -75,7 +75,7 @@ Los servidores de Sydon suelen ser:
 La autoridad dentro del culto se obtiene mediante fuerza, liderazgo y demostraciones del favor del Titán.
 
 **Lugares Sagrados**
-Los santuarios de Sydon rara vez son edificios cómodos. Prefiere:
+Los santuarios de Sidón rara vez son edificios cómodos. Prefiere:
 - farallones marinos;
 - arrecifes;
 - cavernas inundadas;
@@ -91,7 +91,7 @@ Los santuarios de Sydon rara vez son edificios cómodos. Prefiere:
 - vigilias bajo tempestades.
 
 **Mandamientos del Culto**
-Un devoto de Sydon debe:
+Un devoto de Sidón debe:
 1.  Afrontar el miedo sin vacilar.
 2.  Demostrar fortaleza ante la adversidad.
 3.  Ejercer autoridad con decisión.
@@ -99,7 +99,7 @@ Un devoto de Sydon debe:
 5.  Respetar el poder de la naturaleza.
 
 **Tabúes**
-Un devoto de Sydon nunca debe:
+Un devoto de Sidón nunca debe:
 1.  Suplicar misericordia por cobardía.
 2.  Huir abandonando a quienes dependen de él.
 3.  Negar la fuerza de la tormenta o del mar.
@@ -140,7 +140,7 @@ Un devoto de Sydon nunca debe:
 **-5 o más Piedad**
 - Actuar con cobardía manifiesta.
 - Abandonar a tus seguidores para salvarte.
-- Desafiar abiertamente la autoridad de Sydon tras haber jurado lealtad.
+- Desafiar abiertamente la autoridad de Sidón tras haber jurado lealtad.
 
 **Rango II: Iniciado**
 
@@ -155,9 +155,9 @@ No puede implorar ayuda.
 No puede cerrar los ojos.
 No puede apartar la vista del horizonte.
 Cuando amanece, los supervivientes son liberados.
-Los sacerdotes afirman que, durante un instante, contemplan la mirada de Sydon en las nubes.
+Los sacerdotes afirman que, durante un instante, contemplan la mirada de Sidón en las nubes.
 
-**Milagros de Sydon**
+**Milagros de Sidón**
 El iniciado escoge uno de los siguientes.
 
 **Milagro de Poder**
@@ -179,7 +179,7 @@ Además, una vez por descanso largo:
 **Milagro de Favor**
 
 **Voz del Dominio**
-La autoridad de Sydon impregna tus palabras.
+La autoridad de Sidón impregna tus palabras.
 Obtienes competencia en Intimidación.
 Si ya la poseías, obtienes Pericia.
 Además, una vez por descanso largo puedes obtener ventaja en una prueba de Intimidación, Persuasión o Mando antes de realizarla.
@@ -187,7 +187,7 @@ Además, una vez por descanso largo puedes obtener ventaja en una prueba de Inti
 **Rango III: Elegido**
 
 **Piedad 25+**
-Los Elegidos de Sydon son temidos incluso entre sus seguidores.
+Los Elegidos de Sidón son temidos incluso entre sus seguidores.
 Para alcanzar este rango deben demostrar una capacidad extraordinaria para imponerse sobre el mundo y sobrevivir donde otros fracasarían.
 
 Ejemplos:
@@ -199,7 +199,7 @@ Ejemplos:
 **Bendición del Elegido**
 
 **Heraldo de la Tempestad**
-Sydon te reconoce como uno de sus campeones.
+Sidón te reconoce como uno de sus campeones.
 Obtienes:
 - +1 a Fuerza o Carisma (máximo 20).
 - Resistencia al daño de trueno.
@@ -212,7 +212,7 @@ Mientras permanezca activa:
 - las criaturas hostiles tienen desventaja en las pruebas para empujarte, derribarte o moverte contra tu voluntad.
 
 **Favores del Culto**
-Los iniciados de Sydon pueden solicitar:
+Los iniciados de Sidón pueden solicitar:
 - transporte marítimo;
 - refugio en enclaves titánicos;
 - apoyo de marineros y corsarios;
@@ -227,18 +227,18 @@ Los Elegidos suelen ejercer una enorme influencia entre las comunidades leales a
 - Determinados héroes ancestrales vinculados al océano.
 
 **Rivales**
-- Pythor.
-- Volkan.
-Sydon considera que ambos intentan domesticar fuerzas que deberían permanecer salvajes.
+- Pítor.
+- Volkán.
+Sidón considera que ambos intentan domesticar fuerzas que deberían permanecer salvajes.
 
 **Enemigos Tradicionales**
-- Mytros.
-- Vallus.
-- Thylea.
-El conflicto entre el orden civilizador y la potestad primordial constituye uno de los ejes fundamentales de la religión thyleana.
+- Mitros.
+- Valus.
+- Tilea.
+El conflicto entre el orden civilizador y la potestad primordial constituye uno de los ejes fundamentales de la religión tileana.
 
 **Oráculos y Presagios**
-Sydon se comunica mediante:
+Sidón se comunica mediante:
 - tormentas repentinas;
 - relámpagos sobre aguas tranquilas;
 - mareas anómalas;
@@ -246,4 +246,4 @@ Sydon se comunica mediante:
 - sueños de océanos infinitos.
 
 **Juramento Sagrado**
-_"Las olas derriban las murallas, las tormentas doblegan a los reyes y el mar recuerda todas las cosas. Que Sydon fortalezca mi espíritu para no temer jamás su poder."_
+_"Las olas derriban las murallas, las tormentas doblegan a los reyes y el mar recuerda todas las cosas. Que Sidón fortalezca mi espíritu para no temer jamás su poder."_

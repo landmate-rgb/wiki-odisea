@@ -14,12 +14,12 @@ sidebar:
 
 Los bardos del **Colegio de la Elocuencia** consideran la palabra hablada el mayor instrumento de poder conocido por los mortales. Para ellos, una idea expresada con claridad puede derribar muros más sólidos que un ariete, mientras que un discurso memorable puede inspirar a héroes o cambiar el destino de ciudades enteras.
 
-En las polis de Thylea, la retórica se cuenta entre las más nobles artes. Los miembros de este colegio estudian filosofía, poesía, historia y lógica, sirviendo como consejeros, filósofos itinerantes y maestros del debate capaces de conmover corazones y convencer mentes ante reyes, oráculos o criaturas legendarias.
+En las polis de Tilea, la retórica se cuenta entre las más nobles artes. Los miembros de este colegio estudian filosofía, poesía, historia y lógica, sirviendo como consejeros, filósofos itinerantes y maestros del debate capaces de conmover corazones y convencer mentes ante reyes, oráculos o criaturas legendarias.
 
 ## Retórica Irrefutable
 _Rasgo de nivel 3 del Colegio de la Elocuencia_
 
-Has estudiado las grandes tradiciones de la retórica y la filosofía de Thylea, aprendiendo a presentar tus argumentos con una precisión difícil de refutar. Cuando realizas una prueba de **Carisma (Engaño)** o **Carisma (Persuasión)**, puedes tratar cualquier resultado de 9 o menos en el d20 como si hubiera sido un 10.
+Has estudiado las grandes tradiciones de la retórica y la filosofía de Tilea, aprendiendo a presentar tus argumentos con una precisión difícil de refutar. Cuando realizas una prueba de **Carisma (Engaño)** o **Carisma (Persuasión)**, puedes tratar cualquier resultado de 9 o menos en el d20 como si hubiera sido un 10.
 
 ## Refutación Demoledora
 _Rasgo de nivel 3 del Colegio de la Elocuencia_

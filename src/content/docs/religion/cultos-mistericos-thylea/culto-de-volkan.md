@@ -10,7 +10,7 @@ _Dios del Fuego, la Forja, la Creación y el Trabajo Maestro_
 
 **Información General**
 
-**Nombre Completo:** Volkan, Señor de la Forja Eterna, Artesano de los Dioses, Custodio de las Llamas Primordiales.
+**Nombre Completo:** Volkán, Señor de la Forja Eterna, Artesano de los Dioses, Custodio de las Llamas Primordiales.
 
 **Tipo de Poder:** Dios Mayor.
 
@@ -37,7 +37,7 @@ _Dios del Fuego, la Forja, la Creación y el Trabajo Maestro_
 - Oro fundido
 
 **Centros de Culto Principales:**
-- La Gran Forja de Volkan
+- La Gran Forja de Volkán
 - Fraguas consagradas
 - Talleres de artesanos
 - Complejos mineros
@@ -45,15 +45,15 @@ _Dios del Fuego, la Forja, la Creación y el Trabajo Maestro_
 
 ## Mito y Teología
 **La Naturaleza del Dios**
-Volkan enseña que nada valioso surge completo del mundo. La piedra debe ser tallada. El mineral debe fundirse. El héroe debe perfeccionarse.
+Volkán enseña que nada valioso surge completo del mundo. La piedra debe ser tallada. El mineral debe fundirse. El héroe debe perfeccionarse.
 
-Los Misterios de Volkan afirman que el universo entero es una gran obra inacabada y que los mortales honran a los dioses cuando crean, construyen y mejoran aquello que les rodea.
+Los Misterios de Volkán afirman que el universo entero es una gran obra inacabada y que los mortales honran a los dioses cuando crean, construyen y mejoran aquello que les rodea.
 
 Para los iniciados, la creación es un acto sagrado.
 Construir algo duradero constituye una plegaria tan poderosa como cualquier sacrificio.
 
 **Enseñanzas Fundamentales**
-Los Misterios de Volkan enseñan:
+Los Misterios de Volkán enseñan:
 1.  Toda obra digna requiere esfuerzo.
 2.  La paciencia supera a la fuerza bruta.
 3.  El trabajo perfecciona el alma.
@@ -62,7 +62,7 @@ Los Misterios de Volkan enseñan:
 
 ## Organización del Culto
 **Sacerdocio**
-Los sacerdotes de Volkan suelen ser:
+Los sacerdotes de Volkán suelen ser:
 - herreros;
 - arquitectos;
 - artesanos;
@@ -73,7 +73,7 @@ Los sacerdotes de Volkan suelen ser:
 En muchos templos el trabajo diario forma parte del culto.
 
 **Lugares Sagrados**
-Los santuarios de Volkan están dominados por:
+Los santuarios de Volkán están dominados por:
 - grandes hornos;
 - talleres ceremoniales;
 - fundiciones;
@@ -90,7 +90,7 @@ Las llamas sagradas jamás deben extinguirse.
 - Festivales del fuego nuevo.
 
 **Mandamientos del Culto**
-Un devoto de Volkan debe:
+Un devoto de Volkán debe:
 1.  Perfeccionar su oficio.
 2.  Honrar el trabajo bien hecho.
 3.  Crear más de lo que destruye.
@@ -98,7 +98,7 @@ Un devoto de Volkan debe:
 5.  Mejorar aquello que recibe.
 
 **Tabúes**
-Un devoto de Volkan nunca debe:
+Un devoto de Volkán nunca debe:
 1.  Destruir obras valiosas por simple capricho.
 2.  Entregar trabajo deliberadamente defectuoso.
 3.  Abandonar una responsabilidad importante por pereza.
@@ -153,15 +153,15 @@ Sin ayuda mágica ni descanso, debe crear un objeto que represente aquello que m
 Al amanecer, el objeto es presentado a los sacerdotes.
 No importa su valor material.
 Lo importante es la intención, la dedicación y el sacrificio invertidos en la obra.
-Si Volkan acepta la ofrenda, una chispa sobrenatural prende brevemente en la pieza creada.
+Si Volkán acepta la ofrenda, una chispa sobrenatural prende brevemente en la pieza creada.
 
-**Milagros de Volkan**
+**Milagros de Volkán**
 El iniciado elige uno de los siguientes.
 
 **Milagro de Poder**
 
 **Fuego del Artesano**
-La llama de Volkan arde en tu interior.
+La llama de Volkán arde en tu interior.
 Obtienes el truco **Crear Fogata** (*Create Bonfire*).
 Además, una vez por descanso largo puedes imbuir un arma o herramienta que toques.
 Durante 1 minuto:
@@ -171,7 +171,7 @@ Durante 1 minuto:
 **Milagro de Protección**
 
 **Hierro Templado**
-Volkan fortalece tu cuerpo como si fueras acero forjado.
+Volkán fortalece tu cuerpo como si fueras acero forjado.
 Una vez por descanso largo, cuando recibas daño:
 - puedes reducir el daño en una cantidad igual a tu bonificador por competencia + tu modificador de Constitución.
 Alternativamente, puedes utilizar este poder para proteger a una criatura adyacente.
@@ -187,7 +187,7 @@ Además, una vez por descanso largo puedes obtener ventaja en una prueba realiza
 **Rango III: Elegido**
 
 **Piedad 25+**
-Para convertirse en Elegido de Volkan, un héroe debe completar una obra destinada a perdurar.
+Para convertirse en Elegido de Volkán, un héroe debe completar una obra destinada a perdurar.
 Ejemplos:
 - forjar una reliquia legendaria;
 - reconstruir una ciudad;
@@ -197,7 +197,7 @@ Ejemplos:
 **Bendición del Elegido**
 
 **Maestro de la Llama Eterna**
-Volkan te reconoce como uno de sus mayores artesanos.
+Volkán te reconoce como uno de sus mayores artesanos.
 Obtienes:
 - +1 a Fuerza o Inteligencia (máximo 20).
 - Resistencia al daño de fuego.
@@ -209,7 +209,7 @@ Además, una vez por descanso largo puedes invocar la Llama Eterna durante 1 min
 - tienes ventaja en pruebas relacionadas con herramientas artesanales.
 
 **Favores del Culto**
-Los iniciados de Volkan pueden solicitar:
+Los iniciados de Volkán pueden solicitar:
 - acceso a talleres sagrados;
 - alojamiento en complejos de artesanos;
 - materiales básicos de trabajo;
@@ -219,26 +219,26 @@ Los Elegidos suelen ser recibidos con gran respeto por artesanos, ingenieros y g
 
 **Relación con Otros Cultos**
 **Aliados**
-- Mytros
-- Vallus
-- Pythor
-Volkan considera que la civilización sólo prospera cuando conocimiento, esfuerzo y valor trabajan juntos.
+- Mitros
+- Valus
+- Pítor
+Volkán considera que la civilización sólo prospera cuando conocimiento, esfuerzo y valor trabajan juntos.
 
 **Rivales**
 - Ninguno de los Cinco Dioses es considerado enemigo directo.
 Sin embargo, suele discrepar de quienes buscan destruir antes que construir.
 
 **Enemigos Tradicionales**
-- Sydon
-- Lutheria
+- Sidón
+- Luteria
 - Monstruos y fuerzas dedicadas a la devastación indiscriminada.
 
 **Oráculos y Presagios**
-Volkan se comunica mediante:
+Volkán se comunica mediante:
 - llamas que arden con colores imposibles;
 - metales que resuenan sin ser golpeados;
 - chispas que forman símbolos fugaces;
 - brasas que revelan presagios.
 
 **Juramento Sagrado**
-_"Que mis manos creen más de lo que destruyen. Que cada obra sea mejor que la anterior. Que la llama de Volkan nunca encuentre en mí pereza ni desesperanza."_
+_"Que mis manos creen más de lo que destruyen. Que cada obra sea mejor que la anterior. Que la llama de Volkán nunca encuentre en mí pereza ni desesperanza."_

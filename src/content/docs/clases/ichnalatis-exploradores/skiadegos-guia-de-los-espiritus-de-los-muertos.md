@@ -14,7 +14,7 @@ _"Los vivos temen la muerte. Los muertos temen perder el camino. Los Skiadēgoi 
 
 </figure>
 
-La muerte es una frontera sagrada en Thylea, y ninguna criatura escapa eternamente al destino que las Moiras han tejido para ella. Los **Skiadēgoi** (o Guías de Sombras) son exploradores que recorren los senderos invisibles entre el mundo de los vivos y el reino de los muertos, vigilando necrópolis, escoltando almas y dando caza a los muertos vivientes o mortales que pretenden burlar el orden natural mediante magia oscura.
+La muerte es una frontera sagrada en Tilea, y ninguna criatura escapa eternamente al destino que las Moiras han tejido para ella. Los **Skiadēgoi** (o Guías de Sombras) son exploradores que recorren los senderos invisibles entre el mundo de los vivos y el reino de los muertos, vigilando necrópolis, escoltando almas y dando caza a los muertos vivientes o mortales que pretenden burlar el orden natural mediante magia oscura.
 
 ## Conjuros del Skiadēgos
 _Rasgo de nivel 3 del Skiadēgos_

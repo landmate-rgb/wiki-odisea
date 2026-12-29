@@ -15,7 +15,7 @@ _«La verdadera victoria no consiste en sobrevivir, sino en alcanzar una gloria 
 
 </figure>
 
-El **Juramento de Niké** representa la devoción a la Victoria como la más alta aspiración de los héroes de Thylea. Sus paladines combaten en primera línea, quebrando a los enemigos más temibles del campo de batalla, sosteniendo a sus compañeros en los momentos más oscuros y concediendo los ritos sagrados a quienes entregan su vida con honor.
+El **Juramento de Niké** representa la devoción a la Victoria como la más alta aspiración de los héroes de Tilea. Sus paladines combaten en primera línea, quebrando a los enemigos más temibles del campo de batalla, sosteniendo a sus compañeros en los momentos más oscuros y concediendo los ritos sagrados a quienes entregan su vida con honor.
 
 ### Preceptos de Niké
 - **Lleva la Victoria a los Dignos Rivales.** Identifica a los adversarios cuya caída decidirá la contienda y enfréntate a ellos sin vacilar.

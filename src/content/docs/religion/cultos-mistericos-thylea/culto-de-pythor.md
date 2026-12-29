@@ -10,7 +10,7 @@ _Dios del Trueno, la Guerra, la Tormenta y la Gloria Heroica_
 
 **Información General**
 
-**Nombre Completo:** Pythor, Señor del Trueno, Rey de los Héroes, Portador de la Tempestad.
+**Nombre Completo:** Pítor, Señor del Trueno, Rey de los Héroes, Portador de la Tempestad.
 
 **Tipo de Poder:** Dios Mayor.
 
@@ -43,10 +43,10 @@ _Dios del Trueno, la Guerra, la Tormenta y la Gloria Heroica_
 
 ## Mito y Teología
 **La Naturaleza del Dios**
-Pythor enseña que los dioses favorecen a quienes se atreven. La vida no debe vivirse con cautela, sino con intensidad. Los héroes se prueban a sí mismos mediante desafíos, competiciones y grandes riesgos. La gloria conquistada mediante el esfuerzo personal es una forma de inmortalidad.
+Pítor enseña que los dioses favorecen a quienes se atreven. La vida no debe vivirse con cautela, sino con intensidad. Los héroes se prueban a sí mismos mediante desafíos, competiciones y grandes riesgos. La gloria conquistada mediante el esfuerzo personal es una forma de inmortalidad.
 
 ### Enseñanzas Fundamentales
-Los Misterios de Pythor enseñan:
+Los Misterios de Pítor enseñan:
 1.  La valentía es más importante que la seguridad.
 2.  El fracaso honorable es preferible a la cobardía.
 3.  Los héroes deben aspirar a la excelencia.
@@ -55,7 +55,7 @@ Los Misterios de Pythor enseñan:
 
 ### Organización del Culto
 **Sacerdocio**
-Los sacerdotes de Pythor suelen ser:
+Los sacerdotes de Pítor suelen ser:
 - veteranos de guerra;
 - campeones atléticos;
 - estrategas;
@@ -65,7 +65,7 @@ Los sacerdotes de Pythor suelen ser:
 Muchos templos funcionan también como academias de combate.
 
 **Lugares Sagrados**
-Los santuarios de Pythor suelen encontrarse en:
+Los santuarios de Pítor suelen encontrarse en:
 - montañas azotadas por tormentas;
 - fortalezas;
 - estadios;
@@ -81,7 +81,7 @@ Los santuarios de Pythor suelen encontrarse en:
 - recitales de gestas legendarias.
 
 **Mandamientos del Culto**
-Un devoto de Pythor debe:
+Un devoto de Pítor debe:
 1.  Afrontar los desafíos con valentía.
 2.  Buscar la excelencia en su oficio.
 3.  Proteger a sus compañeros.
@@ -89,7 +89,7 @@ Un devoto de Pythor debe:
 5.  Buscar la gloria mediante acciones memorables.
 
 **Tabúes**
-Un devoto de Pythor nunca debe:
+Un devoto de Pítor nunca debe:
 1.  Abandonar a sus compañeros por miedo.
 2.  Rehuir deliberadamente un deber heroico.
 3.  Obtener fama mediante engaños.
@@ -134,19 +134,19 @@ En la cima permanece toda la noche sosteniendo una lanza de bronce clavada en la
 Al amanecer debe jurar qué gran hazaña perseguirá en su vida.
 Los sacerdotes afirman que todos los verdaderos iniciados escuchan un trueno responder a su juramento.
 
-**Milagros de Pythor**
+**Milagros de Pítor**
 El iniciado escoge uno de los siguientes.
 
 **Milagro de Poder**
 **Sangre del Campeón**
-La fuerza de Pythor fluye por tus venas.
+La fuerza de Pítor fluye por tus venas.
 Una vez por descanso largo, cuando impactes con un ataque o conjuro que requiera tirada de ataque:
 - puedes añadir 1d8 de daño de trueno.
 A nivel 11, el daño aumenta a 2d8.
 
 **Milagro de Protección**
 **Coraje Inquebrantable**
-Pythor fortalece tu espíritu frente al miedo.
+Pítor fortalece tu espíritu frente al miedo.
 Obtienes:
 - ventaja en las tiradas contra la condición Asustado.
 Además, una vez por descanso largo:
@@ -162,16 +162,16 @@ Funciona de manera similar a una Inspiración Bárdica menor.
 
 **Rango III: Elegido**
 **Piedad 25+**
-Para convertirse en Elegido de Pythor, el héroe debe lograr una hazaña legendaria que demuestre valor extraordinario.
+Para convertirse en Elegido de Pítor, el héroe debe lograr una hazaña legendaria que demuestre valor extraordinario.
 Ejemplos:
 - derrotar un monstruo mítico;
-- vencer a un campeón de Sydon;
+- vencer a un campeón de Sidón;
 - sobrevivir a pruebas imposibles;
 - liderar una gran victoria militar.
 
 **Bendición del Elegido**
 **Portador de la Tempestad**
-Pythor te reconoce como uno de sus campeones.
+Pítor te reconoce como uno de sus campeones.
 Obtienes:
 - +1 Fuerza o Constitución (máximo 20).
 - Resistencia al daño de trueno.
@@ -183,7 +183,7 @@ Mientras esté activa:
 - eres inmune a la condición Asustado.
 
 **Favores del Culto**
-Los iniciados de Pythor pueden solicitar:
+Los iniciados de Pítor pueden solicitar:
 - entrenamiento marcial;
 - alojamiento en fortalezas del culto;
 - acceso a arenas y gimnasios;
@@ -193,20 +193,20 @@ Los Elegidos suelen recibir un enorme prestigio entre soldados y aventureros.
 
 **Relación con Otros Cultos**
 **Aliados**
-- Volkan
-- Kyrah
+- Volkán
+- Kira
 - Muchos cultos heroicos
 **Rivales**
-- Mytros
-- Vallus
+- Mitros
+- Valus
 No por enemistad, sino por diferencias filosóficas sobre la naturaleza del heroísmo.
 **Enemigos Tradicionales**
-- Sydon
-- Lutheria
+- Sidón
+- Luteria
 - Cultos de la cobardía y la corrupción.
 
 **Oráculos y Presagios**
-Pythor se comunica mediante:
+Pítor se comunica mediante:
 - tormentas repentinas;
 - rayos sin lluvia;
 - águilas;

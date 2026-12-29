@@ -14,7 +14,7 @@ _«No busques al héroe en los salones de mármol donde se bebe vino mezclado co
 
 </figure>
 
-Los campos de Thylea y las profundidades del Mar Olvidado albergan abominaciones engendradas en la Era de los Titanes: hidras de múltiples cabezas, leones que desafían al bronce y horrores venidos del Inframundo. Consagrado a la caza sagrada y al estudio de las artes arcanas, el **Theroktonos** da caza a estas criaturas de la noche y a los hechiceros sombríos aprovechando cada debilidad de su anatomía mítica.
+Los campos de Tilea y las profundidades del Mar Olvidado albergan abominaciones engendradas en la Era de los Titanes: hidras de múltiples cabezas, leones que desafían al bronce y horrores venidos del Inframundo. Consagrado a la caza sagrada y al estudio de las artes arcanas, el **Theroktonos** da caza a estas criaturas de la noche y a los hechiceros sombríos aprovechando cada debilidad de su anatomía mítica.
 
 # Rasgos del Theroktonos
 

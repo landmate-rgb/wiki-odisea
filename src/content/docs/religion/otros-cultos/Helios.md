@@ -23,9 +23,9 @@ sidebar:
 
 ## Mito y Teología: La Naturaleza de Helios
 
-En la cosmología de Thylea, los misterios de Helios pertenecen a un tiempo anterior a las crónicas de las _poleis_. Sus devotos sostienen que el Dragón Solar ya surcaba los cielos cuando el mundo era joven, las montañas aún alzaban su perfil y las fronteras entre mortales, Titanes y Cinco Dioses no existían. Para el culto, Helios precedió a Sydon, a Lutheria y a los propios dioses de la isla; su luz no es un privilegio concedido por una corte celeste, sino una presencia anterior a toda disputa dinástica.
+En la cosmología de Tilea, los misterios de Helios pertenecen a un tiempo anterior a las crónicas de las _poleis_. Sus devotos sostienen que el Dragón Solar ya surcaba los cielos cuando el mundo era joven, las montañas aún alzaban su perfil y las fronteras entre mortales, Titanes y Cinco Dioses no existían. Para el culto, Helios precedió a Sidón, a Luteria y a los propios dioses de la isla; su luz no es un privilegio concedido por una corte celeste, sino una presencia anterior a toda disputa dinástica.
 
-Esa antigüedad explica el choque constante con la teología cívica. Los seguidores de Mytros suelen despachar a Helios como un dragón antiguo de poder descomunal, reduciendo su culto a una superstición dracónica. Los heliastas no responden con tratados ni con anatemas, sino con una pregunta que deja en suspenso la certeza de las ciudades: _«Si solo es un dragón, ¿por qué los pueblos antiguos lo adoraban antes de que los propios dioses caminaran por Thylea?»_. Para los iniciados, la duda no exige sentencia: forma parte del núcleo mismo de los Misterios del Sol.
+Esa antigüedad explica el choque constante con la teología cívica. Los seguidores de Mitros suelen despachar a Helios como un dragón antiguo de poder descomunal, reduciendo su culto a una superstición dracónica. Los heliastas no responden con tratados ni con anatemas, sino con una pregunta que deja en suspenso la certeza de las ciudades: _«Si solo es un dragón, ¿por qué los pueblos antiguos lo adoraban antes de que los propios dioses caminaran por Tilea?»_. Para los iniciados, la duda no exige sentencia: forma parte del núcleo mismo de los Misterios del Sol.
 
 ## Filosofía y Enseñanzas Fundamentales
 

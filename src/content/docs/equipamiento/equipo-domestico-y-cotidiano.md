@@ -1,10 +1,10 @@
-﻿---
+---
 title: "Equipo doméstico y cotidiano"
 sidebar:
   order: 3
 ---
 
-Los hogares de Thylea varían considerablemente según la riqueza de sus habitantes. El mobiliario suele ser sencillo y funcional: camas, arcones, mesas y taburetes de madera, junto con recipientes de cerámica y utensilios de cocina. Las familias acomodadas pueden permitirse muebles decorados, copas de metal y objetos de bronce.
+Los hogares de Tilea varían considerablemente según la riqueza de sus habitantes. El mobiliario suele ser sencillo y funcional: camas, arcones, mesas y taburetes de madera, junto con recipientes de cerámica y utensilios de cocina. Las familias acomodadas pueden permitirse muebles decorados, copas de metal y objetos de bronce.
 
 Los precios de esta sección corresponden a objetos de uso doméstico y alimentos. No incluyen utensilios especializados, equipo de viaje ni mercancías destinadas principalmente al comercio.
 

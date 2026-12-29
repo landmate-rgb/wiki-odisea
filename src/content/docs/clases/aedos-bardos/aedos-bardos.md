@@ -12,7 +12,7 @@ sidebar:
 
 </figure>
 
-Los **aedos** son poetas, músicos y guardianes de la memoria de Thylea. En una tierra donde la gloria y el honor son tan importantes como la propia vida, son ellos quienes preservan las hazañas de héroes, reyes y exploradores mediante canciones, poemas y epopeyas. Un acto heroico puede alcanzar la inmortalidad si un aedo lo convierte en leyenda.
+Los **aedos** son poetas, músicos y guardianes de la memoria de Tilea. En una tierra donde la gloria y el honor son tan importantes como la propia vida, son ellos quienes preservan las hazañas de héroes, reyes y exploradores mediante canciones, poemas y epopeyas. Un acto heroico puede alcanzar la inmortalidad si un aedo lo convierte en leyenda.
 
 La tradición de los aedos se remonta a la Edad Mítica, cuando las Musas enseñaron a ciertos mortales los secretos de la poesía sagrada. Su magia nace del poder de la palabra, la música y las historias. A través de sus versos, pueden inspirar valor, restaurar la esperanza o sembrar dudas en el corazón de sus enemigos.
 

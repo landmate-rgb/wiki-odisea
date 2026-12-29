@@ -19,7 +19,7 @@ Muchos polimecanos son veteranos de campañas militares, exploradores, navegante
 ## Estratagema del Hoplita
 _Rasgo de nivel 3 del Polimecano_
 
-Has estudiado las tácticas de los héroes de la Primera Guerra, combinando la astucia de un pícaro con el armamento clásico de los campeones de Thylea:
+Has estudiado las tácticas de los héroes de la Primera Guerra, combinando la astucia de un pícaro con el armamento clásico de los campeones de Tilea:
 
 - **Competencias.** Obtienes competencia con los **escudos** (como el _áspis_) y con la **triaina** (tridente).
 - **Lanza ágil.** Tanto el **dory** (lanza de hoplita) como la **triaina** adquieren para ti la propiedad **Sutileza** (lo que te permite usar Destreza en sus tiradas de ataque y daño, aplicar tu **Ataque Furtivo** con ellos —incluso mientras embrazas un escudo— y elegirlos para tus Maestrías de Armas).

@@ -7,7 +7,7 @@ sidebar:
 
 ---
 
-Estilos de Lucha (Nivel 1) diseñadas para campañas ambientadas en la Edad del Bronce mítica de Thylea, integrando las reglas especiales de **Calor de Aresia** y **Bronce mellado**.
+Estilos de Lucha (Nivel 1) diseñadas para campañas ambientadas en la Edad del Bronce mítica de Tilea, integrando las reglas especiales de **Calor de Aresia** y **Bronce mellado**.
 
 ---
 
@@ -19,8 +19,8 @@ Estilos de Lucha (Nivel 1) diseñadas para campañas ambientadas en la Edad del 
 - **Prerrequisito:** Rasgo de clase Estilo de lucha.
 - **Beneficio:** Puedes desenfundar o enfundar hasta dos armas como parte de tu movimiento o ataque (además de tu interacción gratuita). Cuando realizas un ataque con un arma que no hayas usado en tu turno anterior, sumas **+2 a la tirada de daño**.
 
-### Estocada de Thylea (_Spear Wielder_)
-> _Desde las falanges de bronce de Mytros hasta los duelistas de Aresia y las batidoras de las Islas Olvidadas, el dominio de la lanza define el arte de la guerra en Thylea. Los guerreros entrenados en esta técnica saben deslizar el asta de fresno sobre el borde de su escudo, alargando su estocada para ensartar a bestias míticas y rivales antes de que puedan acercarse._
+### Estocada de Tilea (_Spear Wielder_)
+> _Desde las falanges de bronce de Mitros hasta los duelistas de Aresia y las batidoras de las Islas Olvidadas, el dominio de la lanza define el arte de la guerra en Tilea. Los guerreros entrenados en esta técnica saben deslizar el asta de fresno sobre el borde de su escudo, alargando su estocada para ensartar a bestias míticas y rivales antes de que puedan acercarse._
 
 - **Prerrequisito:** Rasgo de clase Estilo de lucha.
 - **Beneficio:** Cuando realizas un ataque con arma cuerpo a cuerpo usando una lanza (_spear_), pica (_pike_) o jabalina (_javelin_) durante tu turno, puedes ejecutar una estocada que aumenta el alcance de ese ataque en **5 pies**. No puedes aplicar este beneficio en ataques realizados mediante una reacción.
@@ -62,7 +62,7 @@ Estilos de Lucha (Nivel 1) diseñadas para campañas ambientadas en la Edad del 
 - **Beneficio:** Tus ataques desarmados infligen **1d6** de daño contundente. Además, mientras tengas a una criatura **Agarrada** (_Grappled_), tienes ventaja en las tiradas de ataque contra ella con armas ligeras o ataques desarmados.
 
 ### Rompeescudos de bronce
-> _Cuando las lanzas se astillaban y los escudos chocaban borde con borde, los campeones thyleanos recurrían a la fuerza bruta para enganchar el aro del escudo rival, desequilibrar al oponente y derribarlo sobre el polvo._
+> _Cuando las lanzas se astillaban y los escudos chocaban borde con borde, los campeones tileanos recurrían a la fuerza bruta para enganchar el aro del escudo rival, desequilibrar al oponente y derribarlo sobre el polvo._
 
 - **Prerrequisito:** Rasgo de clase Estilo de lucha.
 - **Beneficio:** Cuando realizas una maniobra de **Empujar** o **Derribar** (mediante un ataque desarmado) mientras empuñas un arma cuerpo a cuerpo, puedes aplicar la propiedad de **Maestría de arma** (_Weapon Mastery_) de tu arma al objetivo si este falla la tirada de salvación.

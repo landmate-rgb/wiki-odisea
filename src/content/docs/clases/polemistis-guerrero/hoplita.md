@@ -6,7 +6,7 @@ sidebar:
   order: 5.0
 ---
 
-_«Mantén tu puesto. Protege al guerrero de tu izquierda. Haz esto y los dioses recordarán tu nombre.» **— Inscripción sobre la Puerta de los Héroes, Mytros**_
+_«Mantén tu puesto. Protege al guerrero de tu izquierda. Haz esto y los dioses recordarán tu nombre.» **— Inscripción sobre la Puerta de los Héroes, Mitros**_
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
@@ -14,7 +14,7 @@ _«Mantén tu puesto. Protege al guerrero de tu izquierda. Haz esto y los dioses
 
 </figure>
 
-Los defensores de las polis aqueanas son entrenados desde jóvenes para combatir como hoplitas, guerreros disciplinados que forman el núcleo de los ejércitos de Thylea. Cada hoplita combate protegido por un pesado escudo redondo, diseñado para cubrir tanto a quien lo porta como al compañero que lucha a su lado. Armados con largas lanzas, jabalinas y la tradicional _xiphos_, estos guerreros encarnan las virtudes de la disciplina, el valor y el deber hacia la comunidad.
+Los defensores de las polis aqueanas son entrenados desde jóvenes para combatir como hoplitas, guerreros disciplinados que forman el núcleo de los ejércitos de Tilea. Cada hoplita combate protegido por un pesado escudo redondo, diseñado para cubrir tanto a quien lo porta como al compañero que lucha a su lado. Armados con largas lanzas, jabalinas y la tradicional _xiphos_, estos guerreros encarnan las virtudes de la disciplina, el valor y el deber hacia la comunidad.
 
 En batalla, los hoplitas combaten hombro con hombro en la célebre formación de falange. Cuando mantienen la cohesión de sus filas, una muralla de bronce y madera protege a cada guerrero bajo los escudos de sus camaradas. Los héroes que han perfeccionado este arte marcial se convierten en auténticos maestros de la guerra colectiva, capaces de mantener una línea inquebrantable incluso frente a monstruos, titanes y los horrores nacidos durante la Guerra de los Titanes.
 

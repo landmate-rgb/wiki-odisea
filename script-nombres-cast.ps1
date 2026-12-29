@@ -1,26 +1,48 @@
-$archivos = Get-ChildItem -Path ".\src\content" -Include *.md,*.mdx -Recurse
+﻿# Busca solo archivos .md y .mdx dentro de src\content, ignorando carpetas internas o archivos con _
+$archivos = Get-ChildItem -Path ".\src\content" -Recurse -File | Where-Object {
+    ($_.Extension -eq ".md" -or $_.Extension -eq ".mdx") -and
+    ($_.FullName -notmatch "\\(\.astro|node_modules)\\") -and
+    ($_.Name -notmatch "^_")
+}
 
-# Lista de reglas: cada entrada conserva mayúscula inicial y sufijos de género/número
+# Tildes definidas via Unicode para evitar errores de codificacion en PowerShell 5.1
+$oTilde = [char]0x00F3 # ó
+$aTilde = [char]0x00E1 # á
+$iTilde = [char]0x00ED # í
+
+# Lista de reglas: conserva mayuscula inicial y sufijos de genero/numero
 $reglas = @(
     @{ Patron = '(?<![/\w-])\b(T|t)hylea(n(?:o|a|os|as))?\b'; Base = 'ilea' },
     @{ Patron = '(?<![/\w-])\b(M|m)ytros\b'; Base = 'itros' },
     @{ Patron = '(?<![/\w-])\b(M|m)ytrian(o|a|os|as)\b'; Base = 'itrian' },
-    @{ Patron = '(?<![/\w-])\b(S|s)ydon\b'; Base = 'idón' },
+    @{ Patron = '(?<![/\w-])\b(S|s)ydon\b'; Base = "id${oTilde}n" },
     @{ Patron = '(?<![/\w-])\b(L|l)utheria\b'; Base = 'uteria' },
-    @{ Patron = '(?<![/\w-])\b(V|v)olkan\b'; Base = 'olkán' },
+    @{ Patron = '(?<![/\w-])\b(V|v)olkan\b'; Base = "olk${aTilde}n" },
     @{ Patron = '(?<![/\w-])\b(T|t)hemis(ian(?:o|a|os|as))?\b'; Base = 'emis' },
     @{ Patron = '(?<![/\w-])\b(K|k)yrah\b'; Base = 'ira' },
-    @{ Patron = '(?<![/\w-])\b(P|p)ythor\b'; Base = 'ítor' },
+    @{ Patron = '(?<![/\w-])\b(P|p)ythor\b'; Base = "${iTilde}tor" },
     @{ Patron = '(?<![/\w-])\b(V|v)allus\b'; Base = 'alus' }
 )
 
+# Codificador UTF-8 sin BOM (requerido para Astro)
+$utf8SinBom = New-Object System.Text.UTF8Encoding $false
+
 foreach ($archivo in $archivos) {
-    $contenido = Get-Content $archivo.FullName -Raw -Encoding UTF8
+    $contenidoCompleto = [System.IO.File]::ReadAllText($archivo.FullName, [System.Text.Encoding]::UTF8)
     $modificado = $false
     $aceptarTodoEnArchivo = $false
 
+    # Separar el bloque frontmatter (--- ... ---) del cuerpo del documento
+    $frontmatter = ""
+    $cuerpo = $contenidoCompleto
+
+    if ($contenidoCompleto -match '(?s)^(\s*---\r?\n.*?\r?\n---\r?\n?)(.*)$') {
+        $frontmatter = $matches[1]
+        $cuerpo = $matches[2]
+    }
+
     foreach ($regla in $reglas) {
-        $contenido = [regex]::Replace($contenido, $regla.Patron, {
+        $cuerpo = [regex]::Replace($cuerpo, $regla.Patron, {
             param($match)
 
             $original = $match.Value
@@ -34,8 +56,8 @@ foreach ($archivo in $archivos) {
             }
 
             $inicio = [Math]::Max(0, $match.Index - 40)
-            $longitud = [Math]::Min($contenido.Length - $inicio, $match.Length + 80)
-            $contexto = $contenido.Substring($inicio, $longitud) -replace "`r?`n", " "
+            $longitud = [Math]::Min($cuerpo.Length - $inicio, $match.Length + 80)
+            $contexto = $cuerpo.Substring($inicio, $longitud) -replace "`r?`n", " "
 
             Write-Host "`n----------------------------------------" -ForegroundColor DarkGray
             Write-Host "Archivo : " -NoNewline; Write-Host $archivo.Name -ForegroundColor Cyan
@@ -45,7 +67,7 @@ foreach ($archivo in $archivos) {
             Write-Host "  -->  " -NoNewline
             Write-Host $reemplazo -ForegroundColor Green
 
-            $respuesta = Read-Host "¿Aplicar este cambio? (S = Sí / N = No / T = Todo en este archivo)"
+            $respuesta = Read-Host "Aplicar este cambio? (S = Si / N = No / T = Todo en este archivo)"
 
             if ($respuesta -match '^(t|T)$') {
                 $script:aceptarTodoEnArchivo = $true
@@ -61,9 +83,10 @@ foreach ($archivo in $archivos) {
     }
 
     if ($modificado) {
-        Set-Content -Path $archivo.FullName -Value $contenido -Encoding UTF8 -NoNewline
-        Write-Host "✔ Archivo guardado: $($archivo.Name)" -ForegroundColor Yellow
+        $nuevoContenido = $frontmatter + $cuerpo
+        [System.IO.File]::WriteAllText($archivo.FullName, $nuevoContenido, $utf8SinBom)
+        Write-Host "[OK] Archivo guardado (UTF-8 sin BOM): $($archivo.Name)" -ForegroundColor Yellow
     }
 }
 
-Write-Host "`n¡Revisión completada!" -ForegroundColor Green
+Write-Host "`nRevision completada!" -ForegroundColor Green

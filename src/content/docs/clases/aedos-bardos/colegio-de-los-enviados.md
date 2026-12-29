@@ -12,9 +12,9 @@ sidebar:
 
 </figure>
 
-Los **Enviados** forman una red de diplomáticos, heraldos y mediadores al servicio de reyes, templos y ciudades en Thylea. Desde los días posteriores al Juramento de la Paz, cruzan fronteras entre polis rivales, territorios centauros y asentamientos de sirenas para restaurar el diálogo antes de que corra la sangre.
+Los **Enviados** forman una red de diplomáticos, heraldos y mediadores al servicio de reyes, templos y ciudades en Tilea. Desde los días posteriores al Juramento de la Paz, cruzan fronteras entre polis rivales, territorios centauros y asentamientos de sirenas para restaurar el diálogo antes de que corra la sangre.
 
-Venerando a **Mytros** y a **Vallus** como patronas de la civilización y el entendimiento, los miembros de este colegio estudian retórica, leyes, historia y costumbres locales, convirtiendo la diplomacia y las sagradas leyes de hospitalidad en un escudo tan poderoso como el acero.
+Venerando a **Mitros** y a **Valus** como patronas de la civilización y el entendimiento, los miembros de este colegio estudian retórica, leyes, historia y costumbres locales, convirtiendo la diplomacia y las sagradas leyes de hospitalidad en un escudo tan poderoso como el acero.
 
 ## Competencias Adicionales
 _Rasgo de nivel 3 del Colegio de los Enviados_
@@ -29,7 +29,7 @@ Dominas las tradiciones oratorias de las grandes polis, donde el destino de ciud
 ## Salvoconducto Sagrado
 _Rasgo de nivel 6 del Colegio de los Enviados_
 
-Invocas las antiguas leyes de tregua y hospitalidad reconocidas en toda Thylea para hacer vacilar a cualquier agresor. Cuando tú o una criatura amistosa visible a 30 pies o menos seáis elegidos como objetivo de un ataque, puedes gastar tu Reacción y un uso de tu **Inspiración Bárdica** para envolver al objetivo en el efecto del conjuro _Santuario_ (_Sanctuary_) sin gastar espacio de conjuro ni requerir componentes, usando tu CD de salvación de conjuros de Bardo.
+Invocas las antiguas leyes de tregua y hospitalidad reconocidas en toda Tilea para hacer vacilar a cualquier agresor. Cuando tú o una criatura amistosa visible a 30 pies o menos seáis elegidos como objetivo de un ataque, puedes gastar tu Reacción y un uso de tu **Inspiración Bárdica** para envolver al objetivo en el efecto del conjuro _Santuario_ (_Sanctuary_) sin gastar espacio de conjuro ni requerir componentes, usando tu CD de salvación de conjuros de Bardo.
 
 Las criaturas que no puedan oírte o que sean inmunes al estado de **Hechizado** no se ven afectadas por esta protección.
 

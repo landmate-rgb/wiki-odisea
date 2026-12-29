@@ -12,18 +12,18 @@ sidebar:
 
 </figure>
 
-En la Edad de Bronce de Thylea, la fe no funciona como una Iglesia centralizada, un dogma único ni una jerarquía clerical que dicte cómo vivir a todo el mundo. La religión es, ante todo, **relacional, territorial y ritual**: los mortales negocian con potencias antiguas mediante sacrificios, hospitalidad, tabúes y juramentos.
+En la Edad de Bronce de Tilea, la fe no funciona como una Iglesia centralizada, un dogma único ni una jerarquía clerical que dicte cómo vivir a todo el mundo. La religión es, ante todo, **relacional, territorial y ritual**: los mortales negocian con potencias antiguas mediante sacrificios, hospitalidad, tabúes y juramentos.
 
-En Thylea, el politeísmo es el pilar de la vida cotidiana. Ningún héroe es "monoteísta": se ofrecen libaciones a **Sydon** para evitar naufragios, se sacrifica a **Volkan** antes de forjar una armadura y se entonan himnos a **Mytros** en los festivales de la polis. Esto es el **Culto Cívico y Público**, y no tiene límites.
+En Tilea, el politeísmo es el pilar de la vida cotidiana. Ningún héroe es "monoteísta": se ofrecen libaciones a **Sidón** para evitar naufragios, se sacrifica a **Volkán** antes de forjar una armadura y se entonan himnos a **Mitros** en los festivales de la polis. Esto es el **Culto Cívico y Público**, y no tiene límites.
 
 Sin embargo, solo unos pocos elegidos deciden dar un paso más y convertirse en **Iniciados**, buscando una relación mística y personal o acceso a revelaciones esotéricas a través de rituales privados.
 
-Todo habitante de Thylea participa en el culto público tradicional. Los ciudadanos ofrecen sacrificios a numerosos dioses según la necesidad del momento:
+Todo habitante de Tilea participa en el culto público tradicional. Los ciudadanos ofrecen sacrificios a numerosos dioses según la necesidad del momento:
 
-- plegarias a Mytros antes de un juicio;
-- ofrendas a Volkan antes de una gran forja;
-- libaciones a Sydon antes de hacerse a la mar;
-- himnos a Pythor antes de la batalla.
+- plegarias a Mitros antes de un juicio;
+- ofrendas a Volkán antes de una gran forja;
+- libaciones a Sidón antes de hacerse a la mar;
+- himnos a Pítor antes de la batalla.
 
 Este culto público es universal y no concede beneficios mecánicos directos.
 
@@ -35,13 +35,13 @@ Un **culto mistérico** es una sociedad sagrada y secreta (o semiclandestina) de
 
 A diferencia del culto público —que busca apaciguar o pedir favores puntuales a todo el panteón—, los misterios transmiten **enseñanzas reservadas**: mitos no contados en la plaza, símbolos, gestos de reconocimiento, cantos, dietas o prohibiciones y ritos de paso que transforman al devoto.
 
-## Función dentro de Thylea
+## Función dentro de Tilea
 
 **Puente entre lo mortal y lo numinoso:** en un mundo donde los dioses y titanes caminan, discuten y exigen tributo, el culto encauza esa energía para que una _polis_, un clan o un barco no sean arrasados.
 
 **Memoria y linaje:** muchos cultos custodian tumbas heroicas, fuentes sagradas, tablillas o juramentos fundacionales que legitiman dinastías y fronteras.
 
-**Comunidad más allá de la sangre:** compartir una iniciación crea lealtades transversales (un iniciado de Volkan o de una ninfa del arrecife puede encontrar refugio o favores en tierras extrañas si conoce las señales).
+**Comunidad más allá de la sangre:** compartir una iniciación crea lealtades transversales (un iniciado de Volkán o de una ninfa del arrecife puede encontrar refugio o favores en tierras extrañas si conoce las señales).
 
 **Tensión política y épica:** los templos y santuarios compiten por prestigio, ofrendas y oráculos; en tiempos de guerra o presagios, los misterios empujan a sus elegidos a cumplir gestas que alteran el equilibrio de la isla.
 
@@ -56,7 +56,7 @@ A diferencia del culto público —que busca apaciguar o pedir favores puntuales
 **Jerarquía funcional, no burocrática:** los _hierofantes_, oráculos, guardianes del fuego o intérpretes de suertes administran el rito y el espacio sagrado, pero la autoridad real de un héroe proviene de su _kleos_ y de las señales que la divinidad le concede.
 
 # Principio Fundamental
-En la Edad de Bronce de Thylea, la piedad se divide entre la cortesía universal hacia lo divino y el compromiso íntimo con un solo misterio. **Un mortal puede honrar a todos los dioses, pero solo puede estar iniciado en un único culto mistérico simultáneamente.**
+En la Edad de Bronce de Tilea, la piedad se divide entre la cortesía universal hacia lo divino y el compromiso íntimo con un solo misterio. **Un mortal puede honrar a todos los dioses, pero solo puede estar iniciado en un único culto mistérico simultáneamente.**
 
 - **Culto Público:** ilimitado. Participar en libaciones, hecatombes, festivales o plegarias de ocasión no compite con ningún vínculo espiritual ni exige exclusividad.
 
@@ -70,7 +70,7 @@ A diferencia del culto cívico —que funciona como diplomacia colectiva para ev
 
 El principio de exclusividad no se limita a los grandes nombres del panteón; un culto mistérico activo puede pertenecer a:
 
-- **Un Dios Mayor:** figuras de alcance continental o cósmico, con templos, dogmas rituales y redes de iniciados dispersas por toda Thylea.
+- **Un Dios Mayor:** figuras de alcance continental o cósmico, con templos, dogmas rituales y redes de iniciados dispersas por toda Tilea.
 
 - **Un Titán:** potencias primordiales y temibles, a menudo ligadas a fuerzas antiguas, juramentos quebrados o devociones de alto coste moral y político.
 
@@ -84,14 +84,14 @@ El principio de exclusividad no se limita a los grandes nombres del panteón; un
 
 ### Matices y excepciones narrativas
 
-* **Doble cara de una misma moneda:** honrar en público a un dios rival de tu misterio no rompe el principio (por ejemplo, ofrecer vino a Sydon antes de zarpar siendo iniciado de otro culto), siempre que no traiciones los tabúes propios ni participes en ritos que exijan renunciar a tu juramento.
+* **Doble cara de una misma moneda:** honrar en público a un dios rival de tu misterio no rompe el principio (por ejemplo, ofrecer vino a Sidón antes de zarpar siendo iniciado de otro culto), siempre que no traiciones los tabúes propios ni participes en ritos que exijan renunciar a tu juramento.
 
 - **Sincretismo y máscaras:** en regiones fronterizas, dos cultos pueden identificar a una misma entidad bajo nombres distintos; para las reglas, sigue contando como **un único culto activo**, no como una acumulación de beneficios.
 
 - **Cambio de rumbo:** si un personaje desea abrazar otro misterio, debe recurrir a las reglas de **Cambio de Culto** (renuncia honorable, apostasía o conversión heroica); la regla de «1 activo» impide acumular rangos o milagros de dos iniciaciones a la vez.
 
 ## Piedad
-En Thylea, la fe no se mide en sermones ni en pureza interior abstracta, sino en **peso ritual y reputación ante lo sagrado**. Cada personaje posee una puntuación de Piedad vinculada a su culto mistérico activo, un registro vivo de cómo responde a las exigencias de su divinidad, sus sacerdotes y el orden del mundo.
+En Tilea, la fe no se mide en sermones ni en pureza interior abstracta, sino en **peso ritual y reputación ante lo sagrado**. Cada personaje posee una puntuación de Piedad vinculada a su culto mistérico activo, un registro vivo de cómo responde a las exigencias de su divinidad, sus sacerdotes y el orden del mundo.
 
 La Piedad se gana (y puede perderse) mediante acciones narrativas relevantes, nunca como un simple contador automático por subir de nivel.
 
@@ -126,7 +126,7 @@ A diferencia de la Fama —que mide lo que los mortales cantan sobre ti—, la P
 
 ### Pérdida de Piedad y Mácula Ritual (_Miasma_)
 
-En la Edad de Bronce de Thylea, la Piedad no es una virtud adquirida de por vida: es un equilibrio que se sostiene mediante el respeto a los límites sagrados. Cuando un iniciado quebranta esos límites, no solo pierde favor divino; contrae **mácula** (_miasma_), una mancha ritual que altera su relación con el culto, con los santuarios y con la propia divinidad.
+En la Edad de Bronce de Tilea, la Piedad no es una virtud adquirida de por vida: es un equilibrio que se sostiene mediante el respeto a los límites sagrados. Cuando un iniciado quebranta esos límites, no solo pierde favor divino; contrae **mácula** (_miasma_), una mancha ritual que altera su relación con el culto, con los santuarios y con la propia divinidad.
 
 **La Piedad también puede perderse** mediante acciones que contradigan la naturaleza del misterio o humillen el honor (_timē_) del dios.
 
@@ -238,19 +238,19 @@ Ejemplos:
 No todos los iniciados llegarán a convertirse en Elegidos.
 
 ## Dioses Mayores y Dioses Menores
-En la Edad de Bronce de Thylea, la diferencia fundamental entre un culto mistérico consagrado a un Dios Mayor o Titán y uno vinculado a un dios menor no reside en la potencia bruta de sus milagros, sino en su **alcance geográfico y simbólico**: mientras los grandes poderes proyectan su voluntad y sus bendiciones en cualquier rincón de la isla, las deidades locales, ninfas o héroes fundadores mantienen una soberanía intensa pero circunscrita a su territorio, linaje o elemento, de modo que sus dones brillan con fuerza dentro de su dominio y pierden nitidez o exigencia cuando el iniciado se adentra en tierras que no les pertenecen.
+En la Edad de Bronce de Tilea, la diferencia fundamental entre un culto mistérico consagrado a un Dios Mayor o Titán y uno vinculado a un dios menor no reside en la potencia bruta de sus milagros, sino en su **alcance geográfico y simbólico**: mientras los grandes poderes proyectan su voluntad y sus bendiciones en cualquier rincón de la isla, las deidades locales, ninfas o héroes fundadores mantienen una soberanía intensa pero circunscrita a su territorio, linaje o elemento, de modo que sus dones brillan con fuerza dentro de su dominio y pierden nitidez o exigencia cuando el iniciado se adentra en tierras que no les pertenecen.
 
 ### Dioses Mayores y Titanes
-Sus bendiciones funcionan en cualquier lugar de Thylea.
+Sus bendiciones funcionan en cualquier lugar de Tilea.
 
 Ejemplos:
-- Mytros;
-- Pythor;
-- Vallus;
-- Volkan;
-- Sydon;
-- Lutheria;
-- Thylea.
+- Mitros;
+- Pítor;
+- Valus;
+- Volkán;
+- Sidón;
+- Luteria;
+- Tilea.
 
 ### Dioses Menores
 Sus milagros están vinculados a su dominio. 
@@ -268,7 +268,7 @@ Un héroe fundador concede bendiciones relacionadas con:
 Fuera de su esfera de influencia, los poderes pueden debilitarse o funcionar con menor frecuencia.
 
 # Cambio de Culto
-En Thylea, la iniciación no es un trámite revocable ni una membresía intercambiable: es un juramento de sintonía entre un mortal y una potencia sagrada. **La iniciación es exclusiva.** Si un héroe desea ser admitido en los misterios de otro dios, ninfa o titán, primero debe romper o disolver el vínculo anterior. El modo en que se produce esa ruptura determina tanto el coste mecánico como el precio político y mítico.
+En Tilea, la iniciación no es un trámite revocable ni una membresía intercambiable: es un juramento de sintonía entre un mortal y una potencia sagrada. **La iniciación es exclusiva.** Si un héroe desea ser admitido en los misterios de otro dios, ninfa o titán, primero debe romper o disolver el vínculo anterior. El modo en que se produce esa ruptura determina tanto el coste mecánico como el precio político y mítico.
 
 ## Renuncia Honorable
 

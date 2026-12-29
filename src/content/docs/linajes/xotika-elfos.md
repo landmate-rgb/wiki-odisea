@@ -10,12 +10,12 @@ created: 2023-10-03T21:11:59
 
 </figure>
 
-Los elfos son los últimos herederos de una edad olvidada en Thylea. Mucho antes de que las polis humanas dominaran las costas y antes de que los reinos enanos extendieran sus caminos desde Kor Erebos, los xotiká alzaron ciudades cuya grandeza rivalizaba con la de los propios dioses. Ahora aquellas maravillas han desaparecido: **Escila**, la Ciudad de las Cien Agujas, duerme bajo las olas del mar, mientras que los templos y pirámides de **Nys** se consumen lentamente bajo el sol y las arenas.
+Los elfos son los últimos herederos de una edad olvidada en Tilea. Mucho antes de que las polis humanas dominaran las costas y antes de que los reinos enanos extendieran sus caminos desde Kor Erebos, los xotiká alzaron ciudades cuya grandeza rivalizaba con la de los propios dioses. Ahora aquellas maravillas han desaparecido: **Escila**, la Ciudad de las Cien Agujas, duerme bajo las olas del mar, mientras que los templos y pirámides de **Nys** se consumen lentamente bajo el sol y las arenas.
 
 Para los elfos, la verdadera inmortalidad reside en la memoria. Mientras los humanos celebran las hazañas del presente y los enanos buscan la perfección en sus obras, los xotiká preservan canciones, genealogías y crónicas milenarias para que ningún héroe, monumento o verdad del pasado caiga en el olvido.
 
 ## Nombres de Elfos
-La lengua élfica es la más antigua hablada por los pueblos mortales de Thylea, y los poetas aseguran que fue la lengua misma de los primeros dioses.
+La lengua élfica es la más antigua hablada por los pueblos mortales de Tilea, y los poetas aseguran que fue la lengua misma de los primeros dioses.
 
 - **Nombres masculinos:** Agamedes, Alcimedes, Asterión, Castor, Deileon, Dimoetes, Endymion, Eneo, Eos, Ereuthalion, Galanthis, Ganímedes, Gelanor, Helios, Hermeias, Hipólito, Hylas, Iasus, Ikelos, Ioneus, Laërtes, Leucus, Lycaon, Lysis, Nycteus, Orión, Sarpedón, Theiodamas, Zelos.
 - **Nombres femeninos:** Aegiale, Aella, Aethilla, Ariadna, Artemisia, Asteria, Atalanta, Caenis, Calipso, Casandra, Casiopea, Cilla, Circe, Cleopatra, Diana, Egea, Hypolita, Ismene, Lethaea, Lysianassa, Natasa, Nausicaa, Polymnia, Psyche, Pythia, Selene, Thalestris, Zephyra.

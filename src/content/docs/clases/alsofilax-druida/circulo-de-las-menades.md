@@ -11,7 +11,7 @@ sidebar:
 
 </figure>
 
-Los alsófilakes del **Círculo de las Ménades** rechazan la serena armonía de la naturaleza para abrazar su faceta más caótica, desinhibida y embriagadora. Inspirados por los antiguos cultos extáticos de los bosques y las montañas de Thylea —y por las festividades salvajes de Lutheria—, estos druidas actúan como heraldos del frenesí primordial, desatando las pasiones ocultas de los mortales y rompiendo las cadenas de la civilización mediante la danza, el vino sagrado y el terror pánico.
+Los alsófilakes del **Círculo de las Ménades** rechazan la serena armonía de la naturaleza para abrazar su faceta más caótica, desinhibida y embriagadora. Inspirados por los antiguos cultos extáticos de los bosques y las montañas de Tilea —y por las festividades salvajes de Luteria—, estos druidas actúan como heraldos del frenesí primordial, desatando las pasiones ocultas de los mortales y rompiendo las cadenas de la civilización mediante la danza, el vino sagrado y el terror pánico.
 
 ## Conjuros del Círculo
 _Rasgo de nivel 3 del Círculo de las Ménades_

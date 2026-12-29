@@ -4,7 +4,13 @@ sidebar:
   order: 5.0
 ---
 
- El bronce es el metal habitual para fabricar armas en Thylea. Aunque permite obtener filos eficaces, es más quebradizo que el hierro y el acero, por lo que las hojas excepcionalmente largas son poco prácticas. Las espadas suelen ser relativamente cortas, mientras que las lanzas dominan el combate organizado y la guerra entre ciudades y pueblos.
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Infografía ilustrada de armas de la Era de Bronce](../resources/604998cebf81c77e5fe668fe75fab3c1.webp)
+
+</figure>
+
+El bronce es el metal habitual para fabricar armas en Tilea. Aunque permite obtener filos eficaces, es más quebradizo que el hierro y el acero, por lo que las hojas excepcionalmente largas son poco prácticas. Las espadas suelen ser relativamente cortas, mientras que las lanzas dominan el combate organizado y la guerra entre ciudades y pueblos.
 
 Las armas de hierro o acero son excepcionales y suelen proceder de reliquias antiguas o de los tesoros de los Señores de los Dragones.
 
@@ -49,7 +55,7 @@ Las armas bendecidas por los Cinco Dioses o fabricadas con metal estelar ignoran
 
 - **Akontisma (dardo):** Dardo corto y ligero con astil de madera emplumado y punta estrecha de bronce, equilibrado para ser lanzado rápidamente en escaramuzas a corta distancia.
 - **Sphendone (honda de las estepas):** Banda trenzada de cuero o cáñamo con un receptáculo central para proyectiles de piedra o balas de plomo fundido, empleada por pastores y hostigadores ligeros.
-- **Toxon (arco corto de Thylea):** Arco simple de madera flexible curvada en un solo arco y encordado con tendón animal, ligero y manejable para cazar o combatir en movimiento.
+- **Toxon (arco corto de Tilea):** Arco simple de madera flexible curvada en un solo arco y encordado con tendón animal, ligero y manejable para cazar o combatir en movimiento.
 
 ### Armas marciales
 
@@ -88,7 +94,7 @@ Las armas bendecidas por los Cinco Dioses o fabricadas con metal estelar ignoran
 
 ### Armas especiales
 
-Estas armas no forman parte del armamento habitual de los ejércitos de Thylea. Su presencia responde a tradiciones particulares, pueblos extranjeros o circunstancias específicas de la campaña.
+Estas armas no forman parte del armamento habitual de los ejércitos de Tilea. Su presencia responde a tradiciones particulares, pueblos extranjeros o circunstancias específicas de la campaña.
 
 |**Arma**|**Coste**|**Daño**|**Peso**|**Propiedades**|**Maestría**|
 |---|---|---|---|---|---|
@@ -123,6 +129,6 @@ Si no se cumple esta condición, el dory conserva sus propiedades habituales: 1d
 
 ### Consideraciones sobre el armamento
 
-- **Ballestas:** no forman parte del armamento habitual de Thylea. Solo deberían aparecer como artefactos excepcionales de una era perdida.
+- **Ballestas:** no forman parte del armamento habitual de Tilea. Solo deberían aparecer como artefactos excepcionales de una era perdida.
     
 - **Acero de los Señores de los Dragones:** las armas de hierro o acero procedentes del Viejo Mundo son reliquias poco comunes. A efectos de superar resistencias e inmunidades al daño de ataques no mágicos, se consideran mágicas, aunque no reciben bonificaciones mágicas al ataque o al daño. Ignoran la regla de Bronce mellado.

@@ -14,7 +14,7 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'Odisea de los Señores Dragones',
-			description: 'Wiki de campaña, clases, linajes, religión y regiones de Thylea.',
+			description: 'Wiki de campaña, clases, linajes, religión y regiones de Tilea.',
 			customCss: ['./src/styles/custom.css'],
 			plugins: [starlightAutoSidebar()],
 			defaultLocale: 'root',
@@ -47,9 +47,9 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'campana', collapsed: true } }],
 				},
 				{
-					label: 'Thylea',
+					label: 'Tilea',
 					collapsed: true,
-					items: [{ autogenerate: { directory: 'thylea', collapsed: true } }],
+					items: [{ autogenerate: { directory: 'tilea', collapsed: true } }],
 				},
 				{
 					label: 'Linajes',

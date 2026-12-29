@@ -15,12 +15,12 @@ sidebar:
 
 </figure>
 
-En Thylea, donde los dioses caminan entre los mortales y las antiguas potencias todavía reclaman su dominio, la fe posee un poder verdadero. Los klerikoi son sacerdotes elegidos para actuar como intermediarios entre los mortales y las divinidades, canalizando su poder mediante plegarias y ritos sagrados.
+En Tilea, donde los dioses caminan entre los mortales y las antiguas potencias todavía reclaman su dominio, la fe posee un poder verdadero. Los klerikoi son sacerdotes elegidos para actuar como intermediarios entre los mortales y las divinidades, canalizando su poder mediante plegarias y ritos sagrados.
 
 Estos servidores de los dioses pueden sanar heridas, proteger a sus compañeros, purificar lugares profanados o descargar la cólera divina sobre sus enemigos. Su autoridad procede tanto de sus milagros como de su conocimiento de las tradiciones religiosas.
 
 ### Servidores de los dioses
-Los dioses de Thylea han determinado el curso de la historia mediante sus acciones, rivalidades y pactos. Los klerikoi preservan sus cultos y conocen los ritos necesarios para solicitar su protección o aplacar su ira.
+Los dioses de Tilea han determinado el curso de la historia mediante sus acciones, rivalidades y pactos. Los klerikoi preservan sus cultos y conocen los ritos necesarios para solicitar su protección o aplacar su ira.
 
 Algunos custodian templos, presiden sacrificios y aconsejan a los gobernantes. Otros recorren los caminos llevando las bendiciones de su divinidad o se consagran a interpretar presagios y proteger santuarios.
 
@@ -37,7 +37,7 @@ Aunque muchos klerikoi permanecen en templos y santuarios, otros emprenden avent
 Sea cual sea su propósito, los klerikoi representan el poder de lo sagrado en un mundo donde una plegaria puede alterar el curso de una batalla y decidir el destino de un héroe.
 
 ### Clérigo: Sacerdote de un dios lejano
-Adoras a una de las deidades del mundo, proveniente de fuera de Thylea. La veneración de este dios se ha mantenido viva en tu familia durante generaciones. La mayoría contempla tu devoción por una deidad ajena con cierta diversión, pero hay quienes consideran que tal culto debería ser erradicado.
+Adoras a una de las deidades del mundo, proveniente de fuera de Tilea. La veneración de este dios se ha mantenido viva en tu familia durante generaciones. La mayoría contempla tu devoción por una deidad ajena con cierta diversión, pero hay quienes consideran que tal culto debería ser erradicado.
 
 ### Clérigo: Sacerdote de los Cinco Dioses
-Adoras a los Cinco. Tú, junto con otros como tú, mantienes viva la fe realizando milagros y canalizando el poder de los Cinco. Te has consagrado a resistir la creciente influencia de los titanes, Sydon y Lutheria.
+Adoras a los Cinco. Tú, junto con otros como tú, mantienes viva la fe realizando milagros y canalizando el poder de los Cinco. Te has consagrado a resistir la creciente influencia de los titanes, Sidón y Luteria.

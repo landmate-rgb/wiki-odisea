@@ -20,4 +20,4 @@ Perteneces a una gran familia o tribu sobre la que pesa una maldición ancestral
 ## Bendición Divina
 **Bendición de los Dioses.** Tú y tu familia directa sois **inmunes a las maldiciones, a las enfermedades y al estado de Envenenado**.
 
-> **Linajes Nativos de Thylea: El Maldito.** Los linajes nativos (centauros, medusas, minotauros, sátiros y sirenas) encajan especialmente bien con esta Senda Épica, ya que muchos de sus pueblos fueron sometidos en el pasado a maldiciones divinas o titánicas.
+> **Linajes Nativos de Tilea: El Maldito.** Los linajes nativos (centauros, medusas, minotauros, sátiros y sirenas) encajan especialmente bien con esta Senda Épica, ya que muchos de sus pueblos fueron sometidos en el pasado a maldiciones divinas o titánicas.

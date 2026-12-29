@@ -1,10 +1,10 @@
-﻿---
+---
 title: "Indumentaria y objetos personales"
 sidebar:
   order: 2
 ---
 
-La vestimenta habitual de Thylea se compone de prendas de lino o lana, adaptadas al clima y a las costumbres de cada región. Las prendas se sujetan mediante cinturones, fíbulas y cordones, y suelen llevarse en capas. La calidad del tejido, los bordados y los adornos permiten distinguir la posición social de quien las viste.
+La vestimenta habitual de Tilea se compone de prendas de lino o lana, adaptadas al clima y a las costumbres de cada región. Las prendas se sujetan mediante cinturones, fíbulas y cordones, y suelen llevarse en capas. La calidad del tejido, los bordados y los adornos permiten distinguir la posición social de quien las viste.
 
 Los precios siguientes corresponden a prendas adquiridas a artesanos o comerciantes. En muchas comunidades, la ropa se confecciona en el ámbito familiar y no se compra habitualmente.
 

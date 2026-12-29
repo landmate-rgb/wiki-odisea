@@ -7,7 +7,7 @@ sidebar:
   
 ---
 
-# Cultos Menores de Thylea
+# Cultos Menores de Tilea
 Los Dioses Menores son potencias divinas de alcance limitado. A diferencia de los Cinco Dioses, los Titanes o las Potencias Primordiales, su influencia suele estar vinculada a una región, una comunidad, una tradición o una esfera de influencia muy concreta.
 
 Aunque pueden conceder milagros auténticos, sus dones son más especializados y menos poderosos que los otorgados por los Grandes Poderes.
@@ -355,4 +355,4 @@ puedes obtener ventaja en:
 Usos por Descanso Largo: Bonificador por Competencia
 
 # Influencia Local
-Todos los Dioses Menores comparten una limitación fundamental: Su poder está ligado a una comunidad, territorio, tradición o concepto concreto. Por ello, sus cultos poseen una gran relevancia cultural y narrativa, pero sus milagros y bendiciones siempre son inferiores a los otorgados por los Cinco Dioses, los Titanes o las Potencias Primordiales. Esto garantiza que los Dioses Menores sigan siendo atractivos por identidad y trasfondo, sin eclipsar a las grandes fuerzas religiosas de Thylea.
+Todos los Dioses Menores comparten una limitación fundamental: Su poder está ligado a una comunidad, territorio, tradición o concepto concreto. Por ello, sus cultos poseen una gran relevancia cultural y narrativa, pero sus milagros y bendiciones siempre son inferiores a los otorgados por los Cinco Dioses, los Titanes o las Potencias Primordiales. Esto garantiza que los Dioses Menores sigan siendo atractivos por identidad y trasfondo, sin eclipsar a las grandes fuerzas religiosas de Tilea.

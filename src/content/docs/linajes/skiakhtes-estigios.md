@@ -12,7 +12,7 @@ created: 2024-09-18T22:00:39
 
 Los **skiakhtes** (llamados despectivamente _estigios_ por el vulgo) descienden de linajes humanos marcados por antiguos pactos o uniones con entidades del **Mar Inferior** (_Nether Sea_), como _empusai_, _erinias_ o espectros del Inframundo. Portan cuernos variados, colas gruesas de cuatro a cinco pies, colmillos afilados, ojos de un único color sólido sin pupila visible y tonos de piel que abarcan desde los matices humanos hasta diversos tonos rojizos.
 
-Carentes de polis propia, sobreviven en minoría en los barrios humildes de las ciudades humanas bajo la constante sospecha de servir en secreto a **Lutheria**. Aunque tardan en conceder su confianza, cuando un skiakhtes entrega su lealtad lo hace de por vida, habiendo aprendido desde joven a abrirse paso mediante la astucia, el encanto o la intimidación.
+Carentes de polis propia, sobreviven en minoría en los barrios humildes de las ciudades humanas bajo la constante sospecha de servir en secreto a **Luteria**. Aunque tardan en conceder su confianza, cuando un skiakhtes entrega su lealtad lo hace de por vida, habiendo aprendido desde joven a abrirse paso mediante la astucia, el encanto o la intimidación.
 
 ## Nombres Estigios
 Los skiakhtes suelen llevar nombres propios de la polis donde nacieron, nombres antiguos heredados de su linaje del Mar Inferior o bien nombres de «virtud» adoptados en su juventud para encarnar un ideal o un destino.

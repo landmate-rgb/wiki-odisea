@@ -18,7 +18,7 @@ sidebar:
 
 ## La Leyenda de Talieus
 
-Entre los enanos de las aldeas apartadas y las casas más antiguas de Thylea, Talieus no es un nombre que se pronuncie a la ligera. En las _poleis_ dominadas por los Cinco Dioses —o allí donde los Titanes exigen tributo abierto— su culto ha retrocedido a los márgenes; sin embargo, en los valles remotos y en las estirpes que conservan tablillas de bronce sin traducir, el viejo señor sigue siendo el primer eslabón de la cadena.
+Entre los enanos de las aldeas apartadas y las casas más antiguas de Tilea, Talieus no es un nombre que se pronuncie a la ligera. En las _poleis_ dominadas por los Cinco Dioses —o allí donde los Titanes exigen tributo abierto— su culto ha retrocedido a los márgenes; sin embargo, en los valles remotos y en las estirpes que conservan tablillas de bronce sin traducir, el viejo señor sigue siendo el primer eslabón de la cadena.
 
 Las crónicas más herméticas lo nombran como el Primer Herrero, aquel que separó el metal de la escoria antes de que existieran las murallas. Otras versiones, igualmente antiguas, sostienen que no es un artesano sino el espíritu vivo del propio volcán. En el seno del culto no se disputa cuál de las dos lecturas es cierta: los iniciados asumen que el lenguaje mortal carece de palabras para abarcar su naturaleza y que toda definición es, como mucho, una sombra proyectada sobre el muro de la cámara.
 
@@ -44,7 +44,7 @@ Sus santuarios suelen ser recintos sobrios: un hogar apagado que se reaviva en f
 
 ### Los Milagros de Talieus
 
-Quienes observan el culto desde fuera dudan de si sus dones proceden de un dios, de una fuerza telúrica consciente o de un pacto anterior a los nombres de Thylea. Tampoco los iniciados insisten en resolver el enigma: para ellos, el milagro es una respuesta del yunque, no una tesis teológica.
+Quienes observan el culto desde fuera dudan de si sus dones proceden de un dios, de una fuerza telúrica consciente o de un pacto anterior a los nombres de Tilea. Tampoco los iniciados insisten en resolver el enigma: para ellos, el milagro es una respuesta del yunque, no una tesis teológica.
 
 Las plegarias de sus sacerdotes pueden templar el metal en condiciones adversas, sostener el ánimo bajo un derrumbe, desviar el calor o convocar chispas y temblores breves como advertencia. Algunos eruditos sospechan que el culto canaliza el pulso de la propia corteza de la isla; otros temen que cada prodigio sea un préstamo cobrado sobre el próximo despertar de Kor Erebos.
 

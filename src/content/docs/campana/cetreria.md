@@ -11,9 +11,9 @@ sidebar:
 
 </figure>
 
-La cetrería desempeña un papel fundamental en la vida cotidiana de muchos habitantes de Thylea, especialmente entre los cazadores de **La Gran Hylea**, los exploradores de **Estoria** y los pobladores de las islas del **Golfo Cerúleo**. El empleo de halcones para cazar, explorar o servir de compañía trasciende a las élites de Mytros, y numerosos viajeros y batidores dependen de sus aves rapaces para sobrevivir en las tierras salvajes.
+La cetrería desempeña un papel fundamental en la vida cotidiana de muchos habitantes de Tilea, especialmente entre los cazadores de **La Gran Hylea**, los exploradores de **Estoria** y los pobladores de las islas del **Golfo Cerúleo**. El empleo de halcones para cazar, explorar o servir de compañía trasciende a las élites de Mitros, y numerosos viajeros y batidores dependen de sus aves rapaces para sobrevivir en las tierras salvajes.
 
-Los halcones adiestrados de Thylea son animales excepcionalmente entrenados que rivalizan en utilidad con una criatura invocada mediante el conjuro _Encontrar familiar_ (_Find Familiar_). Sin embargo, no son espíritus mágicos: si mueren, no es posible volver a invocarlos.
+Los halcones adiestrados de Tilea son animales excepcionalmente entrenados que rivalizan en utilidad con una criatura invocada mediante el conjuro _Encontrar familiar_ (_Find Familiar_). Sin embargo, no son espíritus mágicos: si mueren, no es posible volver a invocarlos.
 
 ### Manejo del halcón
 Los halcones adiestrados utilizan el perfil de **Halcón** (_Hawk_) del _Manual de Monstruos_. Un halcón adiestrado comparte tu puntuación de **Iniciativa** y actúa inmediatamente después de tu turno. Estas aves superan con creces el adiestramiento de las rapaces ordinarias: no requieren equipo especial para manejarlas o entrenarlas y se posan cómodamente sobre el hombro de su adiestrador cuando no están volando.
@@ -24,10 +24,10 @@ Un halcón piensa de forma independiente, pero obedecerá tus órdenes lo mejor 
 Los halcones necesitan tiempo cada día para estirar las alas y alimentarse. También pueden cazar para abastecer al grupo en tierras salvajes: utiliza las reglas de búsqueda de alimento (_Foraging_) de la _Guía del Dungeon Master_ para determinar la cantidad de víveres que logra encontrar el ave.
 
 ### Tiradas de salvación contra muerte
-A diferencia de la mayoría de los PNJ y bestias comunes, los halcones adiestrados de Thylea utilizan el sistema de **tiradas de salvación contra muerte** igual que los personajes jugadores cuando sus Puntos de Golpe se reducen a 0.
+A diferencia de la mayoría de los PNJ y bestias comunes, los halcones adiestrados de Tilea utilizan el sistema de **tiradas de salvación contra muerte** igual que los personajes jugadores cuando sus Puntos de Golpe se reducen a 0.
 
 ### Comprar un halcón adiestrado
-Aunque los mejores ejemplares proceden de los cetreros de **Estoria** y de las comunidades silvestres cercanas a **La Gran Hylea**, es posible adquirir estas aves en cualquiera de las grandes polis de Thylea, como **Mytros** o **Aresia**. Un halcón adiestrado suele costar **100 es** (o su equivalente en dracmas) y es capaz de ejecutar todas las acciones básicas descritas en la sección _Órdenes al halcón_.
+Aunque los mejores ejemplares proceden de los cetreros de **Estoria** y de las comunidades silvestres cercanas a **La Gran Hylea**, es posible adquirir estas aves en cualquiera de las grandes polis de Tilea, como **Mitros** o **Aresia**. Un halcón adiestrado suele costar **100 es** (o su equivalente en dracmas) y es capaz de ejecutar todas las acciones básicas descritas en la sección _Órdenes al halcón_.
 
 ---
 

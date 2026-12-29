@@ -10,7 +10,7 @@ _Diosa del Sol, la Civilización, la Justicia y el Orden Heroico_
 
 **Información General**
 
-**Nombre Completo:** Mytros, Señora del Sol Dorado, Protectora de las Poleis, Madre de las Leyes.
+**Nombre Completo:** Mitros, Señora del Sol Dorado, Protectora de las Poleis, Madre de las Leyes.
 
 **Tipo de Poder:** Diosa Mayor.
 
@@ -36,21 +36,21 @@ _Diosa del Sol, la Civilización, la Justicia y el Orden Heroico_
 - Escarlata
 
 **Centros de Culto Principales:**
-- La Gran Acrópolis de Mytros
+- La Gran Acrópolis de Mitros
 - Los tribunales sagrados de las ciudades
 - Templos urbanos y altares cívicos
 
 ## Mito y Teología
 
 **La Naturaleza de la Diosa**
-Mytros es la portadora de la luz civilizadora que puso fin al reinado del caos titánico. Allí donde llega su luz florecen las ciudades, las leyes y la cooperación entre mortales.
+Mitros es la portadora de la luz civilizadora que puso fin al reinado del caos titánico. Allí donde llega su luz florecen las ciudades, las leyes y la cooperación entre mortales.
 
 Los fieles enseñan que la barbarie, la tiranía y la anarquía son sombras nacidas de la ausencia de su guía.
 
 Para sus devotos, la civilización es un ideal sagrado. Construir, gobernar, proteger y mejorar la polis constituye una forma de adoración tan válida como los sacrificios rituales.
 
 ### Enseñanzas Fundamentales
-Los Misterios de Mytros enseñan que:
+Los Misterios de Mitros enseñan que:
 1.  La civilización es el mayor logro de los mortales.
 2.  La justicia debe prevalecer sobre la fuerza bruta.
 3.  El héroe existe para proteger a la comunidad.
@@ -67,7 +67,7 @@ El culto está dirigido por:
 No es extraño que gobernantes, estrategas o legisladores formen parte de los Misterios.
 
 **Lugares Sagrados**
-Los templos de Mytros suelen levantarse en puntos elevados para recibir los primeros rayos del amanecer.
+Los templos de Mitros suelen levantarse en puntos elevados para recibir los primeros rayos del amanecer.
 Cada templo contiene:
 - un altar de fuego perpetuo;
 - una sala de juicios;
@@ -83,7 +83,7 @@ Cada templo contiene:
 - Ofrendas de aceite, vino y pan.
 
 **Mandamientos del Culto**
-Un devoto de Mytros debe:
+Un devoto de Mitros debe:
 1.  Proteger a los inocentes.
 2.  Respetar los juramentos legítimos.
 3.  Defender la civilización frente a la barbarie.
@@ -91,7 +91,7 @@ Un devoto de Mytros debe:
 5.  Promover la paz justa cuando sea posible.
 
 **Tabúes**
-Un devoto de Mytros nunca debe:
+Un devoto de Mitros nunca debe:
 1.  Romper deliberadamente un juramento solemne.
 2.  Gobernar mediante el terror o la tiranía.
 3.  Traicionar a quienes dependen de su protección.
@@ -125,7 +125,7 @@ Un devoto de Mytros nunca debe:
 **-5 o más Piedad**
 - Traicionar una ciudad bajo tu protección.
 - Convertirte en instrumento de la tiranía.
-- Profanar un templo de Mytros.
+- Profanar un templo de Mitros.
 
 **Rango II: Iniciado**
 **Piedad 10+**
@@ -137,32 +137,32 @@ Mientras las llamas del altar arden, recita los nombres de héroes, gobernantes 
 Cuando el primer rayo del amanecer atraviesa el santuario, el aspirante debe jurar públicamente una obligación personal para el bien de los demás.
 Aquellos que rompen este juramento pierden inmediatamente el favor de la diosa.
 
-**Milagros de Mytros**
+**Milagros de Mitros**
 Al convertirse en Iniciado, el personaje elige uno de los siguientes Milagros.
 
 **Milagro de Poder**
 **Luz de la Civilización**
-Has aprendido a invocar una chispa de la luz de Mytros.
+Has aprendido a invocar una chispa de la luz de Mitros.
 - Obtienes el truco **Luz**.
 - Además puedes lanzar **Heroísmo** una vez por descanso largo sin gastar espacios de conjuro.
 La característica para este conjuro es Carisma, Sabiduría o Inteligencia (a elección del iniciado).
 
 **Milagro de Protección**
 **Escudo de la Justa Causa**
-Cuando tú o una criatura a 9 metros falle una tirada de salvación, puedes invocar el favor de Mytros.
+Cuando tú o una criatura a 9 metros falle una tirada de salvación, puedes invocar el favor de Mitros.
 - Añade 1d6 a la tirada después de conocer el resultado.
 - Puedes usar este poder una vez por descanso largo.
 
 **Milagro de Favor**
 **Voz de la Polis**
-La presencia de Mytros impregna tus palabras.
+La presencia de Mitros impregna tus palabras.
 - Obtienes competencia en Persuasión.
 - Si ya la poseías, obtienes Pericia.
 - Una vez por descanso largo puedes obtener ventaja en una prueba de Persuasión o Perspicacia antes de realizarla.
 
 **Rango III: Elegido**
 **Piedad 25+**
-Para convertirse en Elegido de Mytros, el héroe debe realizar una gesta que fortalezca la civilización de Thylea.
+Para convertirse en Elegido de Mitros, el héroe debe realizar una gesta que fortalezca la civilización de Tilea.
 Ejemplos:
 - salvar una ciudad de la destrucción;
 - restaurar un reino legítimo;
@@ -172,7 +172,7 @@ La decisión final siempre corresponde a la propia diosa.
 
 **Bendición del Elegido**
 **Corona de la Aurora**
-La luz de Mytros te reconoce como uno de sus campeones.
+La luz de Mitros te reconoce como uno de sus campeones.
 Obtienes los siguientes beneficios:
 - Tu puntuación de Carisma o Sabiduría aumenta en 1, hasta un máximo de 20.
 - Ganas resistencia al daño radiante.
@@ -184,7 +184,7 @@ Mientras la Corona esté activa:
 - Los efectos de miedo sobre ti terminan inmediatamente.
 
 **Favores del Culto**
-Los iniciados de Mytros pueden solicitar:
+Los iniciados de Mitros pueden solicitar:
 - alojamiento en templos urbanos;
 - acceso a archivos legales;
 - audiencias con magistrados;
@@ -194,19 +194,19 @@ Los Elegidos suelen recibir honores públicos y reconocimiento en muchas poleis.
 
 **Relación con Otros Cultos**
 **Aliados**
-- Vallus
-- Volkan
+- Valus
+- Volkán
 - Cultos heroicos civilizadores
 **Rivales**
-- Pythor (disputas entre ley y gloria personal)
+- Pítor (disputas entre ley y gloria personal)
 - Algunos héroes divinizados especialmente individualistas
 **Enemigos Tradicionales**
-- Sydon
-- Lutheria
+- Sidón
+- Luteria
 - Cultos dedicados al caos, la anarquía o la tiranía
 
 **Oráculos y Presagios**
-Mytros se comunica mediante:
+Mitros se comunica mediante:
 - amaneceres extraordinarios;
 - águilas;
 - coronas de laurel intactas tras una batalla;
@@ -214,4 +214,4 @@ Mytros se comunica mediante:
 - sueños iluminados por el sol naciente.
 
 **Juramento Sagrado**
-_"Que mi nombre se extinga antes que mi honor, y que la luz de Mytros me abandone si abandono a aquellos que he jurado proteger."_
+_"Que mi nombre se extinga antes que mi honor, y que la luz de Mitros me abandone si abandono a aquellos que he jurado proteger."_

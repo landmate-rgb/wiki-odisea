@@ -7,7 +7,7 @@ sidebar:
 
 ## Moneda
 
-En Thylea, las ciudades-estado acuñan sus propias monedas. Aunque las piezas varían en tamaño, diseño y calidad, el comercio entre las principales polis ha establecido equivalencias aceptadas en buena parte del continente. Las monedas suelen mostrar a los dioses tutelares de cada ciudad, héroes legendarios, animales sagrados o símbolos de poder.
+En Tilea, las ciudades-estado acuñan sus propias monedas. Aunque las piezas varían en tamaño, diseño y calidad, el comercio entre las principales polis ha establecido equivalencias aceptadas en buena parte del continente. Las monedas suelen mostrar a los dioses tutelares de cada ciudad, héroes legendarios, animales sagrados o símbolos de poder.
 
 Para simplificar las transacciones, se emplean cinco denominaciones comunes:
 

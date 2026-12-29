@@ -13,9 +13,9 @@ sidebar:
 
 </figure>
 
-_"Los caminos de Thylea no están marcados por adoquines de mármol ni por estelas de piedra, sino por huellas de garras en el barro de los pantanos, por ramas desgajadas por los centauros en la espesura y por el rastro invisible de los monstruos que descienden del Monte Ares. Mientras los ciudadanos de Mytros y Estigia duermen bajo la protección de sus altas murallas, el Ichnalatis camina en la penumbra de los bosques sin sendero, vigilando la frontera entre la civilización de los mortales y la furia salvaje de los Titanes."_
+_"Los caminos de Tilea no están marcados por adoquines de mármol ni por estelas de piedra, sino por huellas de garras en el barro de los pantanos, por ramas desgajadas por los centauros en la espesura y por el rastro invisible de los monstruos que descienden del Monte Ares. Mientras los ciudadanos de Mitros y Estigia duermen bajo la protección de sus altas murallas, el Ichnalatis camina en la penumbra de los bosques sin sendero, vigilando la frontera entre la civilización de los mortales y la furia salvaje de los Titanes."_
 
-En Thylea, los exploradores no son simples ermitaños solitarios; son peritos del territorio, sabios de la naturaleza salvaje y devotos de deidades de la caza y la frontera, como Artemisa o Pan, o supervivientes natos del desolado interior de Thylea.
+En Tilea, los exploradores no son simples ermitaños solitarios; son peritos del territorio, sabios de la naturaleza salvaje y devotos de deidades de la caza y la frontera, como Artemisa o Pan, o supervivientes natos del desolado interior de Tilea.
 
 Su rol en la epopeya es vital: son los encargados de guiar a los héroes a través de los laberintos naturales, cazar a las bestias mitológicas que amenazan las polis y leer en las entrañas de la naturaleza los presagios del destino.
 

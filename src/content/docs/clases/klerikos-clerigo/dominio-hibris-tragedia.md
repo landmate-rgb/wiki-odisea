@@ -11,7 +11,7 @@ sidebar:
 
 </figure>
 
-En Thylea, los dioses y los titanes observan con fascinación la caída de los orgullosos. Los clérigos del **Dominio de la Hibris** —servidores de potencias implacables como **Lutheria**, las **Moiras** o las **Erinias**— comprenden que el dolor, el fracaso y la soberbia (_hibris_) son fuerzas cósmicas tan reales como el fuego o el bronce.
+En Tilea, los dioses y los titanes observan con fascinación la caída de los orgullosos. Los clérigos del **Dominio de la Hibris** —servidores de potencias implacables como **Luteria**, las **Moiras** o las **Erinias**— comprenden que el dolor, el fracaso y la soberbia (_hibris_) son fuerzas cósmicas tan reales como el fuego o el bronce.
 
 Para estos sacerdotes, cada herida forma parte de una obra divina, y dominan el arte sagrado de transformar la desesperación de sus aliados en determinación heroica o la gloria pasajera de sus enemigos en su propia perdición.
 

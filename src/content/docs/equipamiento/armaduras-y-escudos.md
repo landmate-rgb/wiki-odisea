@@ -5,6 +5,12 @@ sidebar:
   order: 6
 ---
 
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Infografía ilustrada de armaduras, escudos y yelmos de la Era de Bronce](../resources/e111463acb6ab95c18b82c50b98b2e57.webp)
+
+</figure>
+
 En Tilea, las protecciones están condicionadas por los materiales y las técnicas de la Edad del Bronce. El bronce es el metal dominante —especialmente en las forjas de **Estoria** y **Mitros**—, pero resulta más pesado y propenso a abollarse que el acero. Por ello, muchos combatientes prefieren protegerse con prendas reforzadas de lino prensado, cuero o escamas metálicas en lugar de vestir una armadura integral de bronce.
 
 Las panoplias completas y corazas anatómicas son obras de artesanía de enorme valor, reservadas a reyes, estrategos, nobles y campeones consagrados.

@@ -4,7 +4,7 @@ sidebar:
   order: 9
 ---
 
-Los mercados de Thylea ofrecen productos artesanales, materias primas y mercancías procedentes de regiones lejanas. La disponibilidad y el precio pueden variar según la ciudad, la estación y las rutas comerciales.
+Los mercados de Tilea ofrecen productos artesanales, materias primas y mercancías procedentes de regiones lejanas. La disponibilidad y el precio pueden variar según la ciudad, la estación y las rutas comerciales.
 
 ### Mercancías especiales
 
