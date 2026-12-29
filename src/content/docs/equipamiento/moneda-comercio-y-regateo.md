@@ -33,6 +33,17 @@ La plata es el metal más habitual en las transacciones de cierto valor. El bron
 
 Las monedas acuñadas por una polis extranjera pueden aceptarse sin dificultad en los principales centros comerciales, aunque en localidades pequeñas su valor puede depender de la reputación de la ciudad emisora. En algunas regiones también se pesa la moneda para comprobar que conserva su peso y pureza.
 
+## Equipo y riqueza inicial en Tilea
+
+En Tilea la economía cotidiana se rige por el **patrón plata** (donde la **dracma** es la moneda de referencia en lugar del oro medieval). Por ello, al crear un personaje de nivel 1 se aplican las siguientes reglas para adaptar el equipo inicial del _Manual del Jugador (2024)_ a la Edad de Bronce:
+
+- **Paquetes de Clase y Trasfondo.** Si eliges el paquete de equipo inicial predeterminado de tu Clase y Trasfondo, sustituye cada arma, armadura o escudo del manual básico por su equivalente cultural de Tilea (por ejemplo, una lanza pasa a ser un _Dory_, una espada corta un _Xifos_ y una cota de escamas un _Lepidotos_). Cualquier bolsa de monedas incluida en el equipo inicial mantiene su cifra numérica, pero se recibe en **dracmas (`dr`)** en lugar de piezas de oro.
+- **Compra libre de equipo.** Si prefieres comprar todo tu equipo desde cero en lugar de tomar los paquetes predefinidos, sustituye el presupuesto en piezas de oro de tu Clase y Trasfondo por **dracmas (`dr`)** y **resta 5 dracmas** al total resultante (mínimo 5 dr). De este modo, un guerrero comenzará con unas 145 dracmas, lo justo para costearse su panoplia básica de bronce y emprender su odisea con los recursos contados.
+
+### Componentes materiales y costes mágicos
+
+Todos los costes en piezas de oro indicados en el _Manual del Jugador (2024)_ para **componentes materiales de conjuros**, inscripción de pergaminos en libros de conjuros, creación de objetos mágicos y servicios arcanos o divinos mantienen su valor original en **estáteras de oro (`es`)** (1 po = 1 es). Las gemas, perlas e ingredientes rituales exigidos por los dioses y la magia pertenecen al ámbito de los tesoros sagrados y no se rigen por el patrón plata del comercio cotidiano.
+
 ## Trueque y comercio
 
 La moneda no es el único medio de intercambio. En las aldeas, comunidades rurales y regiones apartadas, el trueque continúa siendo habitual. Ganado, grano, aceite, vino, herramientas y tejidos pueden emplearse como pago por bienes o servicios.

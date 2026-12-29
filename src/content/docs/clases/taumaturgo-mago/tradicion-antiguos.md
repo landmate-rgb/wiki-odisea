@@ -15,13 +15,13 @@ Antes de que los sabios dividieran la magia en escuelas académicas, los primero
 
 #### Nivel 3: Estudios de Erudito
 
-Elige una de las ocho escuelas de magia tradicionales (Abjuración, Adivinación, Conjuración, Encantamiento, Evocación, Ilusión, Nigromancia o Transmutación). El oro y el tiempo necesarios para copiar un conjuro de la escuela elegida en tu libro de conjuros se reducen a la mitad.
+Elige una de las ocho escuelas de magia tradicionales (Abjuración, Adivinación, Conjuración, Encantamiento, Evocación, Ilusión, Nigromancia o Transmutación). Las estatéras de oro y el tiempo necesarios para copiar un conjuro de la escuela elegida en tu libro de conjuros se reducen a la mitad.
 
 Además, obtienes competencia en la habilidad Conocimiento Arcano. Si ya eras competente, duplicas tu bonificador por competencia en las pruebas que realices con ella.
 
 #### Nivel 3: Mirada Reveladora
 
-Como acción, puedes escrutar la verdadera naturaleza de una criatura que puedas ver a 60 pies o menos. Descubres de inmediato sus puntos de golpe máximos, su Clase de Armadura, su tipo de criatura, su valor de desafío (o nivel), el nivel máximo de conjuro que puede lanzar y todas sus resistencias, vulnerabilidades e inmunidades.
+Como Acción de Magia, puedes escrutar la verdadera naturaleza de una criatura que puedas ver a 60 pies o menos. Descubres de inmediato sus puntos de golpe máximos, su Clase de Armadura, su tipo de criatura, su valor de desafío (o nivel), el nivel máximo de conjuro que puede lanzar y todas sus resistencias, vulnerabilidades e inmunidades.
 
 Si el objetivo también puede verte, debe superar una tirada de salvación de Sabiduría contra tu CD de salvación de conjuros o quedar incapacitado hasta el final de su siguiente turno debido a la abrumadora revelación arcana. Una vez usado este rasgo, no podrás volver a usarlo hasta terminar un descanso corto o largo.
 

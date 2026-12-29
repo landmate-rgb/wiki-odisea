@@ -12,37 +12,32 @@ sidebar:
 
 </figure>
 
-Los secretos del pasado descansan dispersos por toda Thylea. En las tumbas de los Reyes Dragón, en los santuarios abandonados de los Titanes y en las ruinas que preceden incluso al Tiempo de los Héroes aguardan tesoros olvidados, conocimientos perdidos y artefactos de inmenso poder.
+Los secretos del pasado descansan dispersos por toda Tilea. En las tumbas de los Reyes Dragón, en los santuarios abandonados de los Titanes y en las ruinas que preceden incluso al Tiempo de los Héroes aguardan tesoros olvidados, conocimientos perdidos y artefactos de inmenso poder.
 
 Los cazadores de reliquias dedican su vida a descubrir estos vestigios de épocas desaparecidas. Son expertos en interpretar inscripciones antiguas, detectar trampas ocultas y aventurarse donde otros no se atreven. Algunos trabajan al servicio de los templos de los Cinco Dioses, preservando objetos sagrados y recuperando reliquias robadas. Otros persiguen la gloria, la riqueza o los secretos de una civilización extinguida.
 
 Ya sea explorando las necrópolis de Telamok, descendiendo a criptas olvidadas bajo las Montañas Centinela o penetrando en los dominios en ruinas de los Titanes, los cazadores de reliquias combinan astucia, conocimiento y audacia para reclamar los tesoros del pasado antes de que vuelvan a perderse en la oscuridad.
 
-## Erudición de las Eras Perdidas
-_Rasgo de nivel 3 del Keimeliothíras_
+## Nivel 3: Erudición de las Eras Perdidas
 
 Ganas competencia en **Historia**, **Investigación** o **Religión** (obteniendo Pericia si ya la poseías) y aprendes a leer y escribir en **Celestial**, **Dracónico** o **Titánico**.
 
-## Herramientas del Keimeliothíras
-_Rasgo de nivel 3 del Keimeliothíras_
+## Nivel 3: Herramientas del Keimeliothíras
 
 Adquieres competencia con el **látigo** y el **Látigo Satyxis**, y dominas el uso táctico de tus herramientas: 
 
 - **Antorcha.** La tratas como arma cuerpo a cuerpo sencilla con la propiedad **Sutileza** que inflige **1d4 de daño de fuego** (permitiendo aplicar Ataque Furtivo). Como Acción Adicional mientras arde, iluminas una zona para ganar Ventaja en la siguiente prueba de Sabiduría (Percepción) o Inteligencia (Investigación) de ese turno al buscar trampas o mecanismos ocultos.
 - **Látigo.** Aumentas en **5 pies** tu alcance con cualquier látigo. Usando tu Acción, manipulas, recoges o accionas objetos sueltos de hasta **5 libras** dentro de ese alcance, y mientras lo empuñes sumas tu modificador de Destreza (mínimo 1 pie) a la distancia de tus saltos largos y altos.
 
-## Secretos de los Antiguos
-_Nivel 9, rasgo de Keimeliothíras_
+## Nivel 9: Secretos de los Antiguos
 
 Puedes lanzar _Detectar magia_ (_Detect Magic_) e _Identificar_ (_Identify_) como Ritual sin componentes materiales, o bien como Acción sin gastar espacio ni componentes tantas veces como tu Bonificador por Competencia por descanso largo. Además, siempre que detectes una trampa o guarda mágica activa con estos conjuros, gastas tu Reacción para evitar dispararla al cruzar su área o tocar el objeto protegido (manteniéndose intacta para los demás).
 
-## Previsión del Explorador
-_Nivel 13, rasgo de Keimeliothíras_
+## Nivel 13: Previsión del Explorador
 
-Como Acción una vez por descanso largo, extraes de tu mochila cualquier objeto no mágico de hasta **1.500 es** que quepa razonablemente en tu equipo, restando su coste en monedas de tu bolsa en ese instante.
+Como Acción una vez por descanso largo, extraes de tu mochila cualquier objeto no mágico de hasta **1.500 dr** que quepa razonablemente en tu equipo, restando su coste en monedas de tu bolsa en ese instante.
 
-## Legado de los Héroes
-_Nivel 17, rasgo de Keimeliothíras_
+## Nivel 17: Legado de los Héroes
 
 Ignoras los requisitos de clase, especie y nivel para sintonizar objetos mágicos y obtienes estas mejoras:
 - **Armas míticas.** Cualquier arma cuerpo a cuerpo mágica sin las propiedades **Pesada** ni **Dos manos** con la que estés sintonizado gana para ti la propiedad **Sutileza** (sin otorgar competencia).

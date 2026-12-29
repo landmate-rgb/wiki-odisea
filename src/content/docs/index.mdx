@@ -1,16 +1,18 @@
 ---
 title: Odisea de los Señores Dragones
-description: Wiki de la campaña ambientada en el mundo mítico de Thylea.
+description: Wiki de la campaña ambientada en el mundo mítico de Tilea.
 template: splash
 hero:
   tagline: Compendio de campaña, y detalles para la creación de personajes (actualizados a la edición 2024).
   actions:
-    - text: Explorar Thylea
+    - text: Explorar Tilea
       link: ./campaña/el-mundo-de-thylea/
       icon: right-arrow
-    - text: Ver clases
-      link: ./clases/aedos-bardos/
-      variant: minimal
+    {/*
+	- text: Ver clases``
+       link: ./clases/aedos-bardos/
+       variant: minimal
+	*/}   
 ---
 
 import { LinkCard, CardGrid } from '@astrojs/starlight/components';
@@ -19,11 +21,11 @@ import { LinkCard, CardGrid } from '@astrojs/starlight/components';
 
 <CardGrid>
 	<LinkCard title="Campaña" href="./campana/thylea/" description="Introducción a la campaña y creación de personajes." />
-	<LinkCard title="Linajes" href="./linajes/centauro/" description="Linajes (especies) jugables y adaptaciones propias de Thylea." />
+	<LinkCard title="Linajes" href="./linajes/centauro/" description="Linajes (especies) jugables y adaptaciones propias de Tilea." />
 	<LinkCard title="Clases" href="./clases/clases/" description="Subclases, arquetipos, colegios, dominios y patrones." />
 	<LinkCard title="Trasfondos, Sendas épicas y Dotes" href="./rasgos/dotes/" description="Trasfondos, sendas épicas y dotes para tus personajes." />
-	<LinkCard title="Thylea" href="./thylea/el-mundo-de-thylea/" description="Sociedad, facciones, polis y territorios conocidos." />
-	<LinkCard title="Religión y Magia" href="./religion/cultos-mistericos-de-thylea/" description="Cultos mistéricos, los Cinco Dioses, titanes, deidades menores y conjuros." />
+	<LinkCard title="Tilea" href="./thylea/el-mundo-de-thylea/" description="Sociedad, facciones, polis y territorios conocidos." />
+	<LinkCard title="Religión y Magia" href="./religion/cultos-mistericos-de-thylea/" description="Cultos mistéricos, los Cinco Dioses, Titanes, deidades menores y conjuros." />
 	<LinkCard title="Equipamiento" href="./equipamiento/moneda-comercio-y-regateo/"  description="Armas, armaduras y equipo de campaña." />
 	
 </CardGrid>
