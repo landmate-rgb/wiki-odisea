@@ -4,6 +4,11 @@ updated: 2026-12-28T23:55:00
 sidebar:
   order: 2.0
 ---
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Erudita o sacerdotisa griega sosteniendo un libro antiguo abierto en una biblioteca](../../resources/c04793c3ff2aac5d72c6851cf1bce55a.webp)
+
+</figure>
 
 En Tilea, los **taumaturgos** son filósofos naturales, astrónomos, escribas de los templos y estudiosos de los antiguos saberes de los **Señores de los Dragones** y de las desaparecidas ciudades de **Escila** y **Nys**. Para ellos, la magia no es un capricho de la sangre ni una súplica a los dioses, sino una ciencia sagrada basada en la comprensión de las leyes primordiales que rigen el cosmos.
 
