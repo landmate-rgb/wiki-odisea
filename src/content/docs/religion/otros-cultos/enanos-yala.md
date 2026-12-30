@@ -1,82 +1,108 @@
 ---
 title: "Yala, la que abandonó la montaña"
-updated: 2026-10-09T18:25:08
-created: 2026-10-09T18:24:48
+updated: 2026-12-30T22:27:00
+created: 2026-10-09T18:25:08
 sidebar:
   order: 4.0
 ---
 
-**Títulos:** La Constructora, Madre de los Campos, Primera Arquitecta, Dama de los Viñedos
+_La Constructora, Madre de los Campos, Primera Arquitecta y Dama de los Viñedos_
 
-**Símbolo Sagrado:** Una copa de vino y un cincel cruzados sobre una rama de olivo.
+## Información General
 
-**Alineamientos Habituales:** Legal Bueno, Neutral Bueno, Legal Neutral.
+- **Nombre completo:** Yala, la que abandonó la montaña, Primera Arquitecta, Dama de los Viñedos.
+- **Tipo de poder:** Heroína Divinizada / Deidad Étnica (_Nanophylē_).
+- **Esferas de influencia:** Arquitectura, agricultura, viñedos y olivares, permanencia, concordia cívica y prosperidad comunitaria.
+- **Símbolos sagrados:** Una copa de vino y un cincel cruzados sobre una rama de olivo.
+- **Colores sagrados:** Verde oliva, piedra caliza, púrpura vino y bronce dorado.
+- **Centros de culto principales:** Colonias agrícolas de enanos de campo, acueductos, patios comunales rodeados de olivos y gremios de constructores.
 
-**Dominios:** Conocimiento, Naturaleza, Vida.
+## Mito y Teología
 
-**Arma Predilecta:** Maza o martillo ligero.
+### La Naturaleza de Yala
+Las tradiciones de los enanos de campo cuentan que, en los albores de la historia, cuando todos los clanes habitaban aún las profundidades de Kor Erebos, una joven artesana llamada Yala contempló las fértiles colinas bajo el cielo abierto y vislumbró un futuro distinto para su pueblo. Mientras los demás admiraban el fuego y el metal de las profundidades, Yala descubrió la belleza en las viñas, los olivares y las ciudades bañadas por el sol.
 
-## La Leyenda de Yala
-Las tradiciones de los enanos de campo cuentan que, en los albores de la historia, cuando todos los clanes habitaban aún las profundidades de Kor Erebos, una joven artesana llamada Yala contempló las fértiles colinas que rodeaban la montaña sagrada y vislumbró un futuro distinto para su pueblo.
+Tras recorrer Tilea estudiando los secretos de la agricultura y la arquitectura, regresó a Kor Erebos y condujo a quienes compartían su visión fuera de la montaña para fundar nuevas comunidades. Aunque los eruditos debaten si Yala fue una mortal apoteosizada por la devoción colectiva o una elegida de la propia Tilea, sus sacerdotes obran milagros reales que curan heridas, protegen cosechas y consagran obras destinadas a perdurar siglos.
 
-Mientras los demás admiraban el fuego, el metal y la piedra de las profundidades, Yala descubrió que también existía belleza en las viñas, en los olivares y en las ciudades que algún día se alzarían bajo el cielo de Tilea.
+### Enseñanzas Fundamentales
+Las enseñanzas atribuidas a Yala se resumen en cuatro virtudes:
+1. **Paciencia:** Nada digno de ser recordado se construye con prisas; las grandes cosechas y monumentos requieren generaciones de trabajo constante.
+2. **Permanencia:** Toda obra debe aspirar a sobrevivir a su creador.
+3. **Armonía:** La naturaleza no debe someterse, sino comprenderse; un muro debe seguir la forma de la colina y un viñedo respetar la tierra.
+4. **Comunidad:** Una ciudad bien gobernada, una cosecha abundante o un puente seguro valen tanto como abatir a un monstruo.
 
-Durante años recorrió el continente, estudiando los secretos de la agricultura, la arquitectura y la construcción. Cuando regresó a Kor Erebos reunió a aquellos que compartían su visión y los condujo fuera de la montaña para fundar nuevas comunidades entre las colinas y los valles fértiles.
+## Organización y Lugares Sagrados
 
-Para los enanos de campo, Yala es la mayor heroína de su pueblo. Para muchos enanos de volcán, fue una visionaria cuya sabiduría rayó peligrosamente la imprudencia. Sin embargo, incluso sus detractores admiten que sin ella gran parte de la riqueza y prosperidad de Tilea jamás habría existido.
+### Sacerdocio
+Los sacerdotes de Yala son conocidos como **Constructores Sagrados**, **Guardianes de la Primera Piedra** o **Maestros del Camino de Yala**. Muchos son arquitectos, agrónomos, jueces o maestros artesanos además de líderes espirituales.
 
-## Filosofía del Culto
-Las enseñanzas atribuidas a Yala se resumen en tres virtudes fundamentales.
+### Santuarios y Ritos Habituales
+Rara vez se aíslan en templos cerrados; sus santuarios son patios abiertos rodeados de olivos, fuentes públicas, acueductos y edificios comunales. Sus ritos habituales incluyen:
+- La Salida de Yala (banquetes comunales y relatos sobre los primeros clanes que dejaron la montaña).
+- La Primera Vendimia (bendición de viñedos y olivares y reparto de la cosecha con los necesitados).
+- El Juramento de Piedra (colocación de una piedra ceremonial en una obra pública al concluir el aprendizaje artesanal).
 
-**Paciencia**
-Nada digno de ser recordado se construye con prisas. Las grandes cosechas, los monumentos imperecederos y las comunidades prósperas requieren generaciones de trabajo constante.
+## Mandamientos y Tabúes
 
-**Permanencia**
-Toda obra debe aspirar a sobrevivir a su creador. La verdadera excelencia no se mide por la rapidez ni por la gloria inmediata, sino por aquello que perdura cuando los siglos han pasado.
+### Mandamientos del Culto
+Un devoto de Yala debe:
+1. Construir y cultivar obras sólidas que mejoren la vida de la comunidad.
+2. Actuar con paciencia, previsión y respeto hacia la tierra cultivada.
+3. Compartir los frutos del trabajo y ofrecer hospitalidad generosa.
+4. Honrar tanto el origen de su linaje como el futuro de quienes vendrán después.
 
-**Armonía**
-La naturaleza no debe ser sometida, sino comprendida. Un muro debe seguir la forma de la colina. Un viñedo debe respetar la tierra que lo sostiene. Una ciudad debe crecer donde pueda prosperar.
+### Tabúes
+Un devoto de Yala nunca debe:
+1. Destruir puentes, acueductos, viñedos, olivares u obras públicas útiles.
+2. Levantar construcciones negligentes que pongan en peligro vidas humanas.
+3. Despreciar a los trabajadores del campo o negar pan y vino al necesitado.
 
-### Los Sacerdotes de Yala
-Los sacerdotes de Yala son conocidos como **Constructores Sagrados**, **Guardianes de la Primera Piedra** o simplemente **Maestros del Camino de Yala**.
+## Piedad y Rangos de Devoción
 
-A diferencia de otros sacerdocios de Tilea, rara vez se aíslan en templos monumentales. Es más frecuente encontrarlos supervisando la construcción de puentes, bendiciendo viñedos, diseñando acueductos o mediando en disputas entre familias y comunidades.
+### Ganancia de Piedad
+- **+1 Piedad:** Reparar una infraestructura útil; bendecir un cultivo; mediar en una disputa vecinal; compartir víveres con viajeros.
+- **+2 a +3 Piedad:** Diseñar o levantar una obra pública duradera; proteger una aldea agrícola de saqueadores; recuperar técnicas antiguas de cultivo o arquitectura.
+- **+5 o más Piedad:** Fundar una nueva colonia próspera; reconstruir una ciudad o sistema de riego devastado; lograr una alianza duradera entre comunidades rivales.
 
-Sus templos suelen consistir en patios abiertos rodeados de olivos, fuentes públicas o edificios comunales construidos según las proporciones tradicionales enseñadas por la heroína.
+### Pérdida de Piedad
+- **−1 Piedad:** Actuar con precipitación imprudente o descuidar una obra prometida.
+- **−2 a −3 Piedad:** Dañar cultivos o construcciones civiles sin necesidad; negar ayuda a una comunidad en apuros.
+- **−5 o más Piedad:** Destruir deliberadamente obras públicas, envenenar tierras de cultivo o provocar la ruina de una comunidad.
 
-Muchos son arquitectos, agrónomos, jueces o maestros artesanos además de líderes religiosos.
+### Rango II: Iniciado (Piedad 10+)
 
-### Los Milagros de Yala
-Existe una cuestión que los sabios llevan siglos debatiendo. Yala nunca fue considerada una diosa. Las leyendas la describen como una mortal extraordinaria, pero mortal al fin y al cabo.
+#### Rito de Iniciación: El Juramento de la Primera Piedra
+El aspirante labra con sus propias manos un sillar de piedra caliza o planta una cepa de vid junto a un santuario abierto de Yala, trabajando desde el alba hasta el ocaso. Al caer la tarde, comparte pan, aceitunas y vino con los vecinos y jura emplear su ingenio y fuerza para levantar lo que perdure.
 
-Sin embargo, sus sacerdotes obran milagros. Sus plegarias curan heridas. Sus bendiciones protegen las cosechas. Sus rituales consagran construcciones destinadas a durar generaciones. Ninguna explicación ha logrado imponerse sobre las demás.
+#### Milagros de Yala
+Al convertirte en Iniciado, eliges **uno** de los siguientes milagros:
 
-Algunos creen que la fuerza de la devoción colectiva de innumerables generaciones ha convertido sus enseñanzas en una fuente de poder espiritual.
-Otros sostienen que los espíritus de los ancestros responden a las plegarias pronunciadas en su nombre.
+- **Milagro de Poder — Bendición de la Vid y la Piedra.** Aprendes el truco _Reparar_ (_Mending_), y además puedes lanzar _Purificar comida y bebida_ (_Purify Food and Drink_) o _Curar heridas_ (_Cure Wounds_, a nivel 1) una vez por descanso largo como **Acción de Magia** sin gastar espacio de conjuro ni componentes materiales, usando **Sabiduría** como aptitud mágica.
+- **Milagro de Protección — Cimiento Firme.** La solidez de la arquitectura sagrada sostiene tu guardia. Una vez por descanso largo, cuando tú o un aliado adyacente vayáis a sufrir daño o ser desplazados por un ataque o efecto, puedes gastar tu **Reacción** para otorgar un bonificador de **+2 a la Clase de Armadura** contra ese ataque (o **Ventaja** en la tirada de salvación contra ese efecto).
+- **Milagro de Favor — Mano de la Primera Arquitecta.** Obtienes competencia con **herramientas de albañil**, **herramientas de carpintero** o **útiles de cervecero/vinatero** (si ya la poseías, ganas Pericia en su lugar), y una vez por descanso largo puedes otorgarte **Ventaja** en una prueba de característica relacionada con arquitectura, agricultura o negociación comunitaria.
 
-Algunos filósofos afirman que Yala descubrió secretos olvidados sobre la propia Tilea y enseñó a sus seguidores a canalizar esa energía. Los sacerdotes más humildes suelen responder simplemente: «No conocemos el origen de los dones. Sólo sabemos que Yala nos mostró el camino para encontrarlos.»
+### Rango III: Elegido (Piedad 25+)
 
-La Iglesia de Yala no considera necesario resolver el misterio. Para sus fieles, la verdad de una enseñanza se demuestra por los frutos que produce.
+Los Elegidos de Yala son venerados como padres y madres de comunidades tras levantar monumentos imperecederos, salvar regiones del hambre o forjar concordia entre pueblos.
 
-## Relación con Talieus
-Los seguidores de Yala no consideran que su heroína rivalice con Talieus.
-Por el contrario, enseñan que ambos forman parte de una misma herencia espiritual.
+#### Bendición del Elegido: Arquitecta de la Concordia
+Yala bendice tus manos y tu palabra para edificar lo eterno. Obtienes los siguientes beneficios:
+- Aumentas tu puntuación de **Sabiduría** o **Constitución** en **1** (hasta un máximo de 20).
+- Obtienes **resistencia al daño de veneno** y eres inmune a las enfermedades naturales.
+- Como **Acción de Magia** una vez por descanso largo, invocas el _Bastión de Yala_ durante **1 minuto**. Mientras permanezca activo, proyectas una **Emanación de 20 pies** centrada en ti; tú y tus aliados dentro de la Emanación disfrutáis de **Cobertura media** (+2 a la CA y a las tiradas de salvación de Destreza) frente a ataques a distancia, y al final de cada uno de tus turnos cada aliado dentro de la Emanación obtiene una cantidad de **Puntos de Golpe Temporales** igual a tu **Bonificador por Competencia**.
 
-Según una antigua máxima: «Talieus nos entregó el fuego. Yala nos enseñó dónde utilizarlo.» Para los enanos de campo, las forjas de Kor Erebos representan el origen de su pueblo, mientras que la obra de Yala representa su destino. Por ello, la mayoría continúa venerando a Talieus y honrando las antiguas tradiciones de los enanos, aunque interpreten su legado de una manera distinta a sus primos de las montañas.
+### Favores del Culto
+Los iniciados de Yala pueden solicitar alojamiento y provisiones en colonias agrícolas y viñedos, apoyo de gremios de constructores y albañiles, acceso a planos de ingeniería y acueductos, y mediación respetada en conflictos civiles.
 
-## Festividades
+## Relación con Otros Cultos
 
-**La Salida de Yala**
-Conmemora el día en que la heroína abandonó Kor Erebos.
-Se celebran banquetes comunales, representaciones teatrales y relatos sobre los primeros clanes que siguieron su camino.
+- **Aliados:** Talieus (reconocido como raíz ancestral de su pueblo), Tilea, Mitros, Valus y Volkán.
+- **Rivales:** Ninguno directo, aunque sus fieles desconfían de los cultos puramente destructivos.
+- **Enemigos tradicionales:** Sidón, Luteria y las hordas que saquean campos y derriban ciudades.
 
-**La Primera Vendimia**
-Los sacerdotes bendicen viñedos y olivares mientras las familias ofrecen parte de su cosecha a la comunidad.
+### Oráculos y Presagios
+Yala se comunica mediante vides que florecen antes de tiempo, aguas cristalinas que brotan en fuentes secas, piedras que encajan sin necesidad de argamasa y sueños de ciudades pacíficas y prósperas.
 
-**El Juramento de Piedra**
-Cuando un artesano termina su aprendizaje, coloca una piedra ceremonial en una obra pública y jura emplear sus habilidades para mejorar la vida de su pueblo.
+## Juramento Sagrado
 
-## Aventureros y Seguidores
-Los clérigos, druidas y sabios que siguen las enseñanzas de Yala suelen emprender viajes para fundar comunidades, restaurar monumentos olvidados, proteger rutas comerciales o recuperar conocimientos perdidos. Muchos consideran que explorar el mundo y transmitir lo aprendido es la forma más pura de honrar a la heroína.
-
-Para ellos, una ciudad bien gobernada, una cosecha abundante o un puente que sobreviva siglos constituyen milagros tan valiosos como derrotar a un monstruo legendario.
+_«Talieus nos entregó el fuego; Yala nos enseñó dónde utilizarlo. Que mis manos levanten lo que perdure y que mi obra dé sombra y fruto a quienes vengan después.»_

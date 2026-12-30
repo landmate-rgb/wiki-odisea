@@ -1,44 +1,39 @@
---- 
-title: "Moneda, comercio y regateo" 
-sidebar: 
-  order: 1.0
-  
+---
+title: "Moneda, comercio y regateo"
+sidebar:
+  order: 1
 ---
 
 ## Moneda
+
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Infografía ilustrada de las monedas de Tilea](../resources/90c6422c80de57ba7347a7a5cc682b51.webp)
+
+</figure>
 
 En Tilea, las ciudades-estado acuñan sus propias monedas. Aunque las piezas varían en tamaño, diseño y calidad, el comercio entre las principales polis ha establecido equivalencias aceptadas en buena parte del continente. Las monedas suelen mostrar a los dioses tutelares de cada ciudad, héroes legendarios, animales sagrados o símbolos de poder.
 
 Para simplificar las transacciones, se emplean cinco denominaciones comunes:
 
-| Moneda | Abreviatura | Valor |
-| --- | --- | --- |
-| Óbolo de bronce | ob  | 1 pc |
-| Dracma de plata | dr  | 1 pp |
-| Estátera de electro | st  | 1 pe |
-| Estátera de oro | es  | 1 po |
-| Mina de platino | mn  | 1 ppt |
+- **Óbolo de bronce (`ob`):** equivale a **1 pc**; es la moneda fraccionaria usada en el mercado diario.
+- **Dracma de plata (`dr`):** equivale a **1 pp** (10 óbolos); constituye el patrón de referencia para el equipo común y los salarios.
+- **Estátera de electro (`st`):** equivale a **1 pe** (5 dracmas).
+- **Estátera de oro (`es`):** equivale a **1 po** (10 dracmas o 2 estáteras de electro).
+- **Mina de platino (`mn`):** equivale a **1 ppt** (10 estáteras de oro).
 
-Las equivalencias siguen el sistema habitual de D&D:
-
-- 10 óbolos = 1 dracma.
-    
-- 10 dracmas = 1 estátera de oro.
-    
-- 2 estáteras de electro = 1 estátera de oro.
-    
-- 10 estáteras de oro = 1 mina de platino.
-    
-La plata es el metal más habitual en las transacciones de cierto valor. El bronce se emplea para las compras cotidianas, mientras que el oro se reserva para operaciones importantes, pagos a mercenarios, tributos y mercancías costosas. Las monedas de platino son extremadamente poco frecuentes y suelen aparecer en grandes transacciones o tesoros.
+La plata (`dr`) rige las transacciones corrientes y el bronce (`ob`) cubre los gastos menores, mientras que el oro (`es`) se reserva para tributos sagrados, ofrendas y mercancías exóticas. Las minas de platino (`mn`) apenas circulan fuera de los tesoros reales o antiguos.
 
 Las monedas acuñadas por una polis extranjera pueden aceptarse sin dificultad en los principales centros comerciales, aunque en localidades pequeñas su valor puede depender de la reputación de la ciudad emisora. En algunas regiones también se pesa la moneda para comprobar que conserva su peso y pureza.
+
+**Circulación del electro (`st`).** Las estáteras de electro —acuñadas con una aleación de oro y plata— tienen una presencia irregular en Tilea. Cuando las reservas de oro puro escasean en una polis, sus arcas ponen en circulación monedas de electro para sostener pagos elevados sin vaciar sus lingotes de oro; en tiempos de bonanza o en ciudades con minas activas, en cambio, resultan mucho más raras y algunos cambistas las miran con cautela hasta comprobar su ley.
 
 ## Equipo y riqueza inicial en Tilea
 
 En Tilea la economía cotidiana se rige por el **patrón plata** (donde la **dracma** es la moneda de referencia en lugar del oro medieval). Por ello, al crear un personaje de nivel 1 se aplican las siguientes reglas para adaptar el equipo inicial del _Manual del Jugador (2024)_ a la Edad de Bronce:
 
 - **Paquetes de Clase y Trasfondo.** Si eliges el paquete de equipo inicial predeterminado de tu Clase y Trasfondo, sustituye cada arma, armadura o escudo del manual básico por su equivalente cultural de Tilea (por ejemplo, una lanza pasa a ser un _Dory_, una espada corta un _Xifos_ y una cota de escamas un _Lepidotos_). Cualquier bolsa de monedas incluida en el equipo inicial mantiene su cifra numérica, pero se recibe en **dracmas (`dr`)** en lugar de piezas de oro.
-- **Compra libre de equipo.** Si prefieres comprar todo tu equipo desde cero en lugar de tomar los paquetes predefinidos, sustituye el presupuesto en piezas de oro de tu Clase y Trasfondo por **dracmas (`dr`)** y **resta 5 dracmas** al total resultante (mínimo 5 dr). De este modo, un guerrero comenzará con unas 145 dracmas, lo justo para costearse su panoplia básica de bronce y emprender su odisea con los recursos contados.
+- **Compra libre de equipo.** Si prefieres comprar todo tu equipo desde cero en lugar de tomar los paquetes predefinidos, sustituye el presupuesto en piezas de oro de tu Clase y Trasfondo por **dracmas (`dr`)**. De este modo, un guerrero comenzará con unas 145 dracmas, lo justo para costearse su panoplia básica de bronce y emprender su odisea con los recursos contados.
 
 ### Componentes materiales y costes mágicos
 

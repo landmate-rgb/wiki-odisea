@@ -1,69 +1,108 @@
 ---
 title: "Talieus, el que duerme bajo la montaña"
-updated: 2026-10-09T18:25:08
+updated: 2026-12-30T22:27:00
 created: 2026-10-09T18:24:48
 sidebar:
-  order: 3.0
+  order: 5.0
 ---
 
-**Títulos:** El Primer Herrero, Corazón de Kor Erebos, Señor del Yunque Oculto, Aliento de Ceniza.
+_El Primer Herrero, Corazón de Kor Erebos, Señor del Yunque Oculto y Aliento de Ceniza_
 
-**Símbolo Sagrado:** Un martillo de bronce sin mango (o fracturado) rodeado por un círculo de brasas o una espiral volcánica.
+## Información General
 
-**Alineamientos Habituales:** Neutral, Caótico Neutral, Legal Neutral.
+- **Nombre completo:** Talieus, el Primer Herrero, Corazón de Kor Erebos, Señor del Yunque Oculto.
+- **Tipo de poder:** Potencia Telúrica / Deidad Étnica (_Nanophylē_).
+- **Esferas de influencia:** Fuego subterráneo, metalurgia, resistencia, gravedad, secretos de la veta y memoria de la piedra.
+- **Símbolos sagrados:** Un martillo de bronce sin mango (o fracturado) rodeado por un círculo de brasas o una espiral volcánica.
+- **Colores sagrados:** Gris basalto, rojo brasa, bronce oscuro y negro ceniza.
+- **Centros de culto principales:** Las profundidades de Kor Erebos, fraguas familiares subterráneas, minas antiguas y refugios de basalto.
 
-**Dominios:** Forja, Tempestad/Fuego (o Arcana/Conocimiento según tu lista de dominios de _Odisea_), Guerra.
+## Mito y Teología
 
-**Arma Predilecta:** Martillo de guerra o pico de minero.
+### La Naturaleza de Talieus
+Entre los enanos (_nanophylē_) de las aldeas apartadas y las casas más antiguas de Tilea, Talieus no es un nombre que se pronuncie a la ligera. En las polis dominadas por los Cinco Dioses su culto ha retrocedido a los márgenes, pero en los valles remotos y en las estirpes que conservan tablillas de bronce sin traducir sigue siendo el primer eslabón de la cadena.
 
-## La Leyenda de Talieus
+Las crónicas más herméticas lo nombran como el Primer Herrero, aquel que separó el metal de la escoria antes de que existieran las murallas; otras sostienen que es el espíritu vivo del propio volcán. Según las leyendas, Talieus duerme bajo **Kor Erebos**: cuando respira, los fuegos de la montaña cobran fuerza; cuando se agita en sueños, la tierra tiembla. Sus erupciones no son simples catástrofes, sino señales de su voluntad que los sacerdotes pasan generaciones descifrando.
 
-Entre los enanos de las aldeas apartadas y las casas más antiguas de Tilea, Talieus no es un nombre que se pronuncie a la ligera. En las _poleis_ dominadas por los Cinco Dioses —o allí donde los Titanes exigen tributo abierto— su culto ha retrocedido a los márgenes; sin embargo, en los valles remotos y en las estirpes que conservan tablillas de bronce sin traducir, el viejo señor sigue siendo el primer eslabón de la cadena.
+### Enseñanzas Fundamentales
+El culto de Talieus exige resistencia, lectura atenta de los presagios y respeto por el peso de lo que se forja:
+1. Nada verdadero carece de gravedad: el metal exige calor, golpe y enfriamiento; los juramentos exigen tiempo y cicatrices.
+2. Quien busca atajos en el oficio o en la fe acaba produciendo escoria.
+3. La frontera entre la creación y la ruina es delgada: el mismo fuego que arma un escudo puede devorar una aldea si se ignora el viento o el temblor de la piedra.
+4. No todo lo que arde debe contarse en la plaza; el silencio protege tanto al iniciado como al secreto de la veta.
 
-Las crónicas más herméticas lo nombran como el Primer Herrero, aquel que separó el metal de la escoria antes de que existieran las murallas. Otras versiones, igualmente antiguas, sostienen que no es un artesano sino el espíritu vivo del propio volcán. En el seno del culto no se disputa cuál de las dos lecturas es cierta: los iniciados asumen que el lenguaje mortal carece de palabras para abarcar su naturaleza y que toda definición es, como mucho, una sombra proyectada sobre el muro de la cámara.
+## Organización y Lugares Sagrados
 
-Según las leyendas más remotas, Talieus duerme bajo **Kor Erebos**. Cuando respira, los fuegos de la montaña cobran fuerza; cuando se agita en sueños, la tierra tiembla. Sus erupciones no se entienden como simples catástrofes ni como castigos morales, sino como señales de su voluntad —un idioma denso que los sacerdotes pasan generaciones enteras intentando descifrar.
+### Sacerdocio
+Los oficiantes de Talieus son llamados **Intérpretes de la Ceniza**, **Custodios del Sueño**, **Forjadores del Umbral** u **Oidores de Kor Erebos**. Viven en caseríos de ladera, minas clausuradas o fraguas familiares donde vigilan las grietas, las aguas termales y los cambios de presión en la roca.
 
-## Filosofía del Culto
+### Santuarios y Ritos Habituales
+Sus santuarios son recintos sobrios: un hogar apagado que se reaviva en fechas señaladas, un yunque hundido en el suelo, una pila de ceniza tamizada o una cámara acústica donde se escuchan los rumores subterráneos. Sus ritos habituales incluyen:
+- La Vigilia del Temblor (apagado de lámparas superfluas y ofrenda de escorias, sal o aceite tras cada sacudida sísmica).
+- El Cambio de la Escoria (limpieza ritual de herramientas heredadas y voto de discreción familiar).
+- La Cena de Basalto (reunión invernal con relatos de antiguos derrumbes y ofrendas para que el sueño de Kor Erebos permanezca profundo).
 
-El culto de Talieus no ofrece consuelo fácil ni promesas de redención; exige resistencia, lectura atenta de los presagios y respeto por el peso de lo que se forja.
+## Mandamientos y Tabúes
 
-**Peso** Nada verdadero carece de gravedad. El metal exige calor, golpe y enfriamiento; los juramentos, tiempo y cicatrices. Quien busca atajos en el oficio o en la fe acaba produciendo escoria.
+### Mandamientos del Culto
+Un devoto de Talieus debe:
+1. Soportar el peso de sus juramentos y deberes sin buscar atajos fáciles.
+2. Respetar las señales de la piedra, el volcán y las profundidades.
+3. Guardar discreción sobre los secretos de su casa, su veta y su cámara sagrada.
+4. Trabajar el metal y la piedra con rigor, paciencia y honradez.
 
-**Umbral** La frontera entre la creación y la ruina es delgada. El mismo fuego que arma una reja o un escudo puede devorar una aldea si se ignora el viento o el temblor de la piedra.
+### Tabúes
+Un devoto de Talieus nunca debe:
+1. Revelar a extraños los secretos de las forjas, vetas o refugios de su linaje.
+2. Producir armas o herramientas chapuceras por prisa o codicia.
+3. Profanar una mina sagrada o ignorar una advertencia sísmica de Kor Erebos.
 
-**Silencio** No todo lo que arde debe contarse en la plaza. El misterio protege tanto al iniciado como al secreto de la veta; hablar de más ante extraños diluye el pacto.
+## Piedad y Rangos de Devoción
 
-### Los Sacerdotes de Talieus
+### Ganancia de Piedad
+- **+1 Piedad:** Templar o reparar un arma de calidad; interpretar un presagio sísmico; mantener un secreto importante del clan.
+- **+2 a +3 Piedad:** Rescatar a compañeros de un derrumbe o peligro subterráneo; descubrir una veta pura o reliquia antigua de bronce; sostener una posición crítica sin retroceder.
+- **+5 o más Piedad:** Apaciguar una furia volcánica o salvar una comunidad de una erupción; forjar una pieza maestra digna de los primeros herreros; recuperar un santuario perdido en Kor Erebos.
 
-Los oficiantes de Talieus son llamados **Intérpretes de la Ceniza**, **Custodios del Sueño**, **Forjadores del Umbral** o, en las casas más discretas, **Oidores de Kor Erebos**.
+### Pérdida de Piedad
+- **−1 Piedad:** Hablar de más sobre los asuntos internos del culto o descuidar el mantenimiento del equipo.
+- **−2 a −3 Piedad:** Buscar atajos deshonrosos en un oficio o abandonar una posición por impaciencia.
+- **−5 o más Piedad:** Traicionar los secretos del clan o profanar las cámaras profundas de Kor Erebos.
 
-A diferencia de los sacerdocios urbanos que administran grandes templos cívicos, rara vez ocupan el centro de la vida pública. Viven en caseríos de ladera, minas clausuradas, fraguas familiares o refugios de basalto donde vigilan las grietas, las aguas termales y los cambios de presión en la roca.
+### Rango II: Iniciado (Piedad 10+)
 
-Sus santuarios suelen ser recintos sobrios: un hogar apagado que se reaviva en fechas señaladas, un yunque hundido en el suelo, una pila de ceniza tamizada o una cámara acústica donde se escuchan los rumores subterráneos. Muchos combinan el oficio de metalúrgico, topógrafo, herbolario de altura o guardián de linajes con la interpretación de los augurios.
+#### Rito de Iniciación: El Silencio del Yunque Oculto
+El aspirante desciende a una cámara subterránea o fragua silenciosa junto a un Oidor de Kor Erebos, apoya ambas manos sobre un yunque frío y permanece en absoluta quietud durante toda una noche escuchando los latidos de la montaña. Al alba, aviva las brasas con su propio aliento, golpea tres veces el bronce y pronuncia un voto de discreción.
 
-### Los Milagros de Talieus
+#### Milagros de Talieus
+Al convertirte en Iniciado, eliges **uno** de los siguientes milagros:
 
-Quienes observan el culto desde fuera dudan de si sus dones proceden de un dios, de una fuerza telúrica consciente o de un pacto anterior a los nombres de Tilea. Tampoco los iniciados insisten en resolver el enigma: para ellos, el milagro es una respuesta del yunque, no una tesis teológica.
+- **Milagro de Poder — Aliento de Ceniza.** El calor latente del volcán responde a tu llamada. Aprendes el truco _Crear llama_ (_Produce Flame_), y además puedes lanzar _Hacer añicos_ (_Shatter_) una vez por descanso largo como **Acción de Magia** sin gastar espacio de conjuro ni componentes materiales, usando **Constitución** o **Sabiduría** como aptitud mágica.
+- **Milagro de Protección — Peso de Basalto.** Tu cuerpo adquiere la firmeza de la roca profunda. Obtienes **Ventaja** en las tiradas de salvación para evitar ser empujado o sufrir el estado de **Derribado**, y una vez por descanso largo puedes reducir en **1d8 + tu modificador de Constitución** el daño de fuego o contundente que recibas de un ataque o efecto.
+- **Milagro de Favor — Oído de la Piedra.** Obtienes competencia con **herramientas de herrero** o **herramientas de albañil** (si ya la poseías, ganas Pericia en su lugar), y una vez por descanso largo puedes otorgarte **Ventaja** en una prueba de característica para detectar trampas de piedra, derrumbes o vetas minerales.
 
-Las plegarias de sus sacerdotes pueden templar el metal en condiciones adversas, sostener el ánimo bajo un derrumbe, desviar el calor o convocar chispas y temblores breves como advertencia. Algunos eruditos sospechan que el culto canaliza el pulso de la propia corteza de la isla; otros temen que cada prodigio sea un préstamo cobrado sobre el próximo despertar de Kor Erebos.
+### Rango III: Elegido (Piedad 25+)
 
-## Relación con Yala y los otros cultos
+Los Elegidos de Talieus son venerados como pilares vivientes de su pueblo tras sobrevivir a las pruebas más severas de la montaña o forjar una obra destinada a desafiar los siglos.
 
-En las comunidades rurales y en las familias antiguas, Talieus y **Yala** no suelen enfrentarse como enemigos irreconciliables, aunque su relación es tensa y asimétrica. Si los devotos de Yala resumen su herencia en _«Talieus nos entregó el fuego. Yala nos enseñó dónde utilizarlo»_, los iniciados de Talieus escuchan esa frase con una ceja levantada: para ellos, el valle y el olivar son una rama tardía que no debe olvidar quién sostiene la raíz.
+#### Bendición del Elegido: Corazón de Kor Erebos
+Talieus te infunde la resistencia inquebrantable de los cimientos del mundo. Obtienes los siguientes beneficios:
+- Aumentas tu puntuación de **Constitución** o **Fuerza** en **1** (hasta un máximo de 20).
+- Obtienes **resistencia al daño de fuego** e ignoras el **terreno difícil** causado por tierra, piedra o ceniza volcánica.
+- Como **Acción Adicional** una vez por descanso largo, invocas el _Temple del Primer Herrero_ durante **1 minuto**. Mientras permanezca activo, obtienes **resistencia al daño contundente, cortante y perforante no mágico**, eres inmune a ser desplazado contra tu voluntad o sufrir el estado de **Derribado**, y una vez por turno tus ataques con armas cuerpo a cuerpo infligen **1d6 de daño de fuego adicional**.
 
-Frente a los **Cinco Dioses** y los **Titanes**, el culto adopta una cautela pragmática. En las _poleis_ muchos enanos han sustituido o superpuesto a Talieus por deidades de mayor visibilidad política o marítima, pero los guardianes de las casas antiguas consideran que esos cultos son modas de superficie: cuando la montaña habla, los tratados de la ciudad no bastan.
+### Favores del Culto
+Los iniciados de Talieus pueden solicitar refugio discreto en caseríos de montaña y fraguas familiares, acceso a minerales raros y talleres de fundición, interpretación de presagios sísmicos y guía segura por pasos subterráneos.
 
-## Festividades
+## Relación con Otros Cultos
 
-**La Vigilia del Temblor** Celebrada tras cualquier sacudida notable o cambio brusco en las fumarolas. Se apagan las lámparas superfluas, se anotan las grietas del linaje y se ofrecen escorias, sal o aceite en silencio hasta el alba.
+- **Aliados:** Yala (como herencia compartida de los enanos) y espíritus telúricos de la montaña.
+- **Rivales (Volkán):** Respeto distante; los devotos de Talieus consideran que Volkán comercializó en las ciudades un arte sagrado que pertenecía al silencio de la montaña.
+- **Enemigos tradicionales:** Sidón (cuyos terremotos desordenados amenazan el sueño de la montaña) y saqueadores de tumbas subterráneas.
 
-**El Cambio de la Escoria** Rito de paso de las familias antiguas en el que se limpian las herramientas heredadas, se aparta lo que ya no sirve y se sella un voto de discreción sobre los asuntos de la casa.
+### Oráculos y Presagios
+Talieus se comunica mediante temblores leves sin origen aparente, chispas que saltan sobre yunques fríos, cambios en el calor de las aguas termales y rumores graves escuchados en cavernas profundas.
 
-**La Cena de Basalto** Reunión invernal de aldeas y clanes en la que se comparten alimentos conservados, relatos de antiguos derrumbes y ofrendas modestas para pedir que el sueño de Kor Erebos permanezca profundo.
+## Juramento Sagrado
 
-## Aventureros y Seguidores
-
-Los clérigos, iniciados y sabios de Talieus salen al camino empujados por presagios, deudas de linaje o la necesidad de localizar vetas, reliquias y cámaras selladas antes de que caigan en manos imprudentes.
-
-En un grupo de aventureros suelen cumplir el papel de conciencia incómoda: desconfían de los planes precipitados, leen las señales del terreno y recuerdan que toda potencia antigua cobra su precio —tarde o temprano— en forma de ceniza, temblor o memoria.
+_«Que mi palabra pese como el basalto, que mi obra resista el golpe y el fuego, y que mi silencio guarde el sueño profundo de Kor Erebos.»_

@@ -3,7 +3,7 @@ title: "Los Poderes de Tilea: Jerarquía, Linajes y Sombras"
 updated: 2026-10-19T18:13:55
 created: 2026-10-19T18:13:47
 sidebar:
-  order: 2.0
+  order: 1.0
 ---
 
 En la Edad de Bronce, los mortales de Tilea no entienden lo divino como un catálogo cerrado ni como una pirámide de poder militar donde el escalón superior aplasta siempre al inferior. Cuando un _hierofante_, un rapsoda o un anciano de la _polis_ habla de la jerarquía de los dioses, lo que está trazando es un **mapa de precedencia, parentesco y jurisdicción**: qué vino antes, qué dominio abarca cada nombre y qué clase de pacto puede sostener un mortal sin quemarse.

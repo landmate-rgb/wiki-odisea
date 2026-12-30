@@ -1,14 +1,14 @@
 ---
-title: Religión y Culto en Thylea
+title: Religión y Culto en Tilea
 updated: 2026-10-19T16:01:48
 created: 2026-10-19T15:44:40
 sidebar:
-  order: 1.0
+  order: 2.0
 ---
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-![image1](../resources/9e7eb217c2e44905bb6e208fa8b9ea1b.webp)
+![sacerdotes ofreciendo libaciones](../resources/9e7eb217c2e44905bb6e208fa8b9ea1b.webp)
 
 </figure>
 
@@ -16,26 +16,17 @@ En la Edad de Bronce de Tilea, la fe no funciona como una Iglesia centralizada, 
 
 En Tilea, el politeísmo es el pilar de la vida cotidiana. Ningún héroe es "monoteísta": se ofrecen libaciones a **Sidón** para evitar naufragios, se sacrifica a **Volkán** antes de forjar una armadura y se entonan himnos a **Mitros** en los festivales de la polis. Esto es el **Culto Cívico y Público**, y no tiene límites.
 
-Sin embargo, solo unos pocos elegidos deciden dar un paso más y convertirse en **Iniciados**, buscando una relación mística y personal o acceso a revelaciones esotéricas a través de rituales privados.
-
-Todo habitante de Tilea participa en el culto público tradicional. Los ciudadanos ofrecen sacrificios a numerosos dioses según la necesidad del momento:
-
-- plegarias a Mitros antes de un juicio;
-- ofrendas a Volkán antes de una gran forja;
-- libaciones a Sidón antes de hacerse a la mar;
-- himnos a Pítor antes de la batalla.
-
 Este culto público es universal y no concede beneficios mecánicos directos.
 
-Sin embargo, algunos individuos son llamados a una relación más profunda con una divinidad concreta. Estos son los miembros de los Cultos Mistéricos.
+Sin embargo, solo unos pocos elegidos deciden dar un paso más y convertirse en **Iniciados**, buscando una relación mística y personal o acceso a revelaciones esotéricas a través de rituales privados. Estos son los miembros de los Cultos Mistéricos.
 
-# ¿Qué es un culto mistérico?
+## ¿Qué es un culto mistérico?
 
 Un **culto mistérico** es una sociedad sagrada y secreta (o semiclandestina) dedicada a la experiencia directa, la revelación y el vínculo personal con una potencia concreta: un Dios Mayor, un Titán, un dios local, un héroe divino, una ninfa o un espíritu tutelar.
 
 A diferencia del culto público —que busca apaciguar o pedir favores puntuales a todo el panteón—, los misterios transmiten **enseñanzas reservadas**: mitos no contados en la plaza, símbolos, gestos de reconocimiento, cantos, dietas o prohibiciones y ritos de paso que transforman al devoto.
 
-## Función dentro de Tilea
+### Función dentro de Tilea
 
 **Puente entre lo mortal y lo numinoso:** en un mundo donde los dioses y titanes caminan, discuten y exigen tributo, el culto encauza esa energía para que una _polis_, un clan o un barco no sean arrasados.
 
@@ -45,7 +36,7 @@ A diferencia del culto público —que busca apaciguar o pedir favores puntuales
 
 **Tensión política y épica:** los templos y santuarios compiten por prestigio, ofrendas y oráculos; en tiempos de guerra o presagios, los misterios empujan a sus elegidos a cumplir gestas que alteran el equilibrio de la isla.
 
-## Cómo trabajan en la práctica
+### Cómo trabajan en la práctica
 
 **El umbral público (exotérico):** todos participan en libaciones, hecatombes, festivales y plegarias según la necesidad del momento (mar, forja, juicio, batalla).
 
@@ -55,7 +46,7 @@ A diferencia del culto público —que busca apaciguar o pedir favores puntuales
 
 **Jerarquía funcional, no burocrática:** los _hierofantes_, oráculos, guardianes del fuego o intérpretes de suertes administran el rito y el espacio sagrado, pero la autoridad real de un héroe proviene de su _kleos_ y de las señales que la divinidad le concede.
 
-# Principio Fundamental
+## Principio Fundamental
 En la Edad de Bronce de Tilea, la piedad se divide entre la cortesía universal hacia lo divino y el compromiso íntimo con un solo misterio. **Un mortal puede honrar a todos los dioses, pero solo puede estar iniciado en un único culto mistérico simultáneamente.**
 
 - **Culto Público:** ilimitado. Participar en libaciones, hecatombes, festivales o plegarias de ocasión no compite con ningún vínculo espiritual ni exige exclusividad.
@@ -123,7 +114,6 @@ A diferencia de la Fama —que mide lo que los mortales cantan sobre ti—, la P
 
 * **+5 o más Piedad (hazaña mítica):** derrotar a un gran enemigo de la divinidad, fundar o consagrar un santuario o consumar una gesta que transforme el equilibrio de la región.
 
-
 ### Pérdida de Piedad y Mácula Ritual (_Miasma_)
 
 En la Edad de Bronce de Tilea, la Piedad no es una virtud adquirida de por vida: es un equilibrio que se sostiene mediante el respeto a los límites sagrados. Cuando un iniciado quebranta esos límites, no solo pierde favor divino; contrae **mácula** (_miasma_), una mancha ritual que altera su relación con el culto, con los santuarios y con la propia divinidad.
@@ -176,66 +166,10 @@ Perder Piedad no significa necesariamente la expulsión definitiva, salvo en cas
 
 ## Rangos de Devoción
 
-### Rango I: Fiel
-
-**Piedad 0-9**
-
-El personaje participa únicamente en el culto público.
-
-Beneficios:
-- hospitalidad básica en templos;
-- acceso a festivales;
-- asesoramiento religioso.
-
-No recibe beneficios sobrenaturales.
-
-### Rango II: Iniciado
-
-**Piedad 10+**
-
-El personaje puede someterse a un rito de iniciación.
-
-Requisitos:
-- Piedad 10 o superior;
-- completar una prueba sagrada;
-- aprobación de los líderes del culto.
-
-Beneficios:
-- Obtiene un Milagro del Culto.
-- El Milagro equivale aproximadamente a media dote.
-
-Ejemplos:
-- lanzar un conjuro temático de nivel 1 una vez por descanso largo;
-- obtener un truco;
-- repetir una tirada una vez por descanso largo;
-- recibir resistencia temporal a un tipo de daño;
-- ventaja en circunstancias muy concretas relacionadas con la esfera del dios.
-
-Cada culto posee su propio milagro.
-
-### Rango III: Elegido
-
-**Piedad 25+**
-No es un ascenso automático.
-
-Requiere:
-- una hazaña heroica excepcional;
-- reconocimiento oficial del culto;
-- intervención directa de la divinidad.
-
-Los Elegidos son los campeones mortales de los dioses.
-
-Beneficios:
-- Obtienen una Bendición Heroica.
-- La potencia total debe aproximarse a una dote completa.
-
-Ejemplos:
-- capacidad sobrenatural única;
-- don permanente;
-- poder utilizable una vez por descanso largo;
-- mejora de característica temática.
-
-No todos los iniciados llegarán a convertirse en Elegidos.
+- **Rango I — Fiel (Piedad 0–2):** Participación cívica, hospitalidad básica en templos y acceso a festivales, sin dones sobrenaturales.
+- **Rango II — Devoto (Piedad 3+):** Primer favor divino tras el rito de paso (un truco, ventaja situacional o conjuro de nivel 1 una vez por descanso largo).
+- **Rango III — Iniciado (Piedad 10+):** Milagro intermedio del culto (equivalente a media dote o conjuro de nivel 2–3 una vez por descanso largo).
+- **Rango IV — Elegido (Piedad 25+ / 50+):** Bendición heroica completa a nivel 25 (comparable a una dote) y apoteosis mortal a nivel 50 (+2 a una característica clave, hasta un máximo de 22).
 
 ## Dioses Mayores y Dioses Menores
 En la Edad de Bronce de Tilea, la diferencia fundamental entre un culto mistérico consagrado a un Dios Mayor o Titán y uno vinculado a un dios menor no reside en la potencia bruta de sus milagros, sino en su **alcance geográfico y simbólico**: mientras los grandes poderes proyectan su voluntad y sus bendiciones en cualquier rincón de la isla, las deidades locales, ninfas o héroes fundadores mantienen una soberanía intensa pero circunscrita a su territorio, linaje o elemento, de modo que sus dones brillan con fuerza dentro de su dominio y pierden nitidez o exigencia cuando el iniciado se adentra en tierras que no les pertenecen.
@@ -244,6 +178,7 @@ En la Edad de Bronce de Tilea, la diferencia fundamental entre un culto mistéri
 Sus bendiciones funcionan en cualquier lugar de Tilea.
 
 Ejemplos:
+- Kira;
 - Mitros;
 - Pítor;
 - Valus;
@@ -267,10 +202,10 @@ Un héroe fundador concede bendiciones relacionadas con:
 
 Fuera de su esfera de influencia, los poderes pueden debilitarse o funcionar con menor frecuencia.
 
-# Cambio de Culto
+## Cambio de Culto
 En Tilea, la iniciación no es un trámite revocable ni una membresía intercambiable: es un juramento de sintonía entre un mortal y una potencia sagrada. **La iniciación es exclusiva.** Si un héroe desea ser admitido en los misterios de otro dios, ninfa o titán, primero debe romper o disolver el vínculo anterior. El modo en que se produce esa ruptura determina tanto el coste mecánico como el precio político y mítico.
 
-## Renuncia Honorable
+### Renuncia Honorable
 
 La renuncia honorable ocurre cuando el personaje abandona su culto previo por vías reconocidas, sin traición ni profanación —por ejemplo, tras cumplir un voto de servicio, cerrar un ciclo oracular o recibir la venia de un _hierofante_ que reconoce que el destino del héroe ya no pertenece a ese santuario—.
 
@@ -286,7 +221,7 @@ La renuncia honorable ocurre cuando el personaje abandona su culto previo por v�
 
 * **Matiz de mesa:** aunque no haya castigo sobrenatural, los antiguos compañeros pueden sentir frialdad, decepción o recelo si el cambio ocurre en vísperas de una guerra o crisis.
 
-## Apostasía
+### Apostasía
 
 La apostasía es el abandono del culto mediante traición, ruptura deliberada de juramentos, sacrilegio o entrega abierta a sus enemigos. En la Edad de Bronce, no se trata solo de «cambiar de opinión», sino de dejar una deuda de sangre y honor sin saldar.
 
@@ -302,12 +237,12 @@ La apostasía es el abandono del culto mediante traición, ruptura deliberada de
 
 * **Entrada a un nuevo culto:** los templos rivales pueden acoger a un apóstata como trofeo propagandístico o desconfiar de él como un traidor en potencia; su nueva iniciación suele exigir pruebas más duras o un coste adicional.
 
-## Conversión Heroica
+### Conversión Heroica
 
 La conversión heroica se produce cuando una potencia rival reclama abiertamente al personaje tras una hazaña de escala mítica —por ejemplo, vencer a un campeón enemigo, salvar un santuario disputado, cumplir un presagio que humilla al anterior patrón o alterar el equilibrio de una región—.
 
 * **Naturaleza excepcional:** no es una opción que el jugador pueda «comprar» ni planificar en frío como un atajo de reglas; forma parte del arco narrativo de la campaña y suele contar con el aval o la presión del DJ.
 
-* **Dinámica del cambio:** el antiguo culto puede tratarlo como afrenta o agravio diplomático (exigiendo _wergild_, expiación o guerra proxy), mientras que el nuevo misterio acorta o transforma el rito de paso para sellar la reclamación.
+* **Dinámica del cambio:** el antiguo culto puede tratarlo como afrenta o agravio diplomático (exigiendo _poiné_, expiación o compensación de sangre), mientras que el nuevo misterio acorta o transforma el rito de paso para sellar la reclamación.
 
 * **Riesgo dramático:** quedar atrapado entre la cólera de un dios desairado y las exigencias de un nuevo señor convierte al personaje en un peón (o un símbolo) en el tablero de los inmortales.

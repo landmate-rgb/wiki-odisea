@@ -1,6 +1,6 @@
 ---
 title: "Armaduras y escudos"
-updated: 2026-12-28T22:45:00
+updated: 2026-12-30T23:20:00
 sidebar:
   order: 6
 ---
@@ -18,7 +18,7 @@ Las panoplias completas y corazas anatómicas son obras de artesanía de enorme 
 ## Armaduras ligeras
 
 |Armadura|Precio|Clase de Armadura|Peso|Propiedades|
-|---|---|---|---|---|
+|---|:---:|:---:|:---:|---|
 |Linotórax|45 dr|12 + Des|15 lb|—|
 |Odontotos|18 dr|11 + Des|10 lb|—|
 |Spongos|8 dr|11 + Des|8 lb|Desventaja en Sigilo|
@@ -30,7 +30,7 @@ Las panoplias completas y corazas anatómicas son obras de artesanía de enorme 
 ## Armaduras medias
 
 |Armadura|Precio|Clase de Armadura|Peso|Propiedades|
-|---|---|---|---|---|
+|---|:---:|:---:|:---:|---|
 |Gyala|180 dr|14 + Des (máx. 2)|35 lb|Desventaja en Sigilo|
 |Hemithorakion|900 dr|15 + Des (máx. 2)|40 lb|Desventaja en Sigilo|
 |Lepidotos|90 dr|13 + Des (máx. 2)|25 lb|—|
@@ -46,7 +46,7 @@ Las panoplias completas y corazas anatómicas son obras de artesanía de enorme 
 ## Armaduras pesadas
 
 |Armadura|Precio|Clase de Armadura|Peso|Propiedades|
-|---|---|---|---|---|
+|---|:---:|:---:|:---:|---|
 |Chiton Chalkeos|400 dr|16|55 lb|Fue 13, desventaja en Sigilo|
 |Panoplia de Dendra|1.800 dr|18|65 lb|Fue 15, desventaja en Sigilo|
 |Pholidotos|750 dr|17|60 lb|Fue 15, desventaja en Sigilo|
@@ -58,7 +58,7 @@ Las panoplias completas y corazas anatómicas son obras de artesanía de enorme 
 ## Escudos
 
 |Escudo|Precio|Bonificación a la CA|Peso|Propiedades|
-|---|---|---|---|---|
+|---|:---:|:---:|:---:|---|
 |Áspis de Mitros|30 dr|+2|16 lb|Fue 13|
 |Escudo de Dípilon|45 dr|+2|28 lb|Fue 15, desventaja en Sigilo|
 |Pelta|15 dr|+1|3 lb|—|
@@ -76,17 +76,17 @@ En Tilea, el yelmo define la identidad del guerrero en el campo de batalla y su 
 Un personaje solo puede llevar puesto un yelmo a la vez, y colocárselo o quitárselo requiere una **Acción** (_Utilizar_). Para beneficiarse de los rasgos de un yelmo de bronce, el portador debe ser competente con armaduras medias o pesadas (salvo en el caso del _Pilos_ y el _Kranos odontotos_, que solo requieren competencia con armaduras ligeras).
 
 |Yelmo|Precio|Peso|Beneficio táctico|Contrapartida|
-|---|---|---|---|---|
+|---|:---:|:---:|---|---|
 |Kranos calcídico|60 dr|4 lb|Reduce en 1 el daño contundente o cortante no mágico de armas|Desventaja en Percepción (vista)|
 |Kranos corintio|100 dr|5 lb|Convierte un golpe crítico recibido en impacto normal (1/descanso corto)|Desventaja en Percepción (vista y oído)|
 |Kranos ilirio|40 dr|4 lb|Bonificador +1 a salvaciones contra el estado de Aturdido|Desventaja en Percepción (oído)|
 |Kranos odontotos|25 dr|3 lb|Ventaja en pruebas de Carisma (Intimidación)|Desventaja en Percepción (oído)|
-|Pilos|15 dr|2 lb|Sin penalización sensorial; resistencia al calor de Aresia|No ofrece protección adicional|
+|Pilos|15 dr|2 lb|Sin penalización sensorial; Ventaja en salvaciones contra Calor de Aresia|No ofrece protección adicional|
 
 - **Kranos calcídico (yelmo articulado):** Evolución ligera del diseño corintio que incorpora carrilleras articuladas y una abertura nasal reducida, equilibrando defensa y campo de visión. Mientras lo llevas puesto, reduces en **1 punto** el daño contundente o cortante no mágico que recibas de ataques con armas, pero sufres **Desventaja** en las pruebas de **Sabiduría (Percepción)** basadas en la vista.
 - **Kranos corintio (yelmo cerrado de hoplita):** El casco emblemático de los campeones de Mitros y Estoria, forjado de una sola pieza de bronce que cubre toda la cabeza y el cuello dejando solo una estrecha abertura en forma de «T». Cuando un atacante obtenga un **golpe crítico** contra ti mientras lo llevas puesto, puedes usar tu **Reacción** para convertir ese crítico en un impacto normal; una vez usado este rasgo, debes terminar un descanso corto o largo (o repararlo con herramientas de herrero durante un descanso) para volver a utilizarlo. Su diseño cerrado impone **Desventaja** en las pruebas de **Sabiduría (Percepción)** basadas tanto en la vista como en el oído.
 - **Kranos ilirio (yelmo de rostro abierto):** Yelmo de bronce con placas laterales fijas que protegen las mejillas y el cuello, dejando el rostro descubierto pero cubriendo por completo las orejas. Su estructura absorbe los impactos directos en el cráneo, otorgando un **bonificador de +1 a las tiradas de salvación** para evitar o poner fin al estado de **Aturdido**, a cambio de imponer **Desventaja** en las pruebas de **Sabiduría (Percepción)** basadas en el oído.
-- **Kranos odontotos (yelmo de colmillos):** Casco tradicional de cuero reforzado recubierto por hileras de colmillos de jabalí curvos y rematado con un penacho de crin. Su aspecto feroz otorga **Ventaja** en las pruebas de **Carisma (Intimidación)** contra humanoides y bestias, aunque su ajuste acolchado impone **Desventaja** en las pruebas de **Sabiduría (Percepción)** basadas en el oído.
+- **Kranos odontotos (yelmo de colmillos):** Casco tradicional de cuero reforzado recubierto por hileras de colmillos de jabalí curvos y rematado con un penacho de crin. Su aspecto feroz otorga **Ventaja** en las pruebas de **Carisma (Intimidación)** contra Humanoides y Bestias, aunque su ajuste acolchado impone **Desventaja** en las pruebas de **Sabiduría (Percepción)** basadas en el oído.
 - **Pilos (yelmo cónico abierto):** Casco ligero de bronce o fieltro endurecido con forma cónica que deja el rostro, los ojos y los oídos completamente despejados. Muy apreciado por escaramuzadores y tropas ligeras de Aresia, ya que no acumula calor ni reduce la visibilidad (otorga **Ventaja** en las tiradas de salvación contra el _Calor de Aresia_).
 
 ### Regla opcional: Penachos y rangos (_Lophos_)
@@ -101,7 +101,7 @@ En Tilea, el material con el que está fabricada una protección determina tanto
 - **Acero de los Señores de los Dragones:** Las armaduras y escudos reliquia forjados en hierro o acero antiguo son inmunes al desgaste y a las abolladuras habituales.
 
 ### Calor de Aresia
-Las armaduras medias o pesadas construidas principalmente de bronce (_Lepidotos_, _Gyala_, _Thorax_, _Hemithorakion_, _Chiton Chalkeos_, _Pholidotos_ y _Panoplia de Dendra_) acumulan y retienen el calor. Durante un viaje prolongado bajo el sol abrasador de Aresia, quienes las vistan sufren **Desventaja** en las tiradas de salvación de Constitución contra el agotamiento provocado por el calor extremo (salvo que lleven un _Pilos_).
+Las armaduras medias o pesadas construidas principalmente de bronce (_Lepidotos_, _Gyala_, _Thorax_, _Hemithorakion_, _Chiton Chalkeos_, _Pholidotos_ y _Panoplia de Dendra_) acumulan y retienen el calor. Durante un viaje prolongado bajo el sol abrasador de Aresia, quienes las vistan sufren **Desventaja** en las tiradas de salvación de Constitución contra el estado de **Cansancio** (_Exhaustion_) provocado por el calor extremo (salvo que lleven un _Pilos_).
 
 ### Regla opcional: Desperfectos y abolladuras
 Cuando recibas un **golpe crítico** de un ataque con arma (o cuando obtengas un **1 natural** en una tirada de salvación de Destreza contra un efecto de daño de área), puedes interponer las placas o capas de tu armadura no mágica para absorber parte del impacto, sufriendo un **desperfecto** a cambio de reducir el castigo:
