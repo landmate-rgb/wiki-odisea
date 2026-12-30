@@ -63,9 +63,43 @@ h1[data-page-title],
 	border-radius: 0 0.375rem 0.375rem 0;
 }
 
-.sl-markdown-content th {
+/*.sl-markdown-content th {
 	background-color: color-mix(in srgb, var(--sl-color-accent) 14%, var(--sl-color-gray-6));
 	color: var(--sl-color-accent-high);
+}*/
+
+/* Cabecera de tabla (Modo oscuro: bronce profundo y oscuro) */
+.sl-markdown-content th {
+	background-color: color-mix(in srgb, var(--sl-color-accent) 26%, var(--sl-color-black));
+	color: var(--sl-color-accent-high);
+	border-bottom: 2px solid color-mix(in srgb, var(--sl-color-accent) 45%, var(--sl-color-gray-4));
+}
+
+/* Cabecera de tabla (Modo claro: piedra/mármol tostado más oscuro que el cuerpo) */
+:root[data-theme='light'] .sl-markdown-content th {
+	background-color: color-mix(in srgb, var(--sl-color-accent) 20%, var(--sl-color-gray-5));
+	color: var(--sl-color-accent-high);
+}
+
+/* Líneas divisorias horizontales sutiles entre filas y transición suave */
+.sl-markdown-content table tbody tr {
+	border-bottom: 1px solid color-mix(in srgb, var(--sl-color-accent) 14%, var(--sl-color-gray-5));
+	transition: background-color 0.15s ease;
+}
+
+/* Sombreado ligero para filas impares (se adapta solo a claro y oscuro) */
+.sl-markdown-content table tbody tr:nth-child(odd) {
+	background-color: color-mix(in srgb, var(--sl-color-accent) 6%, var(--sl-color-gray-6));
+}
+
+/* Filas pares transparentes */
+.sl-markdown-content table tbody tr:nth-child(even) {
+	background-color: transparent;
+}
+
+/* Resaltado suave al pasar el ratón por cualquier fila */
+.sl-markdown-content table tbody tr:hover {
+	background-color: color-mix(in srgb, var(--sl-color-accent) 14%, var(--sl-color-gray-6));
 }
 
 /* Imagen de fondo en el hero de portada con transición suave inferior */

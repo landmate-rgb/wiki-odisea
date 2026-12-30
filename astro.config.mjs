@@ -72,14 +72,14 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'sendas-epicas', collapsed: true } }],
 				},
 				{
-					label: 'Magia',
-					collapsed: true,
-					items: [{ autogenerate: { directory: 'magia', collapsed: true } }],
-				},
-				{
 					label: 'Equipamiento',
 					collapsed: true,
 					items: [{ autogenerate: { directory: 'equipamiento', collapsed: true } }],
+				},
+				{
+					label: 'Magia',
+					collapsed: true,
+					items: [{ autogenerate: { directory: 'magia', collapsed: true } }],
 				},
 				{
 					label: 'Religión',
