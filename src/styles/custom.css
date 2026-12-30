@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap');
+@import url('https://googleapis.com');
 
 :root {
 	--sl-font-headings: 'Cinzel', Georgia, 'Times New Roman', serif;
@@ -63,11 +63,6 @@ h1[data-page-title],
 	border-radius: 0 0.375rem 0.375rem 0;
 }
 
-/*.sl-markdown-content th {
-	background-color: color-mix(in srgb, var(--sl-color-accent) 14%, var(--sl-color-gray-6));
-	color: var(--sl-color-accent-high);
-}*/
-
 /* Cabecera de tabla (Modo oscuro: bronce profundo y oscuro) */
 .sl-markdown-content th {
 	background-color: color-mix(in srgb, var(--sl-color-accent) 26%, var(--sl-color-black));
@@ -87,19 +82,19 @@ h1[data-page-title],
 	transition: background-color 0.15s ease;
 }
 
-/* Sombreado ligero para filas impares (se adapta solo a claro y oscuro) */
+/* Filas impares: sombreado sutil */
 .sl-markdown-content table tbody tr:nth-child(odd) {
-	background-color: color-mix(in srgb, var(--sl-color-accent) 6%, var(--sl-color-gray-6));
+	background-color: var(--sl-color-gray-6);
 }
 
-/* Filas pares transparentes */
+/* Filas pares: forzamos el fondo base para que no herede el gris de Starlight */
 .sl-markdown-content table tbody tr:nth-child(even) {
-	background-color: transparent;
+	background-color: var(--sl-color-black);
 }
 
-/* Resaltado suave al pasar el ratón por cualquier fila */
+/* Resaltado claro y distinto al pasar el ratón (tanto en pares como en impares) */
 .sl-markdown-content table tbody tr:hover {
-	background-color: color-mix(in srgb, var(--sl-color-accent) 14%, var(--sl-color-gray-6));
+	background-color: color-mix(in srgb, var(--sl-color-accent) 22%, var(--sl-color-gray-5));
 }
 
 /* Imagen de fondo en el hero de portada con transición suave inferior */
@@ -145,18 +140,17 @@ h1[data-page-title],
 h1#_top,
 h1[data-page-title],
 .content-panel h1 {
-  font-family: 'Cinzel', serif !important;
-  font-variant: small-caps;
+	font-family: 'Cinzel', serif !important;
+	font-variant: small-caps;
 }
 
 /* Efecto sutil al pasar el ratón por imágenes ampliables en la wiki */
 .sl-markdown-content figure a img {
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  border-radius: 6px;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+	border-radius: 6px;
 }
 
 .sl-markdown-content figure a:hover img {
-  transform: scale(1.015);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+	transform: scale(1.015);
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
 }
-
