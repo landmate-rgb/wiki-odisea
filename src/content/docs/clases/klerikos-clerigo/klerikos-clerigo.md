@@ -36,8 +36,8 @@ Aunque muchos klerikoi permanecen en templos y santuarios, otros emprenden avent
 
 Sea cual sea su propósito, los klerikoi representan el poder de lo sagrado en un mundo donde una plegaria puede alterar el curso de una batalla y decidir el destino de un héroe.
 
-### Clérigo: Sacerdote de un dios lejano
+#### Clérigo: Sacerdote de un dios lejano
 Adoras a una de las deidades del mundo, proveniente de fuera de Tilea. La veneración de este dios se ha mantenido viva en tu familia durante generaciones. La mayoría contempla tu devoción por una deidad ajena con cierta diversión, pero hay quienes consideran que tal culto debería ser erradicado.
 
-### Clérigo: Sacerdote de los Cinco Dioses
+#### Clérigo: Sacerdote de los Cinco Dioses
 Adoras a los Cinco. Tú, junto con otros como tú, mantienes viva la fe realizando milagros y canalizando el poder de los Cinco. Te has consagrado a resistir la creciente influencia de los titanes, Sidón y Luteria.

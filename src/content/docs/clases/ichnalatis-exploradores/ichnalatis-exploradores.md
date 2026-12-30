@@ -20,7 +20,3 @@ En Tilea, los exploradores no son simples ermitaños solitarios; son peritos del
 Su rol en la epopeya es vital: son los encargados de guiar a los héroes a través de los laberintos naturales, cazar a las bestias mitológicas que amenazan las polis y leer en las entrañas de la naturaleza los presagios del destino.
 
 Los Exploradores persisten en su eterna vigilancia lejos del bullicio de las ciudades y los pueblos, entre los densos bosques que carecen de sendero alguno y a través de extensas llanuras deshabitadas.
-
-## Arquetipo de Explorador
-
-En el nivel 3 eliges un arquetipo de explorador, que te otorga rasgos en el nivel 3 y de nuevo en los niveles 7, 11 y 15.

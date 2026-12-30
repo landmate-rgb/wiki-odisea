@@ -23,4 +23,3 @@ Los goetas no necesitan estudiar fórmulas arcanas ni suplicar favores divinos. 
 Esta condición los convierte en figuras ambiguas. Algunos son venerados como descendientes de los dioses; otros son perseguidos como portadores de antiguas maldiciones.
 
 En una tierra donde la sangre divina y los juramentos ancestrales determinan el destino de los héroes, los goetas representan una verdad inquietante: no todos los poderes sobrenaturales pertenecen a los dioses.
-

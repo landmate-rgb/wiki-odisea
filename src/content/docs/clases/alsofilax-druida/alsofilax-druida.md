@@ -18,6 +18,3 @@ Agazapado entre las ramas de un viejo olivo, un humano con forma de leopardo obs
 Blandiendo una hoja de fuego puro, una semielfa se abalanza sobre una formación de guerreros esqueléticos y desgarra con cada golpe la magia antinatural que mantiene en pie aquellos cuerpos, privados desde hace mucho tiempo del aliento de la vida.
 
 Ya sea invocando las fuerzas primordiales de la naturaleza o adoptando las formas de las criaturas que habitan el mundo salvaje, los alsófilakes encarnan la resistencia, la astucia y la furia de la naturaleza. No pretenden dominarla ni someterla a su voluntad. Por el contrario, se consideran custodios y manifestaciones de su poder indomable, encargados de preservar el equilibrio entre el mundo de los mortales y las fuerzas ancestrales que lo sustentan.
-
-
-

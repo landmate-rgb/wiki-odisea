@@ -1,5 +1,5 @@
 ---
-title: "Los Poderes de Thylea: Jerarquía, Linajes y Sombras"
+title: "Los Poderes de Tilea: Jerarquía, Linajes y Sombras"
 updated: 2026-10-19T18:13:55
 created: 2026-10-19T18:13:47
 sidebar:

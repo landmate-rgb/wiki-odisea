@@ -16,7 +16,3 @@ Los **Polemistai** forman el grueso de los aventureros de Tilea. En una tierra m
 Puedes proceder de casi cualquier estrato de la sociedad: un guerrero al servicio de un rey o tirano, un veterano de las Guerras Titánicas, un mercenario que vende su lanza al mejor postor o un miembro de la guardia de la ciudad de Mitros. Sea cual sea tu origen, los dioses te han concedido la disciplina, el valor y la habilidad necesarios para sobrevivir en el campo de batalla.
 
 La exploración de ruinas olvidadas, la caza de monstruos y otras empresas peligrosas forman parte de tu vida. Allí donde otros ven la muerte, tú ves una oportunidad para demostrar tu excelencia. Los riesgos son grandes, pero también lo son las recompensas: tesoros legendarios, armas bendecidas por los dioses y, por encima de todo, la inmortal gloria que sólo alcanzan los héroes.
-
-## Arquetipo Marcial
-
-En el nivel 3 comienzas a seguir un arquetipo marcial de guerrero de tu elección, por ejemplo campeón (que se detalla al final de la descripción de esta clase). El arquetipo te otorga rasgos en el nivel 3 y de nuevo en los niveles 7, 10, 15 y 18.

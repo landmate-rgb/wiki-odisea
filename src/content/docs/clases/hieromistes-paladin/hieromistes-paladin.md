@@ -1,23 +1,19 @@
 ---
 title: Hieromistēs (Paladín)
-updated: 2024-09-29T18:07:54
+updated: 2026-12-30T01:10:00
 created: 2024-09-21T12:38:10
 sidebar:
   order: 1.0
 ---
+
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-![paladin](../../resources/4f903862caf3442684b6794a987d06af.webp)
+![Campeón hieromistēs de Tilea con coraza anatómica de bronce, escudo grabado y lanza consagrada ante un templo](../../resources/4f903862caf3442684b6794a987d06af.webp)
 
 </figure>
 
-Independientemente de su origen o misión, los paladines están unidos por su juramento, que les lleva a enfrentarse a las fuerzas del mal.
+En una tierra donde la palabra empeñada bajo juramento posee el peso de una ley cósmica, los **hieromistēs** —los paladines de Tilea— encarnan la unión indisoluble entre la disciplina marcial y la consagración sagrada. Más allá de su origen o de la ciudad en la que nacieran, todos comparten un vínculo solemne que los impulsa a alzarse como baluartes frente a la tiranía, la profanación y las fuerzas oscuras que amenazan el equilibrio del mundo mortal.
 
-Ya lo hayan pronunciado ante el altar de un dios y con un sacerdote como testigo, en un claro sagrado frente a espíritus de la naturaleza y seres feéricos o en un momento de desesperación y pena con los difuntos como únicos testigos, el juramento de un paladín es un vínculo muy poderoso. Es la fuente del poder que transforma a un combatiente devoto en un campeón bendito.
+Ya sea pronunciado ante el altar humeante de los **Cinco Dioses** con un sacerdote como testigo, en un claro ancestral de **La Gran Hylea** frente a espíritus primordiales, o entre las tumbas de los héroes caídos con los muertos como únicos testigos, el juramento de un hieromistēs tiene fuerza de destino. En Tilea, donde las **Erinias** castigan a los perjuros y los dioses observan cada promesa, esa devoción transforma a un guerrero mortal en un campeón bendito capaz de canalizar el favor divino a través de su lanza y su escudo.
 
-## Juramento sagrado
-
-Cuando llegas al nivel 3, tomas un juramento sagrado, por ejemplo el juramento de devoción, que te vincula como paladín para siempre. Hasta este momento has estado en una etapa preparatoria, consagrado a la senda, pero todavía no has tomado el juramento. El juramento sagrado te concede rasgos en el nivel 3 y de nuevo en los niveles 7, 15 y 20. 
-
----
-_Desde \< <https://www.enciclopediadnd.es/reglas/clases/paladin/#juramento>\>_
+Algunos sirven como protectores juramentados de las leyes de polis como **Mitros** o **Estoria**, otros persiguen la gloria imperecedera (_kleos_) en los campos de batalla siguiendo el ejemplo de **Pítor**, y otros actúan como jueces errantes que velan por el cumplimiento de los pactos sagrados en cada rincón del **Golfo Cerúleo**.

@@ -19,7 +19,3 @@ A través de pactos, votos sagrados y alianzas selladas con poderes más antiguo
 A diferencia de los sacerdotes, cuya fuerza proviene de la fe y del favor de los dioses, los Mavólaiou consideran a sus patronos aliados, maestros o incluso herramientas para alcanzar sus propios fines. Algunos sirven con lealtad a la entidad con la que han jurado un pacto; otros buscan comprenderla, igualarla o incluso liberarse de su influencia tras haber aprendido cuanto podían de ella. La relación entre un Mavólaiou y su patrono rara vez es sencilla: es una negociación constante donde conocimiento, poder y obligaciones se intercambian como monedas de valor incalculable.
 
 La senda del Mavólaiou es la senda de la búsqueda incesante. Quien ha contemplado los misterios ocultos tras el velo del mundo difícilmente puede conformarse con una vida ordinaria. Por ello, estos buscadores de secretos suelen convertirse en viajeros, exploradores y héroes, siempre en busca de nuevos conocimientos, reliquias olvidadas y verdades capaces de cambiar el destino de los hombres y de los dioses.
-
-## Patrón Sobrenatural
-
-A partir del nivel 1, debes elegir con qué tipo de criatura has hecho un pacto, que se detalla en la sección de patrones. Tu elección te concede rasgos en el nivel 1 y de nuevo en los niveles 6, 10 y 14.

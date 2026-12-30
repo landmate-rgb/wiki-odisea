@@ -21,11 +21,6 @@ Su principal característica es su conexión con la tierra, que les proporcionab
 
 Los enraizados son una figura fascinante para la sociedad, ya que representan una conexión profunda entre el hombre y la naturaleza, un símbolo de la fuerza bruta y la ferocidad en la batalla, pero también como una representación de la fuerza de la tierra y la naturaleza.
 
-## Senda primordial
+La furia arde en el corazón de todos los enraizados, cual horno que los mueve a alcanzar la grandeza. Sin embargo, diferentes enraizados tienen varias teorías en lo que al origen de su furia respecta. Para algunos, se trata de una reserva interna en la que el dolor, la pena y la ira se entremezclan, forjando una ira dura como el acero. Otros la entienden como una bendición espiritual; un regalo de un tótem animal u otra entidad sobrenatural.
 
-A nivel 3 debes escoger una senda, que determinará la naturaleza de tu furia.
-
-La furia arde en el corazón de todos los enraizados, cual horno que los mueve a alcanzar la grandeza. Sin embargo, diferentes enraizados tienen varias teorías en lo que al origen de su furia respecta. Para algunos, se trata de una reserva interna en la que el dolor, la pena y la ira se entremezclan, forjando una ira dura como el acero. Otros la entienden como una bendición espiritual; un regalo de un tótem animal.
-
----
-_Los Enradiou se corresponden con la clase de Bárbaro del PHB. Este cambio se debe a que bárbaro es una condición social (para más detalles, consultad la sección de **Bárbaros** en **Campaña**)_
+> Los Enradiou se corresponden con la clase de Bárbaro del PHB. Este cambio se debe a que bárbaro es una condición social (para más detalles, consultad la sección de [**Bárbaros**](../tilea/barbaros/) en **Campaña**)

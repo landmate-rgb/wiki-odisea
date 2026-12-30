@@ -1,6 +1,6 @@
 ---
 title: Lestes (Salteador)
-updated: 2026-12-17T10:48:04
+updated: 2026-12-30T01:29:00
 created: 2024-10-01T21:41:29
 sidebar:
   order: 4.0
@@ -8,7 +8,7 @@ sidebar:
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-![salteador de caminos](../../resources/495db0f8a84241e5b3ff5afb002a6f0b.webp)
+![Salteador de caminos lestes de Tilea armado con kopis y coraza de cuero en un desfiladero montañoso](../../resources/495db0f8a84241e5b3ff5afb002a6f0b.webp)
 
 </figure>
 
@@ -18,32 +18,26 @@ En Tilea, los lestes abundan entre los bandidos que acechan los caminos, los pir
 
 Para un lestes, la fuerza y la astucia no son virtudes opuestas. Un enemigo derribado, distraído o atemorizado es una oportunidad que ningún combatiente sensato debería desperdiciar.
 
-## Competencias adicionales
-_Rasgo de nivel 3 de Lestes_
+### Nivel 3: Competencias adicionales
 
-Adquieres competencia con las **armaduras medias** y las **armas marciales** (pudiendo elegir cualquier arma cuerpo a cuerpo sin la propiedad Pesada para tus Maestrías de Armas de Pícaro).
+Adquieres competencia con las **armaduras medias** y las **armas marciales** (pudiendo elegir cualquier arma cuerpo a cuerpo sin la propiedad _Pesada_ para tus Maestrías de Armas de Pícaro).
 
-## Brutalidad del lestes
-_Rasgo de nivel 3 de Lestes_
+### Nivel 3: Brutalidad del lestes
 
-Puedes aplicar tu **Ataque Furtivo** con cualquier arma cuerpo a cuerpo carente de la propiedad Pesada (cumpliendo los demás requisitos del rasgo). Asimismo, empleas la Acción Adicional de **Astucia** para intentar empujar o derribar a un enemigo adyacente de tamaño como máximo una categoría superior al tuyo, forzándolo a superar una salvación de Fuerza o Destreza (CD 8 + Bonificador por Competencia + modificador de Fuerza) para evitar ser desplazado 5 pies o quedar **Derribado**.
+Puedes aplicar tu **Ataque Furtivo** con cualquier arma cuerpo a cuerpo carente de la propiedad _Pesada_ (cumpliendo los demás requisitos del rasgo). Asimismo, empleas tu **Acción Astuta** (_Cunning Action_) para intentar empujar o derribar a un enemigo adyacente de tamaño como máximo una categoría superior al tuyo, forzándolo a superar una tirada de salvación de Fuerza o Destreza (`CD = 8 + tu Bonificador por Competencia + tu modificador de Fuerza`) para evitar ser desplazado **5 pies** o quedar con el estado de **Derribado**.
 
-## Forzar y saquear
-_Rasgo de nivel 3 de Lestes_
+### Nivel 3: Forzar y saquear
 
-Usas tu modificador de Fuerza en lugar de Destreza al emplear útiles de ladrón para abrir cerraduras o inutilizar trampas, rompiendo el mecanismo de forma permanente si superas la prueba.
+Usas tu modificador de **Fuerza** en lugar de Destreza al emplear **útiles de ladrón** para abrir cerraduras o inutilizar trampas, rompiendo el mecanismo de forma permanente si superas la prueba.
 
-## Tácticas despiadadas
-_Rasgo de nivel 9 de Lestes_
+### Nivel 9: Tácticas despiadadas
 
-Cuando un rival situado a 5 pies de ti recibe el impacto de otro atacante o se incorpora tras estar **Derribado**, gastas tu Reacción para ejecutar un ataque cuerpo a cuerpo inmediato contra él.
+Cuando un rival situado a **5 pies** de ti recibe el impacto de otro atacante o se incorpora tras sufrir el estado de **Derribado**, puedes gastar tu **Reacción** para ejecutar un ataque cuerpo a cuerpo inmediato contra él.
 
-## Intimidación brutal
-_Rasgo de nivel 13 de Lestes_
+### Nivel 13: Intimidación brutal
 
-Al herir a un enemigo con tu **Ataque Furtivo** (además de tus opciones de Golpe Astuto), puedes exigirle una salvación de Sabiduría (CD 8 + Bonificador por Competencia + modificador de Fuerza) o quedar **Asustado** de ti hasta el final de su siguiente turno; si supera la tirada, resulta inmune durante 24 horas.
+Al herir a un enemigo con tu **Ataque Furtivo** (además de tus opciones de **Golpe Astuto** / _Cunning Strike_), puedes exigirle una tirada de salvación de Sabiduría (`CD = 8 + tu Bonificador por Competencia + tu modificador de Fuerza`) o sufrir el estado de **Asustado** de ti hasta el final de su siguiente turno; si supera la tirada, resulta inmune durante **24 horas**.
 
-## Aprovechar la oportunidad
-_Rasgo de nivel 17 de Lestes_
+### Nivel 17: Aprovechar la oportunidad
 
-Una vez por combate (y por descanso corto o largo), al reducir a 0 Puntos de Golpe a una amenaza hostil de Valor de Desafío 1 o superior, ganas un turno completo adicional en el siguiente conteo de Iniciativa 0.
+Una vez por combate (y por descanso corto o largo), al reducir a **0 Puntos de Golpe** a una amenaza hostil de Valor de Desafío 1 o superior, ganas un turno completo adicional en el siguiente conteo de Iniciativa **0**.
