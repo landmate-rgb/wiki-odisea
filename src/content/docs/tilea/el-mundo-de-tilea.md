@@ -1,130 +1,112 @@
 ---
-title: "El Mundo de Thylea"
-sidebar: 
+title: "El Mundo de Tilea"
+updated: 2026-12-31T17:32:00
+sidebar:
   order: 1.0
+---
+
+_Odisea de los Señores de los Dragones_ combina una historia épica con un mundo estructurado y abierto. A medida que los jugadores completen los principales hitos de la aventura, nuevas regiones del continente y del océano quedarán disponibles para su exploración. La campaña se divide en un prólogo y cinco actos, culminando en un desenlace mítico.
+
+El propósito de esta odisea es explorar qué significa ser un héroe en una tierra donde los dioses y los titanes aún caminan entre los mortales, y donde las primeras fuerzas de la civilización apenas comienzan a abrirse paso frente a los monstruos que acechan en los mares y los bosques. Los jugadores encarnan a héroes elegidos para cumplir una profecía y enfrentarse a los Titanes; sus decisiones darán forma al porvenir y transformarán para siempre el destino de Tilea.
+
+## La historia de Tilea
+
+### Llegada de los Mortales
+
+En los siglos anteriores a la fundación de Mitros, los mortales no tenían dominio alguno sobre las tierras indómitas de Tilea. Cuando los primeros elfos, enanos y humanos arribaron a estas costas, sus armas les fallaron y su magia dejó de responder. Abandonados por sus antiguos dioses, se vieron obligados a sobrevivir como mendigos entre los pueblos feéricos y primordiales.
+
+> **Línea de tiempo de la historia de Tilea** *(AP: Antes del Juramento de Paz · EP: Era de la Paz)*
+>
+> |Fecha|Acontecimiento|
+> |:---:|---|
+> |**~2000 AP**|Alzamiento del Imperio Gygan.|
+> |**24 AP**|Llegada de los Señores de los Dragones.|
+> |**18 AP**|Fundación de los primeros reinos de colonos.|
+> |**14 AP**|Comienza la Primera Guerra.|
+> |**12 AP**|Sidón da muerte al último dragón.|
+> |**10 AP**|Aparición de los Cinco Dioses.|
+> |**1 AP**|Mitros asciende a los cielos.|
+> |**0 EP**|Firma del Juramento de Paz.|
+> |**1 EP**|Fundación del Reino de Mitros.|
+> |**28 EP**|Desaparición del _Ultros_.|
+> |**35 EP**|Construcción de la Necrópolis de Telamok.|
+> |**125 EP**|Comienzan las campañas aresianas.|
+> |**330 EP**|Pítor se convierte en rey de Estoria.|
+> |**370 EP**|El Kraken destruye uno de los Colosos gemelos.|
+> |**400 EP**|Concluye la última gran campaña aresiana.|
+> |**468 EP**|Acastus se convierte en rey de Mitros.|
+> |**500 EP**|**La Profecía del Oráculo (época actual).**|
+
+Intrigados por aquellos extraños refugiados, las ninfas y los sátiros les ofrecieron hospitalidad y permitieron que fundaran pequeños asentamientos. Los centauros, sin embargo, no les dieron cuartel, y los cíclopes devoraban hombres enteros. La existencia en Tilea era breve y brutal para los llamados «intrusos» venidos de más allá del mar.
+
+Durante aquella era, los Titanes Gemelos ejercían un poder absoluto como no se había visto desde el principio de los tiempos. Sidón era temido como el Señor de las Tormentas, capaz de desatar huracanes apocalípticos con su mano derecha y terremotos devastadores con la izquierda; su hermana y esposa Luteria gobernaba el reino de los sueños, y se decía que su voz devolvía la vida a los muertos.
+
+Temiendo su completa erradicación, los desesperados colonos erigieron santuarios a Sidón y celebraron festivales en honor a Luteria. Miles de sacrificios fueron dedicados al Señor de las Tormentas y se vertieron libaciones de vino a la Dama de los Sueños en cada comida. Al principio los Gemelos permanecieron indiferentes, pero con el tiempo se acostumbraron a la persistente adoración de los mortales. A cambio de aquella devoción, los Titanes les otorgaron juramentos de protección que los resguardaron de los peores estragos de centauros y cíclopes. Los asentamientos sobrevivieron, aunque siempre a merced de los Gemelos, y así permanecieron durante siglos.
+
+### Llegada de los Señores de los Dragones
+
+Un día fatídico, una hueste de poderosos dragones de bronce llegó a las costas de Tilea, cada uno montado por un gran campeón del Viejo Mundo. Aquellos guerreros legendarios fueron conocidos como los **Señores de los Dragones**, y trajeron consigo un augurio que cambiaría para siempre el destino de la Tierra Perdida.
+
+<div style="display: flex; justify-content: center;">
+
+![Señor de los Dragones cabalgando un dragón de bronce sobre las nubes al atardecer](../resources/cade8208a78e3a5978479954df4677a5.webp)
+
+</div>
+
+A los pocos años de su arribo se fundaron nuevas ciudades y media docena de reinos surgieron a lo largo de los caminos occidentales. Los Señores de los Dragones establecieron dinastías heroicas, y los humildes mortales que antes vivían aterrorizados por los Titanes abandonaron sus templos y alzaron la frente.
+
+Los Señores de los Dragones encarnaban la esperanza de un pueblo asediado. Cada vez que un asentamiento mortal sufría el ataque de centauros o cíclopes errantes, los jinetes de dragón respondían con fuego y bronce. A través de crudos inviernos, veranos abrasadores e implacables asaltos de los pueblos nativos, combatieron sin descanso, y los mortales de Tilea resistieron. Cuando los dragones surcaban el cielo, las multitudes los aclamaban como salvadores con cantos y banquetes. Sus escamas de bronce resplandecían como el fuego al atardecer; recibir la visita de un dragón se consideraba una bendición, y ninguna ciudad fue más bendecida que Mitros.
+
+Sin embargo, los antiguos poderes que gobernaban Tilea ardieron de celos. Sidón y Luteria, hijos inmortales de la Madre Primordial, reunieron vastos ejércitos para arrasar la ciudad. Los Señores de los Dragones respondieron convocando a todos los mortales de Tilea en una ofensiva conjunta contra los pueblos nativos, dando así comienzo a la **Primera Guerra**.
+
+### La Primera Guerra
+
+Los relatos de la Primera Guerra son fragmentarios, transmitidos a través de los siglos en rollos deteriorados y tapices antiguos. Se sabe con certeza que los pueblos nativos fueron empujados al exilio: los centauros se retiraron a las estepas interiores, mientras que los sátiros se refugiaron en la espesura de los bosques. Los Gygans, una antigua civilización de cíclopes, fueron aniquilados, dejando tras de sí las ruinas ciclópeas de sus ciudades caídas.
+
+El precio de la victoria fue terrible: cuando terminó la contienda, el último de los dragones había caído defendiendo la ciudad que tanto amaba. Aunque los Señores de los Dragones son recordados como los grandes héroes de aquella era, sus nobles monturas pasaron a ser veneradas como espíritus guardianes; la sangre de su sacrificio quedó impregnada en las piedras de Mitros, y aún hoy se dice que sus murallas brillan con reflejos de bronce al caer el sol.
+
+No obstante, el mayor prodigio de la guerra fue la aparición de los **Cinco Dioses**. Estas figuras inmortales descendieron del firmamento cuando la batalla parecía perdida para los Señores de los Dragones. Algunos sostienen que fueron manifestaciones del deseo de la propia Tilea por amparar a sus hijos adoptivos: tomaron forma humana, pero sus ojos ardían con el fuego de la divinidad.
+
+Cada uno de estos nuevos dioses manifestó una porción del dominio que antes pertenecía a los Titanes. Pítor, el Señor de la Batalla, asumió el mando de los guerreros de Mitros y, tras encarnizadas batallas, quebró los ejércitos enemigos. Cuando la última lanza atravesó el corazón del Rey Gygan, los Cinco Dioses cayeron en un profundo letargo para recobrar sus fuerzas, y la ciudad pareció al fin a salvo.
+
+Pero Sidón y Luteria juraron venganza. Las montañas temblaron, los mares hirvieron de furia y pesadillas espantosas cayeron sobre las huestes mortales. Tal fue la cólera de los Titanes que amenazó con hundir los cimientos mismos de Tilea. Al final, Mitros, la diosa del amanecer, se sacrificó y ascendió una vez más a los cielos para rescatar a su amada ciudad de la destrucción.
+
+> _«Las hazañas de los nefastos Señores de los Dragones han sido muy exageradas. Estoy seguro de que no tuvieron nada que ver con la invocación de los Cinco Dioses.»_
+>
+> — **Chondrus, sacerdote de Luteria**
+
+### El Juramento de Paz
+
+Habiendo perdido a sus dragones, los Señores de los Dragones hicieron construir una flota de navíos de guerra y se hicieron a la mar. El mayor de aquellos barcos fue el _Ultros_, capitaneado por Estor Arkelander; cuentan las leyendas que navegó hasta las profundidades del Inframundo, donde Luteria reposa sobre su trono de diamantes, mientras que los demás Señores de los Dragones ascendieron a Praxis, la Torre de Sidón, desde donde el Señor de las Tormentas lo vigila todo.
+
+Se entonan innumerables cantares sobre las pruebas que afrontaron en el Mar Olvidado, pero pocos saben qué ocurrió realmente durante su travesía final. Los sacerdotes de Mitros escrutaban el cielo buscando presagios del apocalipsis inminente. En la noche del solsticio de invierno, cuando la perdición de Tilea parecía inevitable, los mares hirvientes se calmaron de súbito y cesaron las pesadillas.
+
+Días después, una nave negra arribó al puerto de Mitros portando los cuerpos de muchos de los Señores de los Dragones. Al timón viajaba Damon, un poderoso taumaturgo que había servido a los héroes durante la Primera Guerra. Mortalmente herido y sin pronunciar palabra, entregó tres reliquias sagradas al Templo de los Cinco antes de desaparecer mar adentro junto con los cadáveres y las armas de sus señores caídos.
+
+Uno de los objetos que Damon entregó era un pergamino en el que estaba inscrito el **Juramento de Paz**. Aquel pacto desató celebraciones en todas las polis: Sidón y Luteria habían jurado no descargar su venganza sobre los mortales de Tilea durante **500 años**, a condición de que se mantuvieran los sacrificios diarios a los Titanes y se conservaran y honraran sus templos.
+
+### El Presente
+
+El Juramento de Paz ha prevalecido durante cinco siglos y, a su amparo, los mortales de Tilea han prosperado. Mitros se convirtió en una gran metrópolis y, custodiada por los Colosos gemelos, se alzó como faro de civilización en los confines de una frontera indómita. Nuevos colonos llegaron desde más allá del Mar Olvidado, multiplicando las poblaciones de humanos, enanos y elfos. Los Señores de los Dragones supervivientes se coronaron reyes y fundaron dinastías para gobernar las nuevas ciudades, mientras la devoción a los Cinco Dioses se extendía por tierras y mares hasta eclipsar casi por completo el culto a Sidón y Luteria.
+
+Los Cinco Dioses amaban a su pueblo y procuraban caminar entre los mortales siempre que podían. Sin embargo, aunque quinientos años parezcan una eternidad, el plazo fijado por el pacto toca a su fin.
+
+### La Profecía del Oráculo
+
+Con el inminente vencimiento del Juramento de Paz, el Oráculo ha proclamado la **Condena de Tilea**: la muerte de los Cinco Dioses, la destrucción del árbol sagrado y la aniquilación total de todos los pueblos mortales.
+
+Los héroes de esta campaña han sido convocados al Templo del Oráculo como última esperanza para desafiar el destino y conjurar esta catástrofe.
+
+## Viajando a Tilea
+
+Los navegantes que se aventuran más allá de los límites cartografiados del mundo conocido acaban topándose con **El Umbral de Tifón**[^1]: una temible barrera de huracanes perpetuos, remolinos abisales y escollos dentados. Los marineros veteranos relatan historias escalofriantes sobre esta región, pues ninguna nave que haya cruzado sus aguas ha regresado jamás.
+
+Quienes se atreven a internarse en el Umbral deben soportar jornadas enteras luchando contra galernas imposibles, sorteando vorágines y esquivando arrecifes traicioneros. La travesía resulta tan extenuante que a menudo toda la tripulación pierde el conocimiento; los supervivientes afortunados despiertan en aguas serenas bajo un cielo despejado, frente a la brillante extensión azul verdosa del **Mar Olvidado**.
+
+Este océano interior abarca cientos de millas y salpica el horizonte con centenares de islas envueltas en poderosas corrientes que arrastran hacia los acantilados a cualquier navío que intente acercarse sin guía. Desde la cubierta, los vigías atentos alcanzan a vislumbrar siluetas inquietantes en las costas: gigantes de porte majestuoso vestidos con ricas túnicas, bestias reptiles colosales y monumentales rostros tallados en la roca viva. Finalmente, los exploradores divisan un imponente coloso de bronce que resplandece en la distancia como un faro eterno, guiando las quillas hacia el puerto de Mitros, la mayor ciudad de Tilea.
+
+Tilea puede situarse más allá de los confines de cualquier mundo de campaña: existe fuera de todos los mapas, su ruta es desconocida incluso para los pilotos más experimentados, y muchos forasteros llegan a sus playas como náufragos arrastrados por las corrientes del destino.
 
 ---
-_Odyssey of the Dragonlords_ combina una historia épica con un mundo estructurado y abierto. A medida que los jugadores completen los principales hitos de la historia, nuevas partes del mundo estarán disponibles para que las exploren. La historia se divide en un prólogo y cinco actos, el último de los cuales es un final épico.
 
-El objetivo de esta aventura es explorar lo que significa ser un héroe en una tierra donde los dioses y los titanes todavía caminan en ella, donde las fuerzas de la civilización sólo están empezando a prevalecer contra los monstruos que acechan en los mares y los bosques. Tus jugadores tomarán el papel de héroes míticos encargados de cumplir una profecía y enfrentarse a los Titanes. Sus decisiones darán forma al futuro y cambiarán para siempre el mundo de Tilea. 
-
-# La historia de Tilea
-
-## Llegada de los Mortales
-
-En los siglos anteriores a la fundación de Mitros, los mortales no tenían dominio sobre las tierras indómitas de Tilea. Cuando los elfos, enanos y humanos llegaron a las costas de Tilea, sus armas les fallaron y su magia dejó de funcionar. Fueron abandonados por sus dioses, obligados a vivir como mendigos entre los feéricos.
-
->**Línea de tiempo de la historia de Tilea**
->
->~2,000 DA El Alzamiento del Imperio Gygan
->
->
->24 DA La llegada de los Señores del Dragón
->
->18 DA Fundación de los primeros reinos de colonos
->
->14 DA La Primera Guerra comienza
->
->12 DA Sidón mata al último dragón
->
->10 DA Los Cinco Dioses aparecen
->
->1 DA Mitros asciende a los cielos
->
->**0 CE** El juramento de paz se realiza
->
->1 CE Fundación del Reino de Mitros
->
->28 CE Desaparición de los Ultros
->
->35 CE La construcción de la Necrópolis
->
->125 CE Comienzan las campañas Aresianas
->
->330 CE Pítor se convierte en rey de Estoria
->
->370 CE El Kraken destruye uno de los Colossi
->
->400 CE La última gran campaña Aresiana termina
->
->468 CE Acastus se convierte en el Rey de Mitros
->
->**500 CE La Profecía del Oráculo (Actualidad)**
-
-Intrigados por estos extraños refugiados, las ninfas y sátiros les ofrecieron hospitalidad, y se fundaron muchos pequeños asentamientos. Los centauros, sin embargo, no les dieron cuartel, y los cíclopes eran conocidos por devorar hombres enteros. La vida en Tilea era corta y brutal para los llamados "intrusos" de tierras extranjeras.
-
-Durante esta época, los Titanes Gemelos tenían grandes poderes, como no se había visto desde el principio de los tiempos. Sidón era venerado como el Señor de las Tormentas. Podía conjurar tormentas apocalípticas con su mano derecha y terremotos catastróficos con la izquierda. Su hermana-esposa Luteria dominaba la tierra de los sueños, y se decía que su voz daba vida a los muertos.
-
-Temiendo la erradicación, los desesperados colonos mortales construyeron santuarios en Sidón y celebraron fiestas en honor a Luteria. Miles de sacrificios fueron dedicados al Señor de las Tormentas, y libaciones de vino fueron vertidas a la Dama de los Sueños en cada comida. Al principio los gemelos no se inmutaron, pero, con el tiempo, se acostumbraron a la persistente adoración de los desafortunados colonos.
-
-A cambio de esta devoción, los Titanes ofrecieron a los mortales juramentos de protección, que los escudaban de los peores estragos de los centauros y los cíclopes. Los asentamientos sobrevivieron, pero siempre estuvieron a merced de los Gemelos. Así permaneció durante muchos cientos de años.
-
-## Llegada de los Señores del Dragón
-
-Un día fatídico, un grupo de poderosos dragones de bronce llegó a las costas de Tilea, cada uno acompañado de un gran campeón del Viejo Mundo. Estos eran los legendarios guerreros conocidos como los Señores del Dragón, y trajeron consigo un augurio que cambiaría para siempre la historia de la Tierra Olvidada.
-
-A los pocos años de su llegada, se fundaron muchas ciudades pequeñas y media docena de pequeños reinos surgieron a lo largo de los caminos del oeste. Los Señores del Dragón fundaron poderosas dinastías. Los humildes mortales que una vez vivieron aterrorizados por los Titanes, ahora abandonaron sus templos y se mantuvieron firmes.
-
-Los Señores del Dragón eran símbolos de esperanza para un pueblo asediado. Siempre que cualquier asentamiento mortal era arrasado por centauros y cíclopes errantes, los Señores del Dragón pagaban a los atacantes con la misma moneda. A través de duros inviernos, veranos abrasadores e implacables asaltos de las razas nativas, los Señores del Dragón lucharon incansablemente, y el pueblo de Tilea fue perseverante.
-
-Cuando se veía a los dragones volar por encima, se les aclamaba como salvadores y se celebraban grandes cantos y fiestas en su honor. Eran radiantes a la vista, sus escamas de bronce brillaban como el fuego. Ser visitado por uno de los dragones era ser bendecido; ningún lugar fue más bendecido que la ciudad de Mitros.
-
-Sin embargo, quizás lo más milagroso de todo fue la aparición de los Cinco Dioses. Estas figuras inmortales Las hazañas de los nefastos Señores del Dragón han sido
-
-Pero los grandes poderes que gobernaban Tilea se pusieron celosos. Sidón y Luteria, los Titanes Gemelos, hijos inmortales de la diosa madre, amasaron grandes ejércitos para erradicar la ciudad. Los Señores del Dragón respondieron reuniendo a todos los mortales de Tilea en un asalto conjunto a las razas nativas, y así comenzó la Primera Guerra.
-
-## La Primera Guerra
-
-Las historias de la Primera Guerra son vagas, ya que se han transmitido a través de los siglos en forma de pergaminos y tapices deteriorados. Lo que se sabe con certeza es que las razas nativas fueron llevadas al exilio. Los centauros se retiraron a las estepas, mientras que los sátiros huyeron a los bosques. Los Gygans, una antigua civilización de cíclopes, fueron aniquilados, dejando atrás las ruinas de sus ciudades caídas.
-
-El precio de la victoria fue alto: cuando la guerra terminó, el último de los dragones había sido asesinado defendiendo la ciudad que más amaban. Aunque los Señores del Dragón son recordados como los grandes héroes de esta época, sus nobles dragones llegaron a ser igualmente venerados como espíritus guardianes. La sangre de su sacrificio está tejida en las piedras de Mitros, y hasta el día de hoy se dice que la ciudad brilla con un bronce radiante al atardecer.
-
-Sin embargo, quizás lo más milagroso de todo fue la aparición de los Cinco Dioses. Estas figuras inmortales descendieron del cielo cuando la batalla se volvió contra los Señores del Dragón. Algunos han afirmado que eran manifestaciones del deseo de Tilea de proteger a sus hijos inmigrantes. Tomaron la forma de hombres y mujeres mortales, pero sus ojos estaban encendidos por el fuego de la divinidad.
-
-Cada uno de estos nuevos dioses manifestó alguna porción del poder que una vez perteneció a los Titanes. Pítor, el Señor de la Batalla, tomó el mando de los centuriones de Mitros y, después de muchas batallas horribles, los ejércitos de las razas nativas se rompieron. Cuando la última lanza fue clavada en el corazón del Rey Gygan, los Cinco Dioses cayeron en un letargo, aparentemente para recuperar su fuerza. La ciudad parecía estar a salvo.
-
-Pero Sidón y Luteria juraron venganza. Las montañas temblaron, los mares hirvieron de rabia y pesadillas escalofriantes descendieron sobre los ejércitos mortales. Tal fue la ira de los Titanes que su venganza amenazó con hundir los mismos cimientos de Tilea.
-
-Al final, Mitros, la diosa del amanecer, se sacrificó y ascendió una vez más a los cielos para rescatar a su amada ciudad de la destrucción.
-
->Las hazañas de los nefastos Señores del Dragón han sido muy exageradas. Estoy seguro de que no tuvieron nada que ver con la invocación de los Cinco Dioses.
->– Chondrus, Sacerdote de Luteria
-
-## El Juramento de Paz
-
-Habiendo perdido sus monturas, los Señores del Dragón encargaron una flota de buques de guerra y se hicieron a la mar. El más grande de estos barcos se llamó el Ultros, capitaneado por un Estor Arkelander. Se dice que navegó hasta las profundidades del inframundo donde Luteria duerme en su trono de diamantes. Se dice que los otros Señores del Dragón ascendieron a Phraxys, la Torre de Sidón, donde el Señor de las Tormentas lo vigila todo.
-
-Se entonan muchas canciones sobre los desafíos y problemas de los Señores del Dragón, pero pocas pueden decir lo que realmente ocurrió durante su viaje final a los peligros del Mar Olvidado. Los sacerdotes de Mitros buscaban señales del inminente apocalipsis. En la noche del solsticio de invierno, cuando la perdición de Tilea parecía cercana, los mares hirvientes se calmaron repentinamente y las pesadillas terminaron.
-
-Algunos días después, un barco negro entró en el puerto de Mitros, llevando los cuerpos de muchos de los Señores del Dragón. El barco estaba capitaneado por Damon, un poderoso mago que había servido a los Señores del Dragón durante la primera guerra. Estaba mortalmente herido, pero no dijo ni una sola palabra. Entregó tres objetos preciosos al Templo de los Cinco y luego desapareció en su barco, junto con los cuerpos y brazos de sus señores caídos.
-
-Uno de los artículos que Damon llevaba era un pergamino, en el que estaba escrito el Juramento de Paz. Este juramento fue motivo de gran celebración. Sidón y Luteria habían jurado no vengarse de los mortales de Tilea durante 500 años, siempre que se reanudaran los sacrificios diarios a los Titanes, y que sus templos fueran conservados y honrados.
-
-## El Presente
-
-El juramento de paz ha prevalecido durante 500 años y, a lo largo de esta época, los mortales de Tilea han florecido. La ciudad de Mitros se convirtió en una gran metrópolis, y protegida por el gemelo Colossi, fue el faro de la civilización a las orillas de una oscura frontera. Más colonos vinieron de más allá del Mar Olvidado, y las filas de humanos, enanos y elfos crecieron. Los Señores del Dragón que quedaban se convirtieron en reyes y establecieron dinastías para gobernar las nuevas ciudades que se fundaron a lo largo de la región. A medida que se extendió la adoración de los Cinco, también creció su poder sobre la tierra y los océanos, hasta que cada pueblo se jactó de tener santuarios a Volkán y Pítor, y el dominio de Sidón y Luteria fue casi olvidado.
-
-Los Cinco Dioses amaban a su pueblo y se aseguraron de caminar entre ellos siempre que podían.
-
-Aunque cinco siglos pueden parecer una eternidad, se acerca el momento en que este período de paz debe llegar a su fin.
-
-## La Profecía del Oráculo
-
-Con el inminente fin del Juramento de Paz, el Oráculo ha profetizado la Condena de Tilea: la muerte de los dioses, la destrucción del árbol sagrado y la aniquilación total de todas las razas mortales.
-
-Los jugadores de esta campaña asumirán el papel de un grupo de héroes que han sido convocados al Templo del Oráculo en un intento de evitar esta catástrofe.
-
-# Viajando a Tilea
-
-Los aventureros que exploren los océanos del mundo hasta sus límites más lejanos acabarán descubriendo **El Umbral de Tifón**[^1]: una aterradora región de huracanes, remolinos y rocas dentadas. Los marineros borrachos a menudo se jactan de encuentros que desafían a la muerte dentro del Umbral, pero ninguno de los que ha navegado por sus aguas ha regresado jamás.
-
-Los aventureros que se enfrentan al Umbral deben pasar días luchando contra las tormentas, bordeando remolinos y navegando a través de cardúmenes traicioneros. La travesía es tan intensa que la tripulación puede quedar inconsciente. Los aventureros afortunados se despertarán en aguas más tranquilas, bajo un cielo sin nubes – una brillante extensión verde conocida como el Mar Olvidado.
-
-El Mar Olvidado se extiende por cientos de millas en todas las direcciones y cuenta con cientos de islas. Las poderosas corrientes oceánicas impiden que los barcos se acerquen a estas islas. Cualquier intento de hacerlo hará que un barco pierda el control y se estrelle contra una costa rocosa.
-
-Los marineros atentos pueden vislumbrar cosas extrañas en las islas: humanos imposiblemente altos con ropas finas, monstruosas bestias reptiles y grandes tallas de piedra con forma de rostros humanos. Los intrépidos exploradores finalmente podrán ver un imponente coloso de bronce que brilla en el horizonte. Este faro sirve para guiar a los barcos al puerto de Mitros, la ciudad más grande de Tilea.
-
-Tilea se puede encontrar en casi cualquier escenario de aventura. Existe más allá de los límites de todos los mapas, y su ubicación es desconocida incluso para los viajeros más experimentados. Los marineros a menudo naufragan aquí desde otros mundos.
-
----
-[^1]: Puede aparecer como Maelstrom, por ser el término original
+[^1]: En los textos originales aparece denominado como _Maelstrom_.

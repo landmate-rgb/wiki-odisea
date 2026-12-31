@@ -5,6 +5,12 @@ sidebar:
   order: 8
 ---
 
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Infografía ilustrada de transporte y embarcaciones de Tilea en la Era del Bronce](../resources/5c1734ba0c659defe55659899f6b78cf.webp)
+
+</figure>
+
 Los carros y las embarcaciones permiten transportar personas, mercancías y suministros a distancias que resultarían difíciles de cubrir a pie o a lomos de un animal. En Tilea, los caminos terrestres son irregulares y el transporte por mar tiene una importancia fundamental para el comercio, los viajes y la guerra.
 
 Los precios indicados corresponden al vehículo o la embarcación, sin incluir animales de tiro, tripulación, pasajeros ni mercancías, salvo que se indique lo contrario.

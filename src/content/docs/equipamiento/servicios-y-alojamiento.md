@@ -5,7 +5,15 @@ sidebar:
   order: 10
 ---
 
-Los viajeros pueden alojarse en casas particulares bajo las leyes sagradas de hospitalidad (_xenia_), alquilar una vivienda o recurrir a las posadas y hospederías (_katagogia_) de las ciudades más importantes. Fuera de los principales núcleos urbanos, la hospitalidad de familias y santuarios suele ser la opción más habitual.
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Infografía ilustrada de servicios y alojamiento de Tilea en la Era del Bronce](../resources/aa09aaf7956c967ceac79995af2f44a4.webp)
+
+</figure>
+
+Viajar por Tilea exige planificar cada etapa con cuidado, pues los caminos interiores son escabrosos y las costas están salpicadas de calas solitarias donde no abundan las posadas. En las aldeas rurales, santuarios y fincas apartadas, la acogida de los viajeros se rige por las leyes sagradas de la hospitalidad (_xenia_): ofrecer techo, pan, vino y agua para lavarse al forastero es un deber religioso custodiado por los dioses, que crea un vínculo de respeto mutuo entre anfitrión y huésped.
+
+Sin embargo, en los grandes puertos y centros comerciales como **Mitros**, **Aresia** o **Estoria**, la afluencia constante de mercaderes, marineros, peregrinos y mercenarios hace imposible depender únicamente de la hospitalidad privada. Allí prosperan las hospederías (_katagogia_), tabernas y casas de alquiler donde el alojamiento, la manutención y toda clase de oficios especializados se pagan en dracmas y óbolos. Para una compañía de aventureros que regresa exhausta de una expedición, asegurar una buena estancia y contratar guías, médicos o artesanos resulta tan decisivo como el filo de sus armas.
 
 ## Alojamiento
 

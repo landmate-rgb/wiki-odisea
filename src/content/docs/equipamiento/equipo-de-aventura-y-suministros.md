@@ -5,6 +5,12 @@ sidebar:
   order: 4
 ---
 
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Infografía ilustrada de equipo de viaje y suministros de Tilea](../resources/b41ba57fab997232e086f0566a949a6e.webp)
+
+</figure>
+
 Los viajeros, mercenarios y exploradores necesitan transportar provisiones y herramientas para sobrevivir lejos de los asentamientos. Buena parte de este equipo está fabricado con cuero, madera, lino, cáñamo y cerámica. Los objetos de mejor calidad suelen ser productos artesanales y pueden variar considerablemente de precio.
 
 ## Equipo de viaje
@@ -30,7 +36,7 @@ Los viajeros, mercenarios y exploradores necesitan transportar provisiones y her
 |Raciones secas|1 día|1 dr 2 ob|
 |Raciones secas|1 semana (7 días)|8 dr|
 
-Las raciones secas consisten en alimentos preparados para conservarse durante los viajes, como pan endurecido (*paximadi*), legumbres, aceitunas, queso curado e higos secos que resisten el transporte. No requieren preparación compleja y permiten alimentarse lejos de poblaciones y mercados.
+Las raciones secas consisten en alimentos preparados para conservarse durante los viajes, como pan endurecido (_paximadi_), legumbres, aceitunas, queso curado e higos secos que resisten el transporte. No requieren preparación compleja y permiten alimentarse lejos de poblaciones y mercados.
 
 ## Herramientas, focos y equipo especializado
 

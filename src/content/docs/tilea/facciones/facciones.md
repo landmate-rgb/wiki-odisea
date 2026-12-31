@@ -1,43 +1,59 @@
 ---
-title: "Facciones de Thylea"
+title: "Facciones de Tilea"
+updated: 2026-12-31T19:26:00
 sidebar:
   order: 1.0
 ---
 
-En las tierras de Tilea, ningún héroe forja su leyenda en solitario. Desde las acrópolis de mármol de las grandes polis hasta los lindes indómitos de La Gran Hylea, diversas órdenes, reinos y cultos ancestrales pugnan por moldear el destino del mundo. Mientras el frágil Juramento de Paz se resquebraja y la sombra de los Titanes vuelve a alzarse sobre los mortales, estas facciones tejen sus propias alianzas y rivalidades; ganarse su favor puede otorgar la fuerza necesaria para desafiar al destino, pero despertar su ira conlleva una ruina tan implacable como la cólera divina.
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Diálogo entre un magistrado griego y un comandante con coraza de bronce frente al mar](../../resources/65feeba8855817ec27b7e9a557fe1673.webp)
+
+</figure>
+
+En las tierras de Tilea, ningún héroe forja su leyenda en solitario. Desde las acrópolis de mármol de las grandes polis hasta los lindes indómitos de **La Gran Hylea**, diversas órdenes, reinos y cultos ancestrales pugnan por moldear el destino del mundo. Mientras el frágil Juramento de Paz se resquebraja y la sombra de los Titanes vuelve a alzarse sobre los mortales, estas facciones tejen sus propias alianzas y rivalidades; ganarse su favor puede otorgar la fuerza necesaria para desafiar al destino, pero despertar su ira conlleva una ruina tan implacable como la cólera divina.
 
 ## El Templo de los Cinco
-El Templo de los Cinco fue uno de los primeros edificios construidos en la ciudad de Mitros y es el edificio cívico más antiguo de allí. Los representantes elegidos de los distritos de Mitros y sus pueblos periféricos forman un consejo que se reúne en el templo cada luna nueva. Sin embargo, la Orden de Sidón cada vez tiene más influencia sobre el régimen de normas cívicas, creen que el Templo de los Cinco debe ser destruido para apaciguar a los Titanes. El Rey Acastus no ha tomado partido en este conflicto, pero la paz se está volviendo frágil.
+
+El **Templo de los Cinco** fue uno de los primeros edificios levantados en Mitros y constituye la institución cívica más antigua de la ciudad. Los representantes elegidos de los distritos de Mitros y sus aldeas periféricas forman un consejo que se reúne en el templo cada luna nueva. Sin embargo, la Orden de Sidón ejerce una influencia cada vez mayor sobre los asuntos cívicos y sostiene que el Templo de los Cinco debe ser derribado para apaciguar a los Titanes. El rey Acastus aún no ha tomado partido abierto en esta disputa, pero la paz en la urbe se vuelve cada vez más frágil.
 
 ## Centuriones de Mitros
-La ciudad de Mitros recluta un ejército común de centuriones para hacer cumplir la ley de la región. Los centuriones tienen una historia que se remonta a la Primera Guerra, cuando siguieron a Pítor en la batalla contra los centauros y los gygans. Aunque los centuriones honran a Mitros en los festivales religiosos, casi todos los soldados rezan abiertamente a Pítor, el dios de la batalla. El centurión de mayor rango es el Rey Acastus, quien comanda el ejército y sirve como árbitro final de la justicia de la ciudad.
 
-## La Academia en Mitros
-La Academia se formó hace siglos y es el centro de aprendizaje en Tilea. El gran mago Damon fue uno de sus fundadores, pero no era sólo una institución para el aprendizaje mágico. También era un lugar para la filosofía y otras actividades intelectuales. Ahora consiste en un conjunto de universidades dedicadas a las diferentes escuelas de magia (adivinación, evocación, etc.) y a salvaguardar la tradición de Tilea. Un lugar donde se fomentan los intereses de Tilea en el teatro, la canción y otras artes.
+La ciudad de Mitros recluta un ejército permanente de **centuriones** para hacer cumplir la ley en toda la región. Su historia se remonta a la Primera Guerra, cuando marcharon bajo el estandarte de Pítor contra los centauros y los giganes. Aunque honran a Mitros en los festivales públicos, casi todos los soldados rezan abiertamente a Pítor, el dios de la batalla. El centurión de mayor rango es el propio rey Acastus, que comanda las tropas y actúa como árbitro supremo de la justicia ciudadana.
+
+## La Academia de Mitros
+
+Fundada hace siglos por el gran taumaturgo Damon, **La Academia** es el principal centro de saber de Tilea. Concebida desde sus orígenes no solo para el estudio de la magia, sino también para la filosofía y las artes, está formada por un conjunto de escuelas dedicadas a las distintas tradiciones arcanas (adivinación, evocación, geometría sagrada) y a la preservación de las crónicas del continente, fomentando además la tragedia teatral, la poesía y la música.
 
 ## El Templo del Oráculo
-El Oráculo es una famosa ninfa del agua que habita en las aguas termales debajo de un templo al sur de Estoria. Tiene el don de la profecía y su adivinación es escuchada por dioses y reyes por igual. A pesar de su herencia como hija de Sidón, siempre ha tenido un cariño especial por los mortales de Tilea y es atendida por muchos sacerdotes fieles.
 
-## Los Druidas de La Gran Hylea
-En lo profundo de **La Gran Hylea**[^1]  hay una arboleda de druidas rodeada de piedras monolíticas. Los druidas de la foresta son hombres y mujeres vestidos de blanco que llevan laureles y empuñan bastones de roble. Adoran a la diosa madre Tilea, y creen que la gente de Mitros nunca debería haberse establecido en **Mesogea**[^2]. Realizan un sacrificio ritual diario a Tilea, esperando expiar los pecados de las razas mortales.
+El **Oráculo** es una célebre ninfa de las aguas que habita las fuentes termales situadas bajo un antiguo santuario al sur de Estoria. Dotada con el don de la profecía, sus vaticinios son escuchados con reverencia por reyes y dioses por igual. A pesar de ser hija del titán Sidón, siempre ha sentido un profundo afecto por los mortales de Tilea y cuenta con un séquito de sacerdotes devotos que custodian su templo.
+
+## Los Druidas (_Alsófilakes_) de La Gran Hylea
+
+En lo más profundo de **La Gran Hylea**[^1] se alza una arboleda sagrada rodeada de menhires ciclópeos. Los alsófilakes de la foresta son hombres y mujeres vestidos con túnicas blancas, coronados de laurel y armados con báculos de roble que veneran a la Madre Primordial Tilea. Convencidos de que los colonos de Mitros jamás debieron asentarse en **Mesogea**[^2], realizan un sacrificio ritual diario a la tierra con la esperanza de expiar las faltas de los pueblos mortales.
 
 ## La Orden de Sidón
-La Orden de Sidón son fanáticos que veneran al titán del océano Sidón por encima de todos los demás dioses. Vigilan las señales de los cielos, especialmente los rayos, y sus sacerdotes comunican la voluntad del dios del océano al consejo de Mitros. Las filas de la orden están llenas de paladines con armaduras pesadas que llevan capas cerúleas y cierres dorados, pero acogen a verdaderos creyentes de cualquier origen guerrero. La Orden sólo desea hacer cumplir la voluntad de Sidón. Se conoce que han destruido los santuarios de los Cinco.
+
+Los miembros de la **Orden de Sidón** son fanáticos que veneran al titán del océano por encima de cualquier otra potencia divina. Escrutan las señales del cielo —especialmente los relámpagos— y sus sacerdotes transmiten los designios del Señor de las Tormentas al consejo de Mitros. Sus filas están nutridas por guerreros y paladines con armaduras pesadas de bronce, capas azul cerúleo y broches dorados, aunque acogen a cualquier combatiente devoto dispuesto a imponer la voluntad de Sidón y a derribar los altares de los Cinco Dioses.
 
 ## El Culto de la Serpiente
-Este gremio de ladrones opera en las sombras de Mitros. Tienen su sede en lo más profundo de los acueductos. Los cultistas han estado recientemente irrumpiendo en los hogares de ciudadanos ricos, robando todo lo de valor, y dejando a familias enteras petrificadas. La líder del culto es alguien que se llama a sí misma la Dama de las Monedas.
 
-## La Tribu Perdida de los Gygans
-Los gygans eran el pueblo favorito de Sidón, seis gigantes armados con un solo ojo. Una vez fue la mayor civilización de Tilea, pero el Imperio Gygan cayó durante la Primera Guerra. Las ruinas de este imperio se pueden encontrar en incontables islas a lo largo del Golfo de Cerúlea. Los pocos gygans sobrevivientes se mantienen a sí mismos, aunque aprovechan cualquier oportunidad para vengarse de las odiadas razas de colonos.
+Este gremio de ladrones y asesinos opera desde las sombras de Mitros, ocultando su guarida en lo más profundo de los antiguos acueductos subterráneos. En los últimos tiempos, sus agentes han asaltado las mansiones de ciudadanos acaudalados, saqueando sus arcas y dejando a familias enteras convertidas en piedra. Su misteriosa líder se hace llamar la **Dama de las Monedas**.
+
+## La Tribu Perdida de los Giganes
+
+Los **giganes** fueron el pueblo predilecto de Sidón: gigantes colosales de seis brazos y un solo ojo. Antaño levantaron la mayor civilización de Tilea, pero el Imperio Gygan sucumbió durante la Primera Guerra, dejando ruinas monumentales dispersas por innumerables islas del **Golfo Cerúleo**. Los escasos supervivientes viven aislados en enclaves remotos, aguardando cualquier ocasión para vengarse de los odiados pueblos de colonos.
 
 ## Centauros de las Estepas
-Los centauros de las estepas son un pueblo nómada dividido en docenas de tribus guerreras. Se mueven por las colinas en atronadoras estampidas, cazando, buscando comida y asaltando los campamentos de otros pueblos. Los centauros se rigen por un estricto código de honor. Los hijos de los guerreros muertos en batalla son adoptados y criados como parte de la tribu conquistadora. Durante los tiempos de tregua, las tribus de centauros establecen campamentos a lo largo de los ríos de la estepa, beben miel bajo las estrellas y cantan cuentos de la antigua Tilea.
 
-## Los Delirantes
-Los delirantes son unas criaturas feéricas que adoran a Luteria. En los bordes de Mesogea[^3], al oeste de Atrokos, hay un sistema de cuevas donde se dice que viven. A veces viajan por los caminos disfrazadas de doncellas en apuros, atrayendo a los viajeros de vuelta a la guarida para ser despedazados y devorados en los rituales a la diosa del jolgorio. Los delirantes son las madres de los Caprinos, que nacen de la unión de un sátiro y una ménade.
+Los **centauros de las estepas** son un pueblo nómada dividido en docenas de tribus guerreras que recorren las colinas en atronadoras estampidas cazando, recolectando y asaltando campamentos rivales. Se rigen por un severo código de honor: los hijos de los guerreros caídos en combate son adoptados y criados como miembros de pleno derecho por la tribu vencedora. En tiempos de tregua, levantan campamentos junto a los ríos de la estepa, beben hidromiel bajo las estrellas y entonan cantares sobre la antigua Tilea.
 
-----
+## Las Ménades
 
-[^1]: La Gran Hylea o "bosque" o "materia primordial" puede aparecer como Oldwood, por ser el término original
- 
-[^3]: Mesogea (literalmente "tierra de en medio" o "interior") puede aparecer como Heartlands, por ser el término original
+Las **ménades** son criaturas feéricas salvajes consagradas a Luteria que habitan un laberinto de cavernas en los confines de Mesogea, al oeste de Atrokos. A menudo vagan por los caminos disfrazadas de doncellas en apuros para atraer a los viajeros incautos hasta sus guaridas, donde son despedazados y devorados durante los sangrientos festines en honor a la dama del jolgorio. De la unión entre un sátiro y una ménade nacen los caprinos.
+
+---
+
+[^1]: **La Gran Hylea** («el bosque» o «la materia primordial») puede aparecer como *Oldwood* en los materiales originales.
+[^2]: **Mesogea** (literalmente «tierra de en medio» o «interior») puede aparecer como *Heartlands* en los materiales originales.

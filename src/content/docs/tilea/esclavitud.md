@@ -1,8 +1,8 @@
 ---
 title: "Esclavitud"
-updated: 2026-12-28T01:29:00
+updated: 2026-12-31T19:21:00
 created: 2023-10-03T21:21:13
-sidebar: 
+sidebar:
   order: 6
 ---
 
@@ -14,14 +14,20 @@ En caso de conflicto bélico, los prisioneros son reducidos a la esclavitud para
 
 La esclavitud **no es hereditaria**: si un esclavo contrae matrimonio o tiene descendencia, su pareja y sus hijos son considerados personas libres. La condición diaria varía enormemente según su destino: mientras un esclavo minero soporta condiciones brutales, un esclavo urbano goza a menudo de relativa autonomía, pudiendo vivir y trabajar por cuenta propia a cambio de entregar una renta periódica a su amo.
 
-![image1](../resources/677bfac1add34580acbf38c96c6563ef.webp)
+<div style="display: flex; justify-content: center;">
+
+![Subasta en una plaza griega frente al mar](../resources/8fba07bd1bd3bad7c702dc7a072239b6.webp)
+
+</div>
 
 ## Juramento de servicio
-Es muy habitual que los compradores exijan al esclavo formalizar un **juramento de servicio**, aunque la ley prohíbe imponer obligaciones que excedan lo estipulado en las condiciones de venta. Entre personas de alta alcurnia, los acreedores suelen aceptar un juramento de servicio temporal en lugar de formalizar la esclavitud plena.
+
+Es muy habitual que los compradores exijan al esclavo formalizar un [juramento de servicio](../las-leyes-de-thylea/#juramento-de-servicio), aunque la ley prohíbe imponer obligaciones que excedan lo estipulado en las condiciones de venta. Entre personas de alta alcurnia, los acreedores suelen aceptar un juramento de servicio temporal en lugar de formalizar la esclavitud plena.
 
 Cuando la servidumbre deriva de una sentencia judicial o de un conflicto armado, debe contar siempre con la autorización expresa del magistrado encargado de los esclavos.
 
 ## Abolición y emancipación
+
 Aunque la esclavitud como compensación de deudas o pena judicial está ampliamente aceptada en Tilea, existe un movimiento constante que aboga por su abolición. Conscientes del profundo impacto económico y social que tendría su supresión inmediata, la mayoría de sus partidarios centran sus esfuerzos en humanizar el sistema y castigar los abusos de los amos.
 
 Existen tres vías principales para alcanzar la emancipación:
@@ -31,22 +37,27 @@ Existen tres vías principales para alcanzar la emancipación:
 - **Mérito o gracia.** Por realizar actos extraordinarios de valor, cumplir una misión encomiable o recibir la manumisión voluntaria de su amo.
 
 ## Industria
+
 La agricultura —pilar fundamental de la economía de Tilea— concentra la mayor parte del trabajo esclavo. Cuando una finca supera la capacidad de trabajo de una sola familia, los propietarios recurren a la adquisición de uno o varios esclavos. También se emplean en talleres artesanales (como herrerías, fábricas de escudos o cererías) en cuanto la producción excede el ámbito familiar.
 
 En las minas y canteras la situación es mucho más dura: allí son enviados los esclavos propiedad de las ciudades que no encuentran comprador o que se resisten a obedecer, y su liberación requiere siempre la aprobación directa de un magistrado.
 
 ## Domésticos
+
 En los hogares acomodados, el criado acompaña a su amo en sus viajes y lo asiste en sus negocios, actuando además como escudero del hoplita en tiempos de guerra. La esclava doméstica se encarga del mantenimiento de la casa, la elaboración del pan y el hilado de tejidos; solo las familias más humildes carecen de servicio doméstico.
 
 Un caso particular es la servidumbre sexual, reservada habitualmente a ciudadanos muy acaudalados o a determinados burdeles. Algunos templos mantienen también esclavos consagrados a la prostitución sagrada, cobrando una tasa simbólica por servicio (alrededor de **2 dracmas**).
 
 ## Venta y coste de un esclavo
+
 Toda compraventa o transferencia de un esclavo está sujeta a la supervisión de un magistrado. Aunque lo habitual es acudir al mercado público de la polis, se permiten transacciones privadas siempre que se inscriban ante el magistrado correspondiente para registrar al nuevo propietario y el tiempo restante de servidumbre.
 
-Un esclavo doméstico adquirido en el mercado libre suele costar entre **200 y 250 dracmas** (20–250 pp), según su edad, salud, oficio y habilidades; los artesanos especializados, escribas o gladiadores excepcionales pueden alcanzar precios aún mayores. Muchos amos conceden un pequeño estipendio personal (_peculio_) a los criados que tienen en mayor estima para que dispongan de él libremente.
+El precio de un esclavo en el mercado oscila generalmente entre **20 y 500 dracmas** (`2 a 50 es`), según su edad, salud, oficio y habilidades: los trabajadores sin cualificar o con deudas menores rondan las **20–100 dr**, un esclavo doméstico experimentado cuesta habitualmente entre **200 y 250 dr**, y los artesanos especializados, escribas o gladiadores excepcionales pueden superar las **500 dr**. Muchos amos conceden un pequeño estipendio personal (_peculio_) a los criados que tienen en mayor estima para que dispongan de él libremente.
 
 ## Mitros
+
 En **Mitros** existe una situación singular respecto a los **minotauros**, muy codiciados como combatientes en la arena. Cuando los **Señores de los Dragones** establecieron el código legal de la ciudad, prohibieron la esclavitud de minotauros al considerarla una práctica meramente discriminatoria. Sin embargo, mercaderes sin escrúpulos hallaron un resquicio legal: la **Orden de Sidón** expide cartas de derechos que permiten a los traficantes comerciar con _juramentos de servicio_ firmados por minotauros. La **Reina Valus** lucha por erradicar esta práctica, pues vulnera el espíritu de las leyes de los Señores de los Dragones y erosiona su autoridad en la polis.
 
 ## Temis
+
 En la sociedad amazona de **Temis**, todo aquel que no sea una amazona es considerado esclavo. Por ello, los esclavos de Temis son casi exclusivamente varones, cuya condición se transmite de forma hereditaria. Excepcionalmente puede haber mujeres reducidas a servidumbre como compensación por daños graves o deudas impagadas, ya que para el resto de los delitos las amazonas aplican la pena del destierro.

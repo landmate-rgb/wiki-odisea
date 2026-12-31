@@ -5,7 +5,15 @@ sidebar:
   order: 9
 ---
 
-Los mercados de Tilea ofrecen productos artesanales, materias primas y mercancías procedentes de regiones lejanas. La disponibilidad y el precio pueden variar según la ciudad, la estación y las rutas comerciales.
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Infografía ilustrada de mercancías y bienes de Tilea](../resources/8665adb15b219a30704ee3613d39d4f8.webp)
+
+</figure>
+
+Los mercados y puertos de Tilea —desde los muelles bulliciosos de **Mitros** y **Aresia** hasta las plazas interiores de **Estoria**— son puntos de encuentro donde convergen artesanos locales, caravanas terrestres y mercaderes que desafían las corrientes del **Golfo Cerúleo**. En una economía de la Edad de Bronce, donde las rutas marítimas dependen de los vientos estacionales y del humor de **Sidón**, el valor de una mercancía no depende solo de su utilidad, sino también de lo lejos que haya viajado y de los peligros sorteados para llevarla a puerto.
+
+Mientras que las aldeas rurales siguen recurriendo al intercambio directo de grano, aceite y ganado, en las grandes polis circulan lingotes de metal estandarizados, ánforas selladas y bienes exóticos reservados a templos, talleres especializados y familias nobles. La disponibilidad y el precio de estos artículos fluctúan según la estación, las tensiones entre ciudades y la seguridad de las rutas comerciales, ofreciendo a los aventureros tanto suministros singulares para sus expediciones como oportunidades de lucro o trueque en tierras lejanas (consulta [Moneda, comercio y regateo](../moneda-comercio-y-regateo/) para las equivalencias monetarias y las reglas de negociación).
 
 ## Mercancías especiales
 

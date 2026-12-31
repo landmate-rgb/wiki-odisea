@@ -5,9 +5,9 @@ sidebar:
   order: 11
 ---
 
-En Tilea, los tesoros no suelen consistir únicamente en monedas. Joyas, objetos de metal precioso, cerámicas decoradas, armas, armaduras, obras artesanales y mercancías exóticas pueden tener tanto o más valor que un cofre lleno de dinero.
+En la Edad de Bronce mítica de Tilea, la verdadera riqueza rara vez se mide únicamente por el peso de las monedas acuñadas. Los grandes botines y herencias ancestrales toman la forma de joyas labradas, vajillas rituales de oro y plata, ánforas pintadas por maestros ceramistas, armas de acero antiguo y cargamentos exóticos traídos desde los confines del Mar Olvidado. Para un héroe de Tilea, portar un yelmo ornamentado o una copa ganada en justa lid no es solo una reserva de valor, sino un símbolo tangible de su prestigio y de su _kleos_.
 
-Los tesoros pueden proceder de tumbas antiguas, santuarios, palacios, naufragios, ciudades abandonadas o botines de guerra. Su valor depende de los materiales, la calidad de fabricación, su conservación y, en ocasiones, de su historia o procedencia.
+Estos hallazgos descansan en las cámaras selladas de las necrópolis, en los santuarios olvidados de la Era de los Titanes, en las bodegas de naves hundidas tras las tormentas de Sidón o en las arcas de caudillos y monstruos derrotados. Su tasación exige tanto ojo mercantil como conocimiento histórico, pues una pieza vinculada a los Señores de los Dragones o a los Cinco Dioses puede alcanzar un valor incalculable entre coleccionistas, reyes y sacerdotes, mucho más allá del peso bruto de su metal.
 
 ## Tipos de tesoros
 

@@ -5,6 +5,12 @@ sidebar:
   order: 7
 ---
 
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Infografía ilustrada de animales, monturas y arneses de Tilea en la Era del Bronce](../resources/98269641c802a83920404071da550da1.webp)
+
+</figure>
+
 Los animales cumplen numerosas funciones en Tilea: proporcionan alimento y materias primas, ayudan en las labores agrícolas, transportan mercancías y sirven como monturas o animales de guerra. Los caballos son símbolo de prestigio aristocrático y riqueza, mientras que asnos, mulas y bueyes resultan indispensables para el transporte y el trabajo cotidiano.
 
 Los precios indicados corresponden a animales domésticos o criados para su uso habitual. La calidad, el adiestramiento, la edad y el estado de salud pueden modificar considerablemente su valor.
