@@ -5,13 +5,13 @@ sidebar:
   order: 3.0
 ---
 
+## La Leyenda de la Creación
+
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
 ![Árbol sagrado gigante sobre un islote rocoso iluminado por un rayo de luz divina en el mar](../resources/b0cb83f5ab256e3c234248d996c48054.webp)
 
 </figure>
-
-## La Leyenda de la Creación
 
 Tilea perteneció a los Viejos Dioses, antiguos incluso cuando el mundo era joven. Gentil y generosa, nació en una era de guerra y caos entre los de su estirpe; negándose a tomar partido en sus disputas, vivió toda su existencia en silencio contemplativo, sin pronunciar una sola palabra.
 

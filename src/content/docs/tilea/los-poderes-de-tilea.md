@@ -6,12 +6,6 @@ sidebar:
   order: 2.0
 ---
 
-<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
-
-![Panteón dorado de los Cinco Dioses de Tilea sobre una escalinata de mármol](../resources/d69d379f8c56823ff3619e2c69d48048.webp)
-
-</figure>
-
 ## Los Antiguos Titanes
 
 Los Titanes son las fuerzas divinas originarias de Tilea y han existido desde el principio de los tiempos.
@@ -37,6 +31,12 @@ Luteria adopta la apariencia de una mujer hermosa de ojos negros como el abismo 
 Aunque su culto es minoritario entre los colonos, se la honra con numerosos festivales por exigencia de Sidón: cada vez que se sirve vino en Tilea, debe verterse una libación en honor a Luteria para evitar un castigo inmediato.
 
 ## Los Cinco Dioses
+
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Panteón dorado de los Cinco Dioses de Tilea sobre una escalinata de mármol](../resources/d69d379f8c56823ff3619e2c69d48048.webp)
+
+</figure>
 
 Los **Cinco Dioses** son las deidades protectoras de los mortales. A diferencia de Mitros, no moran en los cielos, sino que caminan entre su pueblo con rostro familiar, gobiernan ciudades, contraen matrimonio con mortales y engendran linajes semidivinos. Durante la Primera Guerra acudieron en auxilio de los **Señores de los Dragones** y derrotaron a Sidón y Luteria, amparando desde entonces a las ciudades frente a la tiranía titánica.
 
