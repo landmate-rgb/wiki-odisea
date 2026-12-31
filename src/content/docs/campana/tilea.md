@@ -1,20 +1,32 @@
 ---
-title: "Thylea"
-updated: 2025-03-02T11:41:24
+title: "Tilea"
+updated: 2026-12-31T12:51:00
 created: 2024-09-20T18:45:44
-sidebar: 
-  order: 1.0
+sidebar:
+  order: 1
 ---
 
-Tilea se encuentra en una gran extensión de océano, mucho más allá de las fronteras del mundo conocido. Es una tierra de gran belleza y antiguo esplendor, intacta y no contaminada por la civilización desde los albores del tiempo.
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-A Tilea a veces se le llama "la Tierra Perdida". Tiene una gran masa continental central que se estrecha en penínsulas rodeadas por cientos de islas. Más allá de eso, en todos los lados una clara extensión de océano llamada el Mar Olvidado se extiende hasta donde abarca la vista durante días y días de travesía.
+![Dos figuras observando un templo clásico y una ciudad costera griega desde una colina verde](../resources/3eb358a59faaebc3fb45607f4b091a95.webp)
 
-Extensas ruinas, lagunas resplandecientes y estatuas inmensas salpican el paisaje de Tilea. Grandes bestias deambulan por sus llanuras, y criaturas extrañas rondan por sus bosques. Las tribus de centauros luchan por el control de las estepas, y los reptiles salvajes luchan en sus islas. Aunque Tilea es una tierra con una larga historia, la mayor parte de ella se ha perdido con el paso de los años.
+</figure>
 
-En el corazón del archipiélago, la Diosa Madre, en forma de un árbol colosal, vela por su creación. También se llama Tilea, y su verdadero nombre se ha perdido en el tiempo. Sus hijos son Sidón y Luteria, los Titanes Gemelos, que habitan en los confines del océano. Son los amos de todo lo que existe bajo la infinita extensión del cielo.
+Tilea se extiende en medio de una vasta inmensidad oceánica, mucho más allá de las fronteras del mundo conocido. Es una tierra de belleza indómita y esplendor antiguo, apenas rozada por las primeras ciudades-estado de los mortales tras siglos de aislamiento.
+
+A Tilea se la conoce en los relatos antiguos como _«la Tierra Perdida»_. Posee una gran masa continental central que se estrecha en penínsulas escarpadas y está rodeada por cientos de islas bañadas por el **Golfo Cerúleo**. Más allá de sus costas, en todas direcciones, la extensión infinita del **Mar Olvidado** se pierde en el horizonte durante semanas de travesía.
+
+Ruinas ciclópeas, lagunas resplandecientes y estatuas colosales de edades anteriores salpican el paisaje de Tilea. Bestias míticas vagan por sus llanuras, ninfas y sátiros custodian sus bosques ancestrales, los clanes de centauros disputan el control de las estepas y los hombres lagarto acechan entre las islas meridionales. Aunque Tilea posee una historia milenaria, la mayor parte de sus crónicas se ha perdido con el paso de las eras.
+
+En el corazón de La Gran Hylea, la Madre Primordial vela por su creación bajo la forma de un árbol colosal cuyo nombre verdadero se perdió en el tiempo, por lo que los mortales la llaman también **Tilea**. Sus hijos, **Sidón** y **Luteria** —los Titanes Gemelos—, gobiernan las tempestades del océano y los secretos de la noche desde los confines del mundo, manteniendo una tregua cada vez más frágil con los **Cinco Dioses** protectores de las polis.
 
 ---
-Esta campaña está basada en historias que combina la clásica mazmorra de fantasía con la épica influencia de la mitología griega. Tiene lugar en el mundo de Tilea – un continente olvidado donde criaturas feéricas hacen la guerra a la civilización y los dioses caminan por la tierra disfrazados de mortales.
 
-La campaña está diseñada para quinta edición de D&D. Ha sido diseñada para un grupo de 4-6 héroes de primer nivel. Al final de la campaña, los héroes deberán tener un nivel 15 o superior.
+## Sobre la campaña
+
+Esta campaña combina la exploración clásica y el heroísmo trágico con la épica de la mitología griega en la Edad de Bronce. En este continente olvidado, las potencias primordiales reclaman su antiguo dominio frente al avance de la civilización y los propios dioses caminan entre los mortales bajo disfraz para poner a prueba el destino de los héroes.
+
+La aventura está adaptada a **D&D 5e (2024)** para un grupo de **4 a 6 héroes de nivel 1** que alcanzarán el **nivel 15 o superior** al culminar su odisea, incorporando reglas de **Realismo descarnado**, **Piedad y cultos mistéricos**, **Fama** y una **economía basada en el patrón plata**.
+
+- Para conocer la geografía, la historia y las leyes del continente, consulta [El Mundo de Tilea](../../tilea/el-mundo-de-thylea/).
+- Para preparar tu personaje y elegir linaje, clase, trasfondo y senda épica, comienza en [Creando Héroes](../creando-heroes/).
