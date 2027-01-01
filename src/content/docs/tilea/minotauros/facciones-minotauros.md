@@ -6,7 +6,7 @@ sidebar:
   order: 3
 ---
 
-Los minotauros del sur no obedecen a un monarca único ni reconocen capital alguna entre sus gargantas rocosas. Su sociedad se organiza como una red descentralizada de clanes libres que comparten lengua, cantos ancestrales y respeto por los designios de las Moiras, pero que discrepan profundamente sobre cómo afrontar el desprecio de las polis aqueanas y el inminente fin del Juramento de Paz (consulta[El Desfiladero de Minos y los Santuarios del Laberinto](/wiki-odisea/tilea/minotauros/minos/)) y [Los minotauros de Tilea](/wiki-odisea/tilea/minotauros/minotauros-de-tilea/)).
+Los minotauros del sur no obedecen a un monarca único ni reconocen capital alguna entre sus gargantas rocosas. Su sociedad se organiza como una red descentralizada de clanes libres que comparten lengua, cantos ancestrales y respeto por los designios de las Moiras, pero que discrepan profundamente sobre cómo afrontar el desprecio de las polis aqueanas y el inminente fin del Juramento de Paz (consulta [El Desfiladero de Minos y los Santuarios del Laberinto](/wiki-odisea/tilea/minotauros/minos/)) y [Los minotauros de Tilea](/wiki-odisea/tilea/minotauros/minotauros-de-tilea/)).
 
 ## El Gobierno del Clan y el Consejo de la Cornamenta
 
