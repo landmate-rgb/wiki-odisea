@@ -14,7 +14,7 @@ sidebar:
 
 Recorriendo las llanuras abiertas de **Mesogea** con majestuosidad indómita, los **centauros** constituyen una de las naciones más antiguas, orgullosas y temidas de Tilea. Para los habitantes de las ciudades-estado del sur, el retumbar lejano de sus cascos anuncia tanto la fuerza primigenia de la tierra como la amenaza siempre latente de la frontera septentrional; para los propios centauros, en cambio, la estepa es una herencia sagrada que juraron custodiar antes de que existiera la primera muralla de piedra.
 
-Quienes deseen crear un personaje perteneciente a este pueblo pueden consultar sus reglas y rasgos en el linaje [Centauro](/wiki-odisea/linajes/centauro/), y explorar su territorio en [Mesogea y los Santuarios de la Estepa](/wiki-odisea/tilea/llanuras-de-mesogea/).
+Quienes deseen crear un personaje perteneciente a este pueblo pueden consultar sus reglas y rasgos en el linaje [Centauro](/wiki-odisea/linajes/centauro/), y explorar su territorio en [Mesogea y los Santuarios de la Estepa](/wiki-odisea/tilea/centauros/llanuras-de-mesogea/).
 
 ## El Linaje del Semental Divino
 
