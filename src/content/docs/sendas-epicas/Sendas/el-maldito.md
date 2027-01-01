@@ -11,7 +11,7 @@ sidebar:
 
 </figure>
 
-Perteneces a una gran estirpe o tribu sobre la que pesa una [maldición ancestral](../../tilea/leyes/#maldiciones-mortales) desde hace siglos, fruto de las acciones de uno de tus lejanos antepasados que provocó la cólera de los **Titanes**. Sea cual sea la naturaleza de esa condena, su estigma te ha perseguido toda tu vida: allá donde vas, los supersticiosos e ignorantes hacen signos contra el mal de ojo al verte y te tratan como a un paria. Sabes que mientras siga activa no podrás llevar una vida plena y que tu linaje corre el riesgo de extinguirse en la próxima generación si no hallas el modo de romperla.
+Perteneces a una gran estirpe o tribu sobre la que pesa una [maldición ancestral](/wiki-odisea/tilea/leyes/#maldiciones-mortales) desde hace siglos, fruto de las acciones de uno de tus lejanos antepasados que provocó la cólera de los **Titanes**. Sea cual sea la naturaleza de esa condena, su estigma te ha perseguido toda tu vida: allá donde vas, los supersticiosos e ignorantes hacen signos contra el mal de ojo al verte y te tratan como a un paria. Sabes que mientras siga activa no podrás llevar una vida plena y que tu linaje corre el riesgo de extinguirse en la próxima generación si no hallas el modo de romperla.
 
 - **Para jugadores que disfrutan de:** Cadmo, Atreo (tragedias clásicas).
 - **Restricciones:** Ninguna.
