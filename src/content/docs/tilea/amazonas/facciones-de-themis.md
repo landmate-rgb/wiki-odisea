@@ -8,6 +8,12 @@ sidebar:
 
 Bajo la aparente unidad con la que las guerreras de **Temis** reciben a los forasteros late una sociedad vibrante, atravesada por intensos debates políticos, religiosos y filosóficos. Todas las amazonas comparten el legado de las Siete Hermanas, la devoción por la libertad personal y la defensa inquebrantable de su isla frente a cualquier dominio extranjero; sin embargo, existen profundas divergencias sobre cómo debe evolucionar su pueblo, qué papel deben desempeñar frente al inminente fin del Juramento de Paz en **Tilea** y cómo valorar los cambios impulsados en los últimos trece años desde el trono de la reina **Tesilea VI**.
 
+<div style="display: flex; justify-content: center;">
+
+![Asamblea y representación en el teatro al aire libre de la isla de Temis](../resources/98662d61625c8510538ce4861ac0ca7e.webp)
+
+</div>
+
 Estas facciones no son sociedades secretas ni conjuras clandestinas, sino grandes corrientes de pensamiento, órdenes religiosas y alianzas entre villas y partidas de guerra que compiten abiertamente por influir en el rumbo de la nación (consulta [La Isla de Temis](../la-isla-de-temis/) para conocer sus asentamientos principales).
 
 ## Las Conservadoras de Antianera
