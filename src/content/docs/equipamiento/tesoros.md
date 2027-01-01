@@ -5,6 +5,12 @@ sidebar:
   order: 11
 ---
 
+<figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
+
+![Infografía ilustrada de tesoros y reliquias de Tilea en la Era del Bronce](../resources/16201dbfb70d8e7f45dc596408d7ec86.webp)
+
+</figure>
+
 En la Edad de Bronce mítica de Tilea, la verdadera riqueza rara vez se mide únicamente por el peso de las monedas acuñadas. Los grandes botines y herencias ancestrales toman la forma de joyas labradas, vajillas rituales de oro y plata, ánforas pintadas por maestros ceramistas, armas de acero antiguo y cargamentos exóticos traídos desde los confines del Mar Olvidado. Para un héroe de Tilea, portar un yelmo ornamentado o una copa ganada en justa lid no es solo una reserva de valor, sino un símbolo tangible de su prestigio y de su _kleos_.
 
 Estos hallazgos descansan en las cámaras selladas de las necrópolis, en los santuarios olvidados de la Era de los Titanes, en las bodegas de naves hundidas tras las tormentas de Sidón o en las arcas de caudillos y monstruos derrotados. Su tasación exige tanto ojo mercantil como conocimiento histórico, pues una pieza vinculada a los Señores de los Dragones o a los Cinco Dioses puede alcanzar un valor incalculable entre coleccionistas, reyes y sacerdotes, mucho más allá del peso bruto de su metal.

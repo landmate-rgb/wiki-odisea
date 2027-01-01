@@ -2,12 +2,12 @@
 title: "Facciones de Tilea"
 updated: 2026-12-31T19:26:00
 sidebar:
-  order: 1.0
+  order: 8.0
 ---
 
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-![Diálogo entre un magistrado griego y un comandante con coraza de bronce frente al mar](../../resources/65feeba8855817ec27b7e9a557fe1673.webp)
+![Diálogo entre un magistrado griego y un comandante con coraza de bronce frente al mar](../resources/65feeba8855817ec27b7e9a557fe1673.webp)
 
 </figure>
 
