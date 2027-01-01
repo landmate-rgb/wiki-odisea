@@ -1,20 +1,25 @@
 ---
 title: Marinero
-updated: 2025-09-20T13:23:10
+updated: 2027-01-01T13:16:00
 created: 2025-02-02T18:29:09
+sidebar:
+  order: 11
 ---
 
 - **Puntuaciones de característica:** Fuerza, Destreza, Sabiduría
-- **Dote:** Luchador tabernero (_Tavern Brawler_)
+- **Dote de Origen:** Luchador tabernero (_Tavern Brawler_)
 - **Competencias con habilidades:** Atletismo y Percepción
 - **Competencia con herramientas:** Herramientas de navegante
-- **Equipo:** _Elige A o B:_ (A) Herramientas de navegante, una cabilla (garrote), 50 pies de cuerda de seda, un amuleto de la suerte (un pequeño objeto de valor sentimental), ropa común y 10 po; o (B) 50 po.
+- **Equipo:** _Elige A o B:_ (A) Herramientas de navegante, un _rhopalon_ (cabilla o garrote de abordaje), 50 pies de cuerda de cáñamo, un amuleto de la suerte (como una concha grabada o un diente de monstruo marino), quitón corto, clámide sencilla, sandalias y **15 dr**; o (B) **50 dr**.
 
 ---
+
 <figure style="float: right; width: 35%; margin: 0 0 1rem 1.5rem;">
 
-![Capitan veterano con túnica oscura, detalles dorados y espada al cinto](../../resources/4d100987a63a8773334e5f0df04bccf4.webp)
+![Capitán y marino veterano de Tilea con quitón oscuro bordado en oro y xifos al cinto](../../resources/4d100987a63a8773334e5f0df04bccf4.webp)
 
 </figure>
 
-Las olas y los vientos del Mar Cerúleo han sido tus compañeros constantes. Desde muy joven aprendiste a surcar sus aguas traicioneras, esquivando arrecifes ocultos, tormentas repentinas y las peligrosas criaturas marinas que acechan entre las islas de Tilea y los bordes del Mar Olvidado. Los relatos de tus travesías se susurran en las tabernas portuarias, y los tesoros hundidos que has vislumbrado pueblan tus sueños. Tu conocimiento de las corrientes y los vientos no tiene rival, y tu reputación como marino audaz te precede en cada puerto al que arribas.
+Las olas y los vientos del **Golfo Cerúleo** han sido tus compañeros constantes. Desde muy joven aprendiste a surcar sus aguas traicioneras a bordo de pentacónteras, birremes y naves mercantes, esquivando arrecifes ocultos, las tempestades repentinas de **Sidón** y las criaturas marinas que acechan entre las islas de Tilea y los confines del **Mar Olvidado**.
+
+Los relatos de tus travesías se susurran en las tabernas portuarias de **Mitros** y **Aresia**, y los pecios hundidos que has vislumbrado bajo el oleaje pueblan tus sueños. Tu conocimiento de las corrientes, las estrellas y los vientos no tiene rival, y tu reputación como navegante audaz te precede en cada puerto al que arribas.
