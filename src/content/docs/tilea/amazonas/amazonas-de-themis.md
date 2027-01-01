@@ -48,4 +48,4 @@ Durante siglos, la inmensa mayoría de las amazonas veneró a la **Diosa de la C
 
 Las amazonas observan los acontecimientos de Tilea con cautela y desdén hacia las intrigas políticas de **Mitros** y **Aresia**, evitando intervenir en los conflictos continentales salvo cuando perciben una amenaza directa para su isla. Las mujeres extranjeras pueden recibir hospitalidad temporal en los puertos vigilados, pero los varones forasteros que desembarcan sin permiso son capturados de inmediato.
 
-No obstante, algunas jóvenes amazonas sienten curiosidad por el mundo exterior —o abandonan la isla como exiliadas políticas— para recorrer Tilea como exploradoras, mercenarias o campeonas (consulta el trasfondo [Amazona de Temis](../trasfondos/amazona-de-temis.md)).
+No obstante, algunas jóvenes amazonas sienten curiosidad por el mundo exterior —o abandonan la isla como exiliadas políticas— para recorrer Tilea como exploradoras, mercenarias o campeonas (consulta el trasfondo [Amazona de Temis](../rasgos/trasfondos/amazona-de-temis.md)).
