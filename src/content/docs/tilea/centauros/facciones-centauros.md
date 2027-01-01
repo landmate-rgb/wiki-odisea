@@ -6,7 +6,7 @@ sidebar:
   order: 3
 ---
 
-Las tribus equinas de **Mesogea** no obedecen a un rey único ni reconocen capital alguna entre sus praderas. Su poder se reparte en una confederación abierta de docenas de clanes libres que comparten lengua, cantos ancestrales y devoción por la tierra salvaje, pero que discrepan profundamente sobre cómo responder al avance de las polis aqueanas y al inminente fin del Juramento de Paz (consulta [Mesogea y los Santuarios de la Estepa](../mesogea-y-los-santuarios-de-la-estepa/) y [Los Centauros de Mesogea](../los-centauros-de-mesogea/)).
+Las tribus equinas de **Mesogea** no obedecen a un rey único ni reconocen capital alguna entre sus praderas. Su poder se reparte en una confederación abierta de docenas de clanes libres que comparten lengua, cantos ancestrales y devoción por la tierra salvaje, pero que discrepan profundamente sobre cómo responder al avance de las polis aqueanas y al inminente fin del Juramento de Paz (consulta [Mesogea y los Santuarios de la Estepa](/wiki-odisea/tilea/llanuras-de-mesogea/) y [Los Centauros de Mesogea](/wiki-odisea/tilea/centauros-de-tilea/)).
 
 ## El Gobierno de los Clanes
 
