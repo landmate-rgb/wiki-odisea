@@ -10,7 +10,7 @@ Bajo la aparente unidad con la que las guerreras de **Temis** reciben a los fora
 
 <div style="display: flex; justify-content: center;">
 
-![Asamblea y representación en el teatro al aire libre de la isla de Temis](../resources/98662d61625c8510538ce4861ac0ca7e.webp)
+![Asamblea y representación en el teatro al aire libre de la isla de Temis](../../resources/98662d61625c8510538ce4861ac0ca7e.webp)
 
 </div>
 
