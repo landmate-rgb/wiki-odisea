@@ -14,7 +14,7 @@ Bajo la aparente unidad con la que las guerreras de **Temis** reciben a los fora
 
 </div>
 
-Estas facciones no son sociedades secretas ni conjuras clandestinas, sino grandes corrientes de pensamiento, órdenes religiosas y alianzas entre villas y partidas de guerra que compiten abiertamente por influir en el rumbo de la nación (consulta [La Isla de Temis](../la-isla-de-temis/) para conocer sus asentamientos principales).
+Estas facciones no son sociedades secretas ni conjuras clandestinas, sino grandes corrientes de pensamiento, órdenes religiosas y alianzas entre villas y partidas de guerra que compiten abiertamente por influir en el rumbo de la nación (consulta [La Isla de Temis](../temis/) para conocer sus asentamientos principales).
 
 ## Las Conservadoras de Antianera
 
