@@ -5,12 +5,15 @@ template: splash
 hero:
   tagline: Compendio de campaña, y detalles para la creación de personajes (actualizados a la edición 2024).
   actions:
+  actions:
     - text: Explorar Tilea
-      link: ./campana/tilea/
+      link: /wiki-odisea/tilea/el-mundo-de-tilea/
+      variant: primary
       icon: right-arrow
-  #	- text: Ver clases``
-  #   link: ./clases/aedos-bardos/
-  #   variant: minimal
+    - text: Reglas de campaña
+      link: /wiki-odisea/campana/tilea/
+      variant: secondary
+      icon: open-book
 
 ---
 
@@ -20,10 +23,10 @@ import { LinkCard, CardGrid } from '@astrojs/starlight/components';
 
 <CardGrid>
 	<LinkCard title="Campaña" href="./campana/tilea/" description="Introducción a la campaña y creación de personajes." />
+	<LinkCard title="Tilea" href="./tilea/el-mundo-de-tilea/" description="Sociedad, facciones, polis y territorios conocidos." />
 	<LinkCard title="Linajes" href="./linajes/centauro/" description="Linajes (especies) jugables y adaptaciones propias de Tilea." />
 	<LinkCard title="Clases" href="./clases/clases/" description="Subclases, arquetipos, colegios, dominios y patrones." />
 	<LinkCard title="Trasfondos, Sendas épicas y Dotes" href="./rasgos/dotes/" description="Trasfondos, sendas épicas y dotes para tus personajes." />
-	<LinkCard title="Tilea" href="./tilea/el-mundo-de-tilea/" description="Sociedad, facciones, polis y territorios conocidos." />
 	<LinkCard title="Religión y Magia" href="./religion/dioses-y-titanes/" description="Cultos mistéricos, los Cinco Dioses, Titanes, deidades menores y conjuros." />
 	<LinkCard title="Equipamiento" href="./equipamiento/moneda-comercio-y-regateo/"  description="Armas, armaduras y equipo de campaña." />
 	
