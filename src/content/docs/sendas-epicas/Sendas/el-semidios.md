@@ -10,6 +10,7 @@ sidebar:
 ![Campeón con coraza de bronce apoyando las manos sobre una espada kopis dorada clavada en un yunque de mármol junto a una fragua al atardecer](../../resources/23e4810155e384d8a76ec88fc846070b.webp)
 
 </figure>
+
 Eres descendiente mortal de **Pítor**, el dios de la batalla, y posees un temperamento legendario y un talento sobrenatural en todo aquello que te propones desde tu niñez. Nunca conociste a tu padre, y tu madre —célebre tanto por su belleza como por su maestría con el arpa— fue secuestrada por un dragón verde cuando eras muy joven. Adoptado por una familia de soldados de **Mitros**, creciste hasta convertirte en uno de los campeones predilectos de la polis, cuyas hazañas ya cantan los aedos por toda **Mesogea**.
 
 En tu juventud, **el Oráculo** predijo un destino grandioso en el que podrías ascender junto a tu padre inmortal, quien hoy yace sumido en la desesperación y la embriaguez. Según el Oráculo, Pítor solo podrá ser redimido si logras culminar las tres grandes pruebas ante las que él fracasó: rescatar a su último gran amor (tu madre), derrotar a su mayor enemigo y terminar de forjar su arma suprema.
